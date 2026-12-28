@@ -1,11 +1,13 @@
 {
- "at": "2026-12-28T21:15:31.251Z",
- "accepted": 0,
- "rejected": 0,
+ "at": "2026-12-28T21:18:07.126Z",
+ "accepted": 68,
+ "rejected": 57,
  "buffer": 0,
- "published": [],
+ "published": [
+  "2026-12-28",
+  "2026-12-29"
+ ],
  "problems": [
-  "GEMINI_API_KEY is not set, so the generator cannot run",
-  "Not enough verified items for a full 2026-12-28 deck (0 in buffer). Nothing partial was published."
+  "2026-12-29: 47 slots repeat older facts because the buffer ran low."
  ]
 }

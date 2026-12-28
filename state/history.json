@@ -1,1 +1,478 @@
-[]
+[
+ {
+  "id": "2026-12-28-0001",
+  "type": "fact_or_false",
+  "text": "As of 2025, 100 million Mersenne primes are known. As of 2025, 52 Mersenne primes are known; 100 million was the exponent milestone.",
+  "source_title": "Mersenne prime",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0009",
+  "type": "fact_or_false",
+  "text": "Exact values for Dedekind numbers have been found only for n≤9. No closed-form expression for M(n) is known, and exact values of M(n) have been found only for n≤9.",
+  "source_title": "Dedekind number",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0016",
+  "type": "fact_or_false",
+  "text": "The smallest odd primitive abundant number is 945. A primitive abundant number is an abundant number whose proper divisors are all deficient, and 945 is the smallest odd one.",
+  "source_title": "Primitive abundant number",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0021",
+  "type": "fact_or_false",
+  "text": "For n=9, Euler's totient function gives φ(9)=3. The totatives of 9 are 1, 2, 4, 5, 7, and 8, so φ(9)=6.",
+  "source_title": "Euler's totient function",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0028",
+  "type": "fact_or_false",
+  "text": "By 1939, Argentina was the world's leading producer of Spanish-language films. The number of films shot in Argentina grew 25-fold between 1932 and 1939, making it the world's leading producer of films in Spanish until 1942.",
+  "source_title": "Golden Age of Argentine cinema",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0002",
+  "type": "fact",
+  "text": "Nucleosynthesis via fusion, in the Big Bang and in stars, creates all elements lighter than nickel (atomic number 28).",
+  "source_title": "Nuclear fusion",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0003",
+  "type": "fact",
+  "text": "Greenbriers get their scientific name from the Greek myth of Crocus and the nymph Smilax, who is transformed into a brambly vine.",
+  "source_title": "Smilax",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0004",
+  "type": "fact",
+  "text": "Beetroot shares its subspecies, Beta vulgaris subsp. vulgaris, with sugar beet, spinach beet (Swiss chard), and the fodder crop mangelwurzel.",
+  "source_title": "Beetroot",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0005",
+  "type": "fact",
+  "text": "Gaspard-Gustave de Coriolis published the mathematical expression for the Coriolis force in 1835 in connection with the theory of water wheels, long before it was used in meteorology.",
+  "source_title": "Coriolis force",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0006",
+  "type": "fact",
+  "text": "In Förster resonance energy transfer, an excited chromophore emits an undetectable virtual photon that is instantly absorbed by a receiving chromophore, making it a radiationless mechanism.",
+  "source_title": "Förster resonance energy transfer",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0007",
+  "type": "fact",
+  "text": "The Northern California slang term \"hella\" was added to the Oxford English Dictionary in 2002, citing a 1987 first use in the Toronto Star.",
+  "source_title": "Hella",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0008",
+  "type": "fact",
+  "text": "The word \"pioneer\" was borrowed from Middle French meaning \"digger\", gained the sense \"early colonist, innovator\" in English, and was then reborrowed back into French.",
+  "source_title": "Reborrowing",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0010",
+  "type": "fact",
+  "text": "The Sakurajima radish is the largest radish variety in the world, with large ones reaching 27 kg (60 lb) and 50 cm (20 in) in diameter in volcanic-ash soil.",
+  "source_title": "Sakurajima radish",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0011",
+  "type": "fact",
+  "text": "When pouring water from a higher container to a lower one, floating particles in the lower container can climb upstream into the upper one, driven chiefly by surface tension gradients.",
+  "source_title": "Upstream contamination",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0012",
+  "type": "fact",
+  "text": "Endemic to New Zealand, the cabbage tree grows up to 20 metres tall. Māori cultivated it for food in areas where other crops would not grow and used it for durable textile fibre.",
+  "source_title": "Cordyline australis",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0013",
+  "type": "fact",
+  "text": "An eban number is a natural number without the letter 'e' when spelled in English. The American list starts with 2, 4, 6, 30, 32, 34, 36, 40, and jumps from 66 to 2000.",
+  "source_title": "Eban number",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0014",
+  "type": "fact",
+  "text": "The Helmholtz–Kohlrausch effect is a perceptual phenomenon where the intense saturation of a spectral hue is perceived as part of the color's luminance, making it appear brighter.",
+  "source_title": "Helmholtz–Kohlrausch effect",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0015",
+  "type": "fact",
+  "text": "Perideridia gairdneri, or yampah, was a staple food for many Native American groups. Meriwether Lewis encountered the plant in 1805 and 1806, referring to it as a species of fennel.",
+  "source_title": "Perideridia gairdneri",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0017",
+  "type": "fact",
+  "text": "Newcomb's paradox is a decision problem where a player chooses one or both boxes while a predictor decides in advance what they contain and predicts the choice with near-certainty.",
+  "source_title": "Newcomb's problem",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0018",
+  "type": "fact",
+  "text": "Finite groups arise when studying the symmetry of mathematical or physical objects, and the classification of finite simple groups was completed in 2004.",
+  "source_title": "Finite group",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0019",
+  "type": "fact",
+  "text": "A powerful number is a positive integer where for every prime p dividing it, p2 also divides it, making it the product of a square and a cube.",
+  "source_title": "Powerful number",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0020",
+  "type": "fact",
+  "text": "The United States Air Force coined the term UFO because investigations into flying saucers found too broad a range of shapes reported to consider them all saucers or discs.",
+  "source_title": "Unidentified flying object",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0022",
+  "type": "fact",
+  "text": "In 1972, Jean-Yves Girard proved System U inconsistent, which revealed that Martin-Löf's original 1971 type theory was also inconsistent due to its 'type in type' behaviour.",
+  "source_title": "System U",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0023",
+  "type": "fact",
+  "text": "Athanasius Kircher's 1645 book Ars Magna Lucis et Umbrae contained the first printed illustration of Saturn and Europe's first published description of image projection.",
+  "source_title": "Ars Magna Lucis et Umbrae",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0024",
+  "type": "fact",
+  "text": "In 1665, people in Stralsund reported dark grey flying ships, shaped like plates with hat-like domes, hovering over St. Nicholas Church until evening.",
+  "source_title": "1665 celestial phenomenon over Stralsund",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0025",
+  "type": "fact",
+  "text": "Murnong, or yam daisy, was deliberately cultivated by Aboriginal peoples in southern Australia, and the township of Myrniong in Victoria was named after the plant.",
+  "source_title": "Murnong",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0026",
+  "type": "fact",
+  "text": "The heirloom Cherokee Purple tomato has a deep, dusky-rose color with a crimson interior and clear skin, while keeping a greenish hue near the stem when mature for eating.",
+  "source_title": "Cherokee Purple (tomato)",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0027",
+  "type": "fact",
+  "text": "Arrowroot is a starch from tropical plant rhizomes, and in Kenya the name refers to nduma, a plant known elsewhere as taro.",
+  "source_title": "Arrowroot",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0029",
+  "type": "fact",
+  "text": "At 27 letters, honorificabilitudinitatibus is the longest English word to strictly alternate between consonants and vowels, appearing in William Shakespeare's Love's Labour's Lost spoken by the character Costard.",
+  "source_title": "Honorificabilitudinitatibus",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0030",
+  "type": "fact",
+  "text": "In number theory, an n-smooth number has prime factors all less than or equal to n. Under this definition, 2-smooth numbers are simply the powers of 2, while 5-smooth numbers are known as regular numbers.",
+  "source_title": "Smooth number",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0031",
+  "type": "fact",
+  "text": "While ground observers see a rainbow as an arc, flying observers can see a complete circle if enough mist is present. The curve's centre always aligns on a direct path from the Sun to the viewer's eye.",
+  "source_title": "Rainbow",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0032",
+  "type": "fact",
+  "text": "A circumscribed halo circumscribes the 22° halo, but at a solar or lunar elevation between 35° and 50°, its left and right sides droop downward into two distinct lobes.",
+  "source_title": "Circumscribed halo",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0034",
+  "type": "fact",
+  "text": "Garlic is native to Central Asia, northeastern Iran, and the foothills of the Himalayas. By 2024, China had become the largest producer, accounting for 73% of the world's total supply.",
+  "source_title": "Garlic",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0035",
+  "type": "fact",
+  "text": "Studied since the 19th century with origins in medieval Japan, Bell numbers count the partitions of a set with n elements. The Bell number Bn also counts the possible rhyme schemes for an n-line poem.",
+  "source_title": "Bell number",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0036",
+  "type": "fact",
+  "text": "A moonbow is formed by refraction in water droplets, but faint moonlight fails to excite the cone color receptors in human eyes. As a result, moonbows often appear white unless captured in long-exposure photographs.",
+  "source_title": "Moonbow",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0037",
+  "type": "fact",
+  "text": "Atmospheric refraction affects blue light more than red in the visible spectrum, which can cause astronomical objects to appear dispersed into a spectrum in high-resolution images.",
+  "source_title": "Atmospheric refraction",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0038",
+  "type": "fact",
+  "text": "The copper leaf ammania, native to western Senegal, often grows as a weed in rice paddies, and its leaves turn reddish under intense light.",
+  "source_title": "Ammannia senegalensis",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0039",
+  "type": "fact",
+  "text": "Prithee was formed from a corruption of pray thee and was initially used as an exclamation of contempt to indicate a subject's triviality.",
+  "source_title": "Prithee",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0041",
+  "type": "fact",
+  "text": "Dynamic scaling, also known as Family–Vicsek scaling, serves as a litmus test to reveal if an evolving system exhibits self-similarity, showing data from one snapshot is similar to data from earlier or later times.",
+  "source_title": "Dynamic scaling",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0042",
+  "type": "fact",
+  "text": "Despite their name, the first two highly composite numbers—1 and 2—are not actually composite numbers, though all subsequent highly composite numbers in the sequence are.",
+  "source_title": "Highly composite number",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0043",
+  "type": "fact",
+  "text": "Native to eastern Australia, the small vanilla lily features grasslike leaves with a strong scent of vanilla and raw edible roots.",
+  "source_title": "Arthropodium minus",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0044",
+  "type": "fact",
+  "text": "A space jellyfish occurs when sunlight reflects off high-altitude rocket exhaust plumes while an observer on the ground remains in darkness during morning or evening twilight.",
+  "source_title": "Space jellyfish",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0045",
+  "type": "fact",
+  "text": "The Elder Futhark rune Jera derives from the reconstructed Common Germanic stem *jēra-, which translates to \"harvest, (good) year\". It corresponds to the Gothic letter named jēr.",
+  "source_title": "Jēran",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0047",
+  "type": "fact",
+  "text": "Coined by Ramanujan in 1915, a superior highly composite number is defined by a ratio of its number of divisors to the integer raised to a positive power. 12 has the most divisors per square root of itself.",
+  "source_title": "Superior highly composite number",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0048",
+  "type": "fact",
+  "text": "A Fata Morgana requires an atmospheric duct to form; a thermal inversion alone cannot produce it. Calm weather can allow warm air to rest over cold dense air, creating a duct that acts like a refracting lens.",
+  "source_title": "Fata Morgana (mirage)",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0049",
+  "type": "fact",
+  "text": "Sylvester's sequence is an integer sequence where each term is the product of previous terms plus one. The sum of its reciprocals forms a series of unit fractions that converges to 1 faster than any other series.",
+  "source_title": "Sylvester's sequence",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0051",
+  "type": "fact",
+  "text": "The lazy caterer's sequence, or central polygonal numbers, describes the maximum number of pieces a disk can be divided into using a given number of straight cuts. Three cuts can produce up to seven pieces.",
+  "source_title": "Lazy caterer's sequence",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0052",
+  "type": "fact",
+  "text": "First theorized by Isaac Newton, the Goos–Hänchen effect is an optical phenomenon in which a finite-width beam of light undergoes a small lateral shift when totally internally reflected.",
+  "source_title": "Goos–Hänchen effect",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0053",
+  "type": "fact",
+  "text": "When stirred, a superfluid forms vortices that continue to rotate indefinitely. Superfluidity occurs in two isotopes of helium, helium-3 and helium-4, when cooled to cryogenic temperatures.",
+  "source_title": "Superfluidity",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0054",
+  "type": "fact",
+  "text": "Created in 2005 by professors Susana Martinez-Conde and Stephen Macknik, the Best Illusion of the Year Contest allows people worldwide to submit and vote on perceptual illusions online.",
+  "source_title": "Best Illusion of the Year Contest",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0055",
+  "type": "fact",
+  "text": "Derived from the ancient Greek word for stone, lithometeors are atmospheric phenomena associated with suspended particles that contain no or almost no water, such as dust storms and haze.",
+  "source_title": "Lithometeor",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0056",
+  "type": "fact",
+  "text": "The leaves of most Xanthosoma species measure 40 to 200 centimetres long and can be arrowhead-shaped or subdivided into up to 18 segments.",
+  "source_title": "Xanthosoma",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0057",
+  "type": "fact",
+  "text": "Both Pell numbers and companion Pell numbers grow exponentially, proportionally to powers of the silver ratio 1 + √2.",
+  "source_title": "Pell number",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0058",
+  "type": "fact",
+  "text": "Viewed from Earth, a 22° halo around the Sun or Moon has an apparent radius roughly equal to the length of an outstretched hand held at arm's length.",
+  "source_title": "22° halo",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0059",
+  "type": "fact",
+  "text": "Originating among the merchant class of Edo, the Japanese aesthetic of iki emphasizes subdued displays of wealth that bely the effort taken to appear stylish.",
+  "source_title": "Iki (aesthetics)",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0060",
+  "type": "fact",
+  "text": "The circumzenithal arc, an upside-down rainbow, is formed by light refracting through ice crystals and appears brightest when the Sun is observed at about 20°.",
+  "source_title": "Circumzenithal arc",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0061",
+  "type": "fact",
+  "text": "Aurifeuillean factorizations provide formulas to factor certain integer values of cyclotomic polynomials, even though those polynomials are irreducible over integers.",
+  "source_title": "Aurifeuillean factorization",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0062",
+  "type": "fact",
+  "text": "In semiconductors, lower electron density allows external electric fields to penetrate far into the material, altering surface conductivity in a process called the field effect.",
+  "source_title": "Field effect (semiconductor)",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0063",
+  "type": "fact",
+  "text": "The Basel pamphlet of 1566 describes unusual sunrises and sunsets where red and black balls appeared to fight together in the sky before the rising sun.",
+  "source_title": "1566 celestial phenomenon over Basel",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-0033",
+  "type": "fact_or_false",
+  "text": "Infralateral arcs occur about once a year. Infralateral arcs form when sunlight enters horizontally oriented, rod-shaped hexagonal ice crystals, occurring roughly once annually.",
+  "source_title": "Infralateral arc",
+  "date": "2026-12-29"
+ },
+ {
+  "id": "2026-12-28-0040",
+  "type": "fact_or_false",
+  "text": "Atmospheric phenomena like looming and stooping produce inverted mirage images. Looming, towering, stooping, and sinking produce no mirages and contain no inverted images.",
+  "source_title": "Looming and similar refraction phenomena",
+  "date": "2026-12-29"
+ },
+ {
+  "id": "2026-12-28-0046",
+  "type": "fact_or_false",
+  "text": "There are infinitely many highly cototient numbers. The passage confirms there are infinitely many highly cototient numbers, just as there are infinitely many highly composite numbers.",
+  "source_title": "Highly cototient number",
+  "date": "2026-12-29"
+ },
+ {
+  "id": "2026-12-28-0050",
+  "type": "fact_or_false",
+  "text": "The verb to scotch derives from the adjective Scotch. The verb to scotch is unrelated to the adjective. Middle English scocchen derives from Anglo-French escocher, meaning to notch, nick or pierce.",
+  "source_title": "Scotch (adjective)",
+  "date": "2026-12-29"
+ },
+ {
+  "id": "2026-12-28-0064",
+  "type": "fact",
+  "text": "Announced on October 13, 2026, the Apple HomeView became Apple's first smart speaker to feature a graphical user interface.",
+  "source_title": "HomeView",
+  "date": "2026-12-29"
+ },
+ {
+  "id": "2026-12-28-0065",
+  "type": "fact",
+  "text": "Fermat's Last Theorem, a famous statement in number theory, was proved 358 years after its original formulation.",
+  "source_title": "Number theory",
+  "date": "2026-12-29"
+ },
+ {
+  "id": "2026-12-28-0066",
+  "type": "fact",
+  "text": "The common onion is exclusively known from cultivation, and its ancestral wild original form remains unknown.",
+  "source_title": "Onion",
+  "date": "2026-12-29"
+ },
+ {
+  "id": "2026-12-28-0067",
+  "type": "fact",
+  "text": "In optics, group-velocity dispersion measures how a medium affects an optical pulse's duration, often measured in fs2/mm.",
+  "source_title": "Group-velocity dispersion",
+  "date": "2026-12-29"
+ },
+ {
+  "id": "2026-12-28-0068",
+  "type": "fact",
+  "text": "When the optical phenomenon known as the aureole effect is photographed from an airplane, the picture reveals exactly where the photographer was seated.",
+  "source_title": "Aureole effect",
+  "date": "2026-12-29"
+ }
+]

@@ -1,0 +1,918 @@
+[
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "Calling an era dark just means you forgot to bring a lantern.",
+   "source_title": "Dark Ages (historiography)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391748662",
+   "short": "The Italian scholar Petrarch originated the concept of a 'Dark Age' in the 1330s.",
+   "full": "The concept of a 'Dark Age' originated in the 1330s with the Italian scholar Petrarch, who regarded the post-Roman centuries as 'dark' compared with the 'light' of classical antiquity.",
+   "question": "Who originated the concept of a 'Dark Age' in the 1330s?",
+   "recall_answer": "The Italian scholar Petrarch."
+  },
+  "reasons": [
+   "short: 81 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "One-way traffic is the only way to run a perimeter.",
+   "source_title": "Magneto-optic effect",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388206472",
+   "short": "Magneto-optic effects enable optical isolators where light passes one way.",
+   "full": "Magneto-optic effects break Lorentz reciprocity, which is necessary to construct optical isolators through which light passes in one direction but not the other.",
+   "question": "What device uses magneto-optic effects to let light pass in only one direction?",
+   "recall_answer": "An optical isolator."
+  },
+  "reasons": [
+   "verifier: quote not in source: necessary to construct optical isolators (through which light passes in one direction but not the other)",
+   "verifier: quote not in source: break Lorentz reciprocity, which is necessary to construct optical isolators (through which light passes in one direction but not the other)",
+   "verifier: quote not in source: necessary to construct optical isolators (through which light passes in one direction but not the other)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Farming",
+   "quip": "Pigs know good root vegetables. I respect their instincts.",
+   "source_title": "Conopodium majus",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1268325640",
+   "claim": "The root vegetable pignut is named for its popularity with pigs.",
+   "answer": true,
+   "explanation": "Its underground part is eaten as a root vegetable, and its popularity with pigs gave it names like pignut and hognut."
+  },
+  "reasons": [
+   "verifier: verdict not_stated, item says true"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "No primes allowed. Discipline in a sequence is just as vital as in a root cellar.",
+   "source_title": "Primefree sequence",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382007842",
+   "short": "A primefree sequence uses the Fibonacci formula but contains zero prime numbers.",
+   "full": "In math, a primefree sequence uses the same recurrence relation as the Fibonacci numbers, but different starting conditions ensure every number in the sequence is composite. Ronald Graham published the first one in 1964.",
+   "question": "Who published the first Fibonacci-style primefree sequence in 1964?",
+   "recall_answer": "Ronald Graham"
+  },
+  "reasons": [
+   "short: number 0 not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Irreversible color change. Like a beet stain on a dress shirt.",
+   "source_title": "Kaede (protein)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388417896",
+   "short": "The coral protein Kaede, meaning 'maple,' turns from green to red under UV.",
+   "full": "Kaede, a fluorescent protein from the stony coral Trachyphyllia geoffroyi, means 'maple' in Japanese. Under ultraviolet light of 350–400 nm, it irreversibly converts from green fluorescence to red.",
+   "question": "What does the name of the coral protein Kaede mean in Japanese?",
+   "recall_answer": "Maple"
+  },
+  "reasons": [
+   "short: name \"UV\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Even the sky has a dead zone. Know your blind spots.",
+   "source_title": "Alexander's band",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379995633",
+   "short": "Alexander's band is the dark, unlit sky between a primary and secondary rainbow.",
+   "full": "Between a primary and secondary rainbow lies Alexander's band, an area of unlit sky where light reflected by raindrops cannot reach the observer.",
+   "question": "What is the unlit area of sky between two rainbows called?",
+   "recall_answer": "Alexander's band"
+  },
+  "reasons": [
+   "quip: avoid list (dead)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Space",
+   "quip": "They named a scorching plasma ribbon after a guy. I respect the audacity.",
+   "source_title": "STEVE",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1367912649",
+   "short": "STEVE is a 25 km wide ribbon of 3,000 °C plasma flowing at 6 km/s.",
+   "full": "Named by aurora watchers in 2016, STEVE is a 25 km wide ribbon of hot plasma at an altitude of 450 km, with a temperature of 3,000 °C and a speed of 6 km/s.",
+   "question": "How hot is the plasma ribbon in the atmospheric phenomenon STEVE?",
+   "recall_answer": "3,000 °C"
+  },
+  "reasons": [
+   "verifier: quote not in source: Named by aurora watchers in 2016, STEVE is a 25 km (16 mi) wide ribbon of hot plasma at an altitude of 450 km (280 mi), with a temperature of 3,000 °C (3,270 K; 5,430 °F) and flowing at a speed of 6 km/s (3.7 mi/s)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "History",
+   "quip": "A bird that dry needs centuries of public relations to win a holiday.",
+   "source_title": "Roast turkey",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392442243",
+   "claim": "Roast turkey dominated the American Thanksgiving meal by 1800.",
+   "answer": false,
+   "explanation": "Roast turkey gained its Thanksgiving association around 1800, but did not dominate the holiday meal category until the early 20th century."
+  },
+  "reasons": [
+   "verifier: verdict not_stated, item says false"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "Multiple witnesses minimum. That is also my rule for fence disputes.",
+   "source_title": "Meillet's principle",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389336248",
+   "short": "Meillet's principle requires cognates in three non-contiguous languages.",
+   "full": "In historical linguistics, Meillet's principle states that apparent cognates must appear in at least three different, non-contiguous daughter languages to be used in reconstructing a proto-language.",
+   "question": "How many non-contiguous daughter languages does Meillet's principle require?",
+   "recall_answer": "At least three"
+  },
+  "reasons": [
+   "verifier: off topic"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Farming",
+   "quip": "Even fish understand the value of livestock. Respectable.",
+   "source_title": "Non-human agriculture",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388215439",
+   "short": "Longfin damselfish farm opossum shrimp, and ants farm animals for meat.",
+   "full": "Ants have domesticated plants, animals, and fungi, farming animals both for their products and for their meat. Outside of insects, longfin damselfish farm opossum shrimp.",
+   "question": "Which fish is known to farm opossum shrimp?",
+   "recall_answer": "The longfin damselfish"
+  },
+  "reasons": [
+   "verifier: quote not in source: longfin damselfish farm opossum shrimp | ants ... farm ... animals, both for their resultant products and for their meat directly",
+   "verifier: quote not in source: ants ... farm not just plants and fungi, but also animals, both for their resultant products and for their meat directly | longfin damselfish farm opossum shrimp"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Science",
+   "quip": "The sun is always trying to break your bonds. Wear a hat.",
+   "source_title": "Radiation",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393145423",
+   "claim": "Sunburn is caused by ionizing radiation breaking electrons away from atoms.",
+   "answer": false,
+   "explanation": "Long-wavelength solar ultraviolet is non-ionizing; it cannot ionize atoms, but it can disrupt the inter-atomic bonds that form molecules."
+  },
+  "reasons": [
+   "verifier: avoid list",
+   "verifier: verdict quote not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Farming",
+   "quip": "A root vegetable that tastes like shellfish. Nature is full of surprises.",
+   "source_title": "Tragopogon",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1380931200",
+   "short": "Purple salsify's root tastes like oysters, earning it the name oyster plant.",
+   "full": "The vegetable called salsify is usually the root of purple salsify, which is described as tasting like oysters, giving some species the alternative name oyster plant.",
+   "question": "What seafood does the root of purple salsify taste like?",
+   "recall_answer": "Oysters"
+  },
+  "reasons": [
+   "verifier: quote not in source: The vegetable called salsify is usually the root of the purple salsify, Tragopodon porrifolius; the root is described as having the taste of oysters (hence the alternative common name \"oyster plant\""
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "No transformation, no reaction. Just a brief, pointless collision.",
+   "source_title": "Nuclear reaction",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384611083",
+   "short": "If colliding nuclei separate without changing, it is nuclear scattering.",
+   "full": "A nuclear reaction must transform at least one nuclide into another; if colliding nuclei separate without changing any nuclide, the process is simply nuclear scattering.",
+   "question": "What is it called when colliding nuclei separate without changing?",
+   "recall_answer": "Nuclear scattering"
+  },
+  "reasons": [
+   "verifier: quote not in source: if they then separate without changing the nature of any nuclide, the process is simply referred to as a type of nuclear scattering",
+   "verifier: quote not in source: a nuclear reaction must cause a transformation of at least one nuclide to another | if they then separate without changing the nature of any nuclide, the process is simply referred to as a type of nuclear scattering",
+   "verifier: quote not in source: if they then separate without changing the nature of any nuclide, the process is simply referred to as a type of nuclear scattering"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Farming",
+   "quip": "A true farmer saves seeds and accepts the risk. Hybrids are for amateurs.",
+   "source_title": "Heirloom tomato",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388407208",
+   "short": "Heirloom tomatoes are less disease resistant and spoil faster than hybrids.",
+   "full": "Heirloom tomatoes are open-pollinated, non-hybrid cultivars that usually have a shorter shelf life and are less disease resistant than hybrids, yet are grown for taste, variety, and seed-saving.",
+   "question": "How do heirloom tomatoes compare to hybrids in shelf life?",
+   "recall_answer": "They usually have a shorter shelf life."
+  },
+  "reasons": [
+   "short: avoid list (disease)",
+   "full: avoid list (disease)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Word Origins",
+   "quip": "Two different plants, one shared root word. Nature rewards careful observation.",
+   "source_title": "Arthropodium cirratum",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1304914843",
+   "claim": "The Māori plant name rengarenga shares a root with the word for turmeric.",
+   "answer": true,
+   "explanation": "The Māori name rengarenga comes from Proto-Polynesian *renga, which corresponds to turmeric in related languages due to similar stem and root traits."
+  },
+  "reasons": [
+   "quip: number 2 not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "A beam that builds its own lens. That is the kind of self-reliance I respect.",
+   "source_title": "Self-focusing",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388591491",
+   "short": "Intense laser beams can make a material act as its own focusing lens.",
+   "full": "In self-focusing, intense electromagnetic radiation increases a material's refractive index, causing the medium itself to act as a focusing lens until defocusing or medium damage stops it.",
+   "question": "What can intense laser radiation cause a material to act as?",
+   "recall_answer": "A focusing lens."
+  },
+  "reasons": [
+   "verifier: quote not in source: intense electromagnetic radiation increases a material's refractive index, causing the medium itself to act as a focusing lens until defocusing or medium damage interrupt this process."
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Even the night sky follows strict geometric rules. Chaos is a choice.",
+   "source_title": "Rayleigh sky model",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1364936793",
+   "short": "The Moon creates the same sky polarization pattern as the Sun.",
+   "full": "Rayleigh scattering gives the sky a polarization pattern that peaks at 90° from the Sun, reaching near 80% polarization, and the Moon creates the same pattern.",
+   "question": "At what angle from the Sun is sky light most polarized?",
+   "recall_answer": "90° from the Sun."
+  },
+  "reasons": [
+   "verifier: quote not in source: Rayleigh scattering gives the sky a polarization pattern that peaks at 90° from the Sun, reaching near 80% polarization | but the Moon creates the same pattern as well."
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "I glow with readiness, though it is too faint for the naked eye.",
+   "source_title": "Biophoton",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392794037",
+   "short": "Living tissues emit 1 to 1,000 biophotons per square centimeter each second.",
+   "full": "Biological tissues emit ultraweak light called biophotons in the visible and ultraviolet range, at roughly 1 to 1,000 photons per square centimeter per second.",
+   "question": "How many biophotons per square centimeter do tissues emit each second?",
+   "recall_answer": "1 to 1,000"
+  },
+  "reasons": [
+   "verifier: quote not in source: Biophotons ... are photons of light in the ultraviolet and visible light range | approximately 1–1000 photons/cm2/second"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Fractions are nature's way of reminding us that things rarely divide evenly.",
+   "source_title": "Harmonic number",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384785907",
+   "short": "Except for 1, no harmonic number is ever a whole integer.",
+   "full": "Counting factors of 2 shows that, except for the first case n = 1, all harmonic numbers have even denominators and are never integers.",
+   "question": "Which harmonic number is the only one that is an integer?",
+   "recall_answer": "1 (when n = 1)"
+  },
+  "reasons": [
+   "verifier: quote not in source: except for the case n = 1, the harmonic numbers ... are never integers",
+   "verifier: quote not in source: except for the case n = 1, the harmonic numbers ... are never integers"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Farming",
+   "quip": "A root vegetable masquerading as a sunflower. I respect the disguise.",
+   "source_title": "Pseudopodospermum hispanicum",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379184088",
+   "short": "Black salsify is a root vegetable that belongs to the sunflower family.",
+   "full": "Black salsify, also known as black oyster plant or serpent root, is a perennial root vegetable in the sunflower family.",
+   "question": "Which plant family does the root vegetable black salsify belong to?",
+   "recall_answer": "The sunflower family"
+  },
+  "reasons": [
+   "verifier: quote not in source: black salsify ... is a perennial species of plant in the sunflower family (Asteraceae), cultivated as a root vegetable"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Farming",
+   "quip": "Even vegetables have structural secrets. Know your anatomy.",
+   "source_title": "Leek",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392415389",
+   "claim": "The edible part of a leek is actually a bundle of leaf sheaths, not a stem.",
+   "answer": true,
+   "explanation": "The edible part of a leek is a bundle of leaf sheaths colloquially called a stem or stalk."
+  },
+  "reasons": [
+   "verifier: verdict false, item says true"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Science",
+   "quip": "Clarity is essential. Muddy glass hides threats.",
+   "source_title": "Transparency and translucency",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1387194193",
+   "claim": "Transparent materials are made of components with different indices of refraction.",
+   "answer": false,
+   "explanation": "Transparent materials have a uniform index of refraction, whereas translucent materials have components with different indices of refraction."
+  },
+  "reasons": [
+   "claim: 82 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "If the dirt starts humming, check your perimeter.",
+   "source_title": "Singing sand",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384669250",
+   "short": "Singing sand most commonly emits a sound frequency close to 450 Hz.",
+   "full": "Singing sand produces sound when wind or footsteps hit it, most commonly near 450 Hz, if the silica grains are round, 0.1 to 0.5 mm wide, and at the right humidity.",
+   "question": "What sound frequency does singing sand most commonly emit?",
+   "recall_answer": "Close to 450 Hz"
+  },
+  "reasons": [
+   "verifier: unsupported: Singing sand produces sound when wind or footsteps hit it, most commonly near 450 Hz, if the silica grains are round, 0.1 to 0.5 mm wide, and at the right humidity."
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Try splitting a beet that way and you just get more beets.",
+   "source_title": "Hausdorff paradox",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1356101830",
+   "short": "A sphere minus a countable subset can be split into three congruent parts.",
+   "full": "The 1914 Hausdorff paradox shows that removing a countable subset from a sphere lets you divide the rest into three disjoint sets A, B, and C where A, B, C, and B∪C are all congruent.",
+   "question": "What 1914 math paradox splits a sphere into congruent subsets?",
+   "recall_answer": "The Hausdorff paradox"
+  },
+  "reasons": [
+   "verifier: quote not in source: the remainder can be divided into three disjoint subsets A,B and C such that A,B,C and B\\u222aC are all congruent",
+   "verifier: quote not in source: The 1914 Hausdorff paradox shows that removing a countable subset from a sphere lets you divide the rest into three disjoint sets A, B, and C where A, B, C, and B\\u222aC are all congruent"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "A disciplined mind does not leave problems unsolved.",
+   "source_title": "Magic square of squares",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392658197",
+   "short": "Martin Gardner offered a US$100 prize for a 3-by-3 magic square of squares.",
+   "full": "In 1996, Martin Gardner offered a prize of US$100 in Quantum Magazine to anyone who could construct a three-by-three magic square where every element is a square number, an unsolved problem first posed by Martin LaBar.",
+   "question": "What size magic square of squares was the subject of a 1996 prize offer?",
+   "recall_answer": "Three-by-three"
+  },
+  "reasons": [
+   "verifier: quote not in source: offering a prize of US$100 in 1996 | Martin Gardner published two articles ... in Quantum Magazine",
+   "verifier: quote not in source: offering a prize of US$100 in 1996 | Martin Gardner published two articles ... in Quantum Magazine on the problem"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "A well-run operation never turns away viable resources.",
+   "source_title": "Hilbert's paradox of the Grand Hotel",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392000598",
+   "short": "David Hilbert showed a fully occupied infinite hotel can still take guests.",
+   "full": "In a 1924–1925 lecture, David Hilbert introduced a thought experiment showing that a fully occupied hotel with infinitely many rooms can still accommodate additional guests, even infinitely many of them.",
+   "question": "Who introduced the paradox of an infinite hotel that can always fit guests?",
+   "recall_answer": "David Hilbert"
+  },
+  "reasons": [
+   "verifier: unsupported: David Hilbert showed a fully occupied infinite hotel can still take guests.",
+   "verifier: quote not in source: introduced by David Hilbert in a 1924–1925 lecture | show that a fully occupied hotel with infinitely many rooms may still accommodate additional guests"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Farming",
+   "quip": "Know your root crops, or face agricultural ruin.",
+   "source_title": "Rutabaga",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389240926",
+   "claim": "The rutabaga originated as a hybrid between the cabbage and rapeseed.",
+   "answer": false,
+   "explanation": "The species Brassica napus originated as a hybrid between the cabbage (B. oleracea) and the turnip (B. rapa), not rapeseed."
+  },
+  "reasons": [
+   "verifier: unsupported: The species Brassica napus originated as a hybrid between the cabbage (B. oleracea) and the turnip (B. rapa), not rapeseed.",
+   "verifier: verdict not_stated, item says false"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Total darkness is an illusion. Keep watch anyway.",
+   "source_title": "Airglow",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379995518",
+   "short": "Earth's night sky is never fully dark because of an emission called airglow.",
+   "full": "Earth's night sky is never completely dark due to airglow, an emission of light caused when atmospheric molecules that were split during daytime recombine at night, independent of magnetism or sunspots.",
+   "question": "What optical phenomenon prevents Earth's night sky from being completely dark?",
+   "recall_answer": "Airglow"
+  },
+  "reasons": [
+   "verifier: quote not in source: this optical phenomenon causes the night sky never to be completely dark | Airglow ... has no relationship with Earth's magnetism or sunspot activity | During the night airglow occurs as nightglow, when the molecules which were split during daytime recombine."
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "Direct speech without vocal pitch shifts is efficient.",
+   "source_title": "Reconstructions of Old Chinese",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392980720",
+   "short": "Many investigators believe Old Chinese lacked tonal distinctions entirely.",
+   "full": "While Middle Chinese features tones, many linguistic investigators now believe Old Chinese lacked tonal distinctions entirely, with later tones originating from syllable-ending consonant clusters.",
+   "question": "What acoustic distinctions do many researchers believe Old Chinese lacked?",
+   "recall_answer": "Tonal distinctions"
+  },
+  "reasons": [
+   "verifier: quote not in source: many linguistic investigators now believe Old Chinese lacked tonal distinctions | with Middle Chinese tones derived from consonant clusters at the end of the syllable",
+   "verifier: unsupported: Tonal distinctions"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Atmospheric physics. Pay attention or remain ignorant beneath the blue sky.",
+   "source_title": "Rayleigh scattering",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391582550",
+   "short": "Rayleigh scattering scales inversely with the fourth power of wavelength.",
+   "full": "Rayleigh scattering occurs when light is deflected by particles smaller than its wavelength. The scattering amount is inversely proportional to the fourth power of the wavelength, making daytime skies appear blue.",
+   "question": "What power of wavelength determines the inverse rate of Rayleigh scattering?",
+   "recall_answer": "The fourth power"
+  },
+  "reasons": [
+   "verifier: quote not in source: Rayleigh scattering occurs when light is deflected by particles smaller than its wavelength"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Word Origins",
+   "quip": "Languages evolve without your permission. Adapt your perimeter accordingly.",
+   "source_title": "Sound change",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393540819",
+   "claim": "Sound changes depend on non-phonological factors like word meanings.",
+   "answer": false,
+   "explanation": "Research assumes sound change is regular and applies mechanically whenever structural conditions are met, irrespective of word meanings."
+  },
+  "reasons": [
+   "verifier: verdict not_stated, item says false"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Numbers extending to the left. Finally, arithmetic that behaves under pressure.",
+   "source_title": "P-adic number",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393528933",
+   "short": "The digits of a p-adic number extend infinitely to the left instead of right.",
+   "full": "A p-adic number is written similarly to decimals, but its digits are based on a prime number p instead of ten, and its infinite digits extend to the left rather than to the right.",
+   "question": "In what direction do digits extend in a p-adic number expansion?",
+   "recall_answer": "To the left"
+  },
+  "reasons": [
+   "verifier: quote not in source: digits ... extend to the left rather than to the right",
+   "verifier: quote not in source: digits ... extend to the left rather than to the right"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Word Origins",
+   "quip": "Proper terminology ensures everyone understands the objective.",
+   "source_title": "Football (word)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391086374",
+   "claim": "Canada and the United States use soccer in official FIFA organization names.",
+   "answer": true,
+   "explanation": "Out of 45 English-speaking FIFA affiliates, 43 use football in official names, while Canada and the US use soccer."
+  },
+  "reasons": [
+   "explanation: name \"US\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Farming",
+   "quip": "Even ornamental foliage must earn its spot on the grounds.",
+   "source_title": "Plectranthus",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1357362693",
+   "short": "The Mona Lavender plant received the Award of Garden Merit.",
+   "full": "The plant cultivar Mona Lavender = 'Plepalila' received the Royal Horticultural Society's Award of Garden Merit.",
+   "question": "Which Plectranthus cultivar won the Award of Garden Merit?",
+   "recall_answer": "Mona Lavender"
+  },
+  "reasons": [
+   "full: name \"Plepalila\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Survival",
+   "quip": "Knowing which wild tubers provide sustenance is essential for field survival.",
+   "source_title": "Dioscorea transversa",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1358363075",
+   "short": "The pencil yam is a vine native to eastern and northern Australia.",
+   "full": "Dioscorea transversa, known as the pencil yam, is an Australian vine with edible long, slender tubers and heart-shaped leaves.",
+   "question": "What is the edible, slender-tubered Australian vine commonly called?",
+   "recall_answer": "Pencil yam"
+  },
+  "reasons": [
+   "full: name \"Australian\" not in source",
+   "question: name \"Australian\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Apparent contradictions disappear when you measure against the correct framework.",
+   "source_title": "Skolem's paradox",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388906871",
+   "short": "Skolem's paradox shows a countable model of set theory can contain an uncountable set.",
+   "full": "In 1922, Thoralf Skolem explained that the countability of a set is relative to the model used, resolving the apparent paradox where a countable model of set theory appears to contain an uncountable set.",
+   "question": "Who explained in 1922 that the countability of a set is relative to its model?",
+   "recall_answer": "Thoralf Skolem"
+  },
+  "reasons": [
+   "short: 86 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Systematic procedures prevent complete operational collapse.",
+   "source_title": "Quantization (physics)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1378006881",
+   "short": "Quantization transitions physical phenomena from classical to quantum mechanics.",
+   "full": "Quantization is the systematic procedure for constructing quantum mechanics from classical mechanics, serving as a basic procedure for fields like atomic physics, chemistry, and quantum optics.",
+   "question": "What systematic procedure transitions physical phenomena to quantum mechanics?",
+   "recall_answer": "Quantization"
+  },
+  "reasons": [
+   "verifier: quote not in source: Quantization ... is the systematic transition procedure from a classical understanding of physical phenomena to a newer understanding known as quantum mechanics"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Mathematical constants provide order in unpredictable conditions.",
+   "source_title": "Poussin proof",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1224220626",
+   "short": "Dividing a number by all primes up to it leaves an average shortfall of γ.",
+   "full": "In 1898, Charles Jean de la Vallée-Poussin proved that dividing a large number n by all primes up to n leaves an average fraction falling short of the next whole number equal to γ.",
+   "question": "Which constant represents the average fractional deficit when dividing by primes?",
+   "recall_answer": "The Euler-Mascheroni constant"
+  },
+  "reasons": [
+   "question: 81 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Tech",
+   "quip": "Standardization prevents total operational breakdown.",
+   "source_title": "Flowability",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390436175",
+   "claim": "ISO 4490:2018 uses a Hall flowmeter to measure oxidation rates of metals.",
+   "answer": false,
+   "explanation": "ISO 4490:2018 uses a Hall flowmeter to standardize a method for determining the flow rate of metallic powders, not their oxidation rate."
+  },
+  "reasons": [
+   "verifier: unsupported: ISO 4490:2018 uses a Hall flowmeter to measure oxidation rates of metals.",
+   "verifier: verdict quote not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Tactical knowledge of pressure dynamics is crucial on land and under water.",
+   "source_title": "Cavitation",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393662952",
+   "short": "Mantis shrimp strikes and plant vascular tissues both exhibit inertial cavitation.",
+   "full": "Inertial cavitation occurs naturally in plant vascular tissues as well as during the strikes of mantis shrimp and pistol shrimp, rapidly collapsing vapor voids to produce shock waves.",
+   "question": "What type of cavitation occurs in plant vascular tissues and shrimp strikes?",
+   "recall_answer": "Inertial cavitation"
+  },
+  "reasons": [
+   "short: 82 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Precision is mandatory when counting crops or analyzing integers.",
+   "source_title": "Perfect number",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392048980",
+   "short": "In Euclid's Elements, a perfect number is called téleios arithmós.",
+   "full": "In Euclid's Elements, a perfect number is called téleios arithmós, meaning perfect, ideal, or complete number. A number is perfect if it equals its aliquot sum, which is the sum of its positive proper divisors.",
+   "question": "What Greek term did Euclid's Elements use for a perfect number?",
+   "recall_answer": "téleios arithmós"
+  },
+  "reasons": [
+   "question: name \"Greek\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Dew-covered foliage can fool the untrained eye. My eyes are trained.",
+   "source_title": "Sylvanshine",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1366978797",
+   "short": "Sylvanshine causes dew-covered wax leaves to make summer trees look snow-covered.",
+   "full": "Named in 1994 by Alistair Fraser, the optical effect sylvanshine occurs when epicuticular wax on leaves forms water beads that act as lenses, retroreflecting light so summer trees appear covered in snow at night.",
+   "question": "What optical effect can make summer trees look snow-covered at night?",
+   "recall_answer": "Sylvanshine"
+  },
+  "reasons": [
+   "short: 81 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "Gratitude is fine. Proper storage of crops is vital.",
+   "source_title": "Hallelujah",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1387401933",
+   "short": "The Hebrew interjection Hallelujah literally means praise Yah.",
+   "full": "Hallelujah is an interjection from the Hebrew language used to express gratitude. Meaning 'praise Yah', the term appears 24 times in the Tanakh, twice in deuterocanonical books, and four times in Revelation.",
+   "question": "What does the Hebrew interjection Hallelujah literally translate to?",
+   "recall_answer": "praise Yah"
+  },
+  "reasons": [
+   "full: name \"Meaning\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "Long names do not make a dish any more nourishing.",
+   "source_title": "Lopado­temacho­selacho­galeo­kranio­leipsano­drim­hypo­trimmato­silphio­karabo­melito­katakechy­meno­kichl­epi­kossypho­phatto­perister­alektryon­opte­kephallio­kigklo­peleio­lagoio­siraio­baphe­tragano­pterygon",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384280946",
+   "short": "A 183-character transliterated Greek dish is literature's longest word.",
+   "full": "A 183-character Latin transliteration of a fictional dish from Aristophanes' 391 BC comedy Assemblywomen is the longest word ever to appear in literature, according to Guinness World Records (1990).",
+   "question": "What fictional dish from Assemblywomen is literature's longest word?",
+   "recall_answer": "The dish from Assemblywomen"
+  },
+  "reasons": [
+   "verifier: unsupported: The recall answer \"The dish from Assemblywomen\" correctly answers the question."
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Farming",
+   "quip": "Farmers shape more than just the dirt beneath our feet.",
+   "source_title": "Farming/language dispersal hypothesis",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393381120",
+   "short": "Colin Renfrew proposed Indo-European languages originated in Anatolia.",
+   "full": "Archaeologist Colin Renfrew postulated that Indo-European languages originated among farmers in Anatolia about 9,000 years ago rather than among steppe pastoralists 6,000 years ago.",
+   "question": "Where did Colin Renfrew suggest Indo-European languages originated?",
+   "recall_answer": "Anatolia"
+  },
+  "reasons": [
+   "verifier: quote not in source: Renfrew also postulated that the origin of the Indo-European languages was among the farmers in Anatolia (present day Turkey) about 9,000 years ago | rather than among steppe pastoralists 6,000 years ago"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Producing light without external input is tactical efficiency at its finest.",
+   "source_title": "Luciferase",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389580546",
+   "short": "Luciferase enzymes produce bioluminescence without an external light source.",
+   "full": "Coined by Raphaël Dubois from the Latin word for lightbearer, luciferase enzymes produce bioluminescence without an external light source, requiring only the addition of luciferin.",
+   "question": "Who invented the word luciferase for bioluminescent enzymes?",
+   "recall_answer": "Raphaël Dubois."
+  },
+  "reasons": [
+   "full: name \"Coined\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Math",
+   "quip": "Mathematics leaves no room for error. A proper harvest requires identical precision.",
+   "source_title": "Gould's sequence",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1370497360",
+   "claim": "Gould's sequence counts the odd numbers in each row of Pascal's triangle.",
+   "answer": true,
+   "explanation": "Gould's sequence is an integer sequence consisting only of powers of two that counts odd numbers in Pascal's triangle."
+  },
+  "reasons": [
+   "verifier: verdict not_stated, item says true"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "Precision in language ensures clear tactical execution.",
+   "source_title": "Poshlost",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1364019310",
+   "short": "The Russian word poshlost has no exact single-word English equivalent.",
+   "full": "Poshlost is a pejorative Russian word denoting vulgarity and lack of originality that has no exact single-word equivalent in English.",
+   "question": "Which Russian word for vulgarity lacks a single-word English equivalent?",
+   "recall_answer": "Poshlost"
+  },
+  "reasons": [
+   "quip: avoid list (execution)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Observing the sky is essential for crop protection.",
+   "source_title": "Halo (optical phenomenon)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392205799",
+   "short": "Atmospheric halos often signal that rain will fall within the next 24 hours.",
+   "full": "Atmospheric halos often indicate rain will fall within the next 24 hours, as the cirrostratus clouds creating them can signify an approaching frontal system.",
+   "question": "What atmospheric optical phenomenon often indicates rain within 24 hours?",
+   "recall_answer": "Atmospheric halos"
+  },
+  "reasons": [
+   "verifier: quote not in source: Atmospheric halos ... often do indicate that rain will fall within the next 24 hours"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Math",
+   "quip": "Mathematical precision is non-negotiable.",
+   "source_title": "Practical number",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1330148021",
+   "claim": "Fibonacci coined the name practical number in 1948.",
+   "answer": false,
+   "explanation": "Fibonacci used practical numbers in his Liber Abaci in 1202, but Srinivasan named them practical numbers in 1948."
+  },
+  "reasons": [
+   "verifier: verdict true, item says false"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Space",
+   "quip": "Proper survival preparation means turning your whole planet into an optical tool.",
+   "source_title": "Terrestrial atmospheric lens",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1387450646",
+   "claim": "A terrestrial atmospheric lens telescope could image exoplanets 12 light years away.",
+   "answer": true,
+   "explanation": "Proposed by David Kipping, a terrascope uses Earth's atmosphere as a lens to image planets like Tau Ceti e, located 12 light years away."
+  },
+  "reasons": [
+   "claim: 84 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Mathematics provides order. Order keeps a perimeter secure.",
+   "source_title": "Cobham's theorem",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1377861820",
+   "short": "In 1969, Alan Cobham proved his theorem on base representations and finite automata.",
+   "full": "Proved by Alan Cobham in 1969, Cobham's theorem defines when a set of natural numbers written in different bases can be recognised by finite automata.",
+   "question": "Who proved a 1969 theorem linking base representations to finite automata?",
+   "recall_answer": "Alan Cobham"
+  },
+  "reasons": [
+   "short: 84 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Tech",
+   "quip": "Visual line of sight is for amateurs. The atmosphere is a relay tool.",
+   "source_title": "Tropospheric scatter",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1367048215",
+   "short": "Tropospheric scatter transmits microwave radio signals up to 500 kilometres.",
+   "full": "Developed in the 1950s, tropospheric scatter bounces microwave signals off moist layers of the upper troposphere to send data up to 500 kilometres beyond the visual horizon.",
+   "question": "What method allows microwave signals to travel up to 500 kilometres beyond the horizon?",
+   "recall_answer": "Tropospheric scatter"
+  },
+  "reasons": [
+   "question: 87 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Farming",
+   "quip": "Tubers are essential for long-term survival, regardless of their family tree.",
+   "source_title": "Coleus rotundifolius",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383437531",
+   "short": "The Chinese potato plant, grown for edible tubers, is in the mint family.",
+   "full": "Known as the Chinese potato in India and native potato in Africa, Coleus rotundifolius is an edible tuber-bearing plant belonging to the mint family.",
+   "question": "Which edible tuber plant called the Chinese potato belongs to the mint family?",
+   "recall_answer": "Coleus rotundifolius"
+  },
+  "reasons": [
+   "verifier: quote not in source: called Chinese potato in India, ... is a ... plant of the mint family"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "Clear communication across borders prevents costly tactical missteps.",
+   "source_title": "Internationalism (linguistics)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383347213",
+   "short": "Hebrew internationalisms rely on words shared across six specific languages.",
+   "full": "According to Ghil'ad Zuckermann, a word qualifies as an internationalism in Hebrew if it is shared by Yiddish, Polish, Russian, French, German, and English.",
+   "question": "How many languages are specifically cited for Hebrew internationalisms?",
+   "recall_answer": "Six languages"
+  },
+  "reasons": [
+   "short: number 6 not in source",
+   "recall_answer: number 6 not in source",
+   "recall_answer: name \"Six\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "Keep your mind sharp and your spirit untamed.",
+   "source_title": "Geist",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1386274792",
+   "short": "The German noun Geist translates to ghost, spirit, and mind or intellect.",
+   "full": "In German philosophy, the noun Geist translates into three distinct English terms: ghost as a supernatural entity, spirit as in the Holy Spirit, and mind or intellect.",
+   "question": "Which German philosophy noun translates to ghost, spirit, and mind or intellect?",
+   "recall_answer": "Geist"
+  },
+  "reasons": [
+   "verifier: off topic"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Farming",
+   "quip": "Proper classification of root vegetables prevents confusion in the root cellar.",
+   "source_title": "Pachyrhizus erosus",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1380976110",
+   "claim": "The agua form of jícama has an elongated root and milky juice.",
+   "answer": false,
+   "explanation": "The agua form has a top-shaped to oblate root and watery juice, whereas the leche form features an elongated root and milky juice."
+  },
+  "reasons": [
+   "verifier: verdict not_stated, item says false"
+  ]
+ }
+]

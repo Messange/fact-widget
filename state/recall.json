@@ -1,1 +1,1302 @@
-[]
+[
+ {
+  "item": {
+   "id": "2026-12-28-0002",
+   "type": "fact",
+   "category": "Science",
+   "quip": "Stars build elements. I build root cellars. Both require pressure.",
+   "source_title": "Nuclear fusion",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392931098",
+   "short": "Fusion in the Big Bang and stars creates all elements lighter than nickel.",
+   "full": "Nucleosynthesis via fusion, in the Big Bang and in stars, creates all elements lighter than nickel (atomic number 28).",
+   "question": "Which element's atomic number marks the limit of elements created by fusion?",
+   "recall_answer": "Nickel (atomic number 28).",
+   "verified": {
+    "at": "2026-12-28T21:20:03.304Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0003",
+   "type": "fact",
+   "category": "Science",
+   "quip": "A brambly vine is a fine legacy. Better than being turned into a flower.",
+   "source_title": "Smilax",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1368252370",
+   "short": "Greenbriers get their scientific name from the Greek myth of Crocus and Smilax.",
+   "full": "Greenbriers get their scientific name from the Greek myth of Crocus and the nymph Smilax, who is transformed into a brambly vine.",
+   "question": "Which Greek myth gives greenbriers their scientific name, Smilax?",
+   "recall_answer": "The myth of Crocus and the nymph Smilax.",
+   "verified": {
+    "at": "2026-12-28T21:20:45.135Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0004",
+   "type": "fact",
+   "category": "Beets",
+   "quip": "Finally, a subject worthy of serious tactical study.",
+   "source_title": "Beetroot",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390178543",
+   "short": "Swiss chard and mangelwurzel are cultivars of the same subspecies as beetroot.",
+   "full": "Beetroot shares its subspecies, Beta vulgaris subsp. vulgaris, with sugar beet, spinach beet (Swiss chard), and the fodder crop mangelwurzel.",
+   "question": "Which leafy vegetable shares the same subspecies as beetroot?",
+   "recall_answer": "Spinach beet, also known as Swiss chard.",
+   "verified": {
+    "at": "2026-12-28T21:20:45.135Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0005",
+   "type": "fact",
+   "category": "Science",
+   "quip": "Water wheels, winds, and irrigation ditches all bow to rotation.",
+   "source_title": "Coriolis force",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390944426",
+   "short": "The Coriolis force was first described mathematically for water wheels in 1835.",
+   "full": "Gaspard-Gustave de Coriolis published the mathematical expression for the Coriolis force in 1835 in connection with the theory of water wheels, long before it was used in meteorology.",
+   "question": "What machine was the Coriolis force first mathematically described for?",
+   "recall_answer": "Water wheels",
+   "verified": {
+    "at": "2026-12-28T21:21:47.520Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0006",
+   "type": "fact",
+   "category": "Science",
+   "quip": "Invisible energy transfers. Very useful for covert operations.",
+   "source_title": "Förster resonance energy transfer",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1377239858",
+   "short": "FRET transfers energy via undetectable virtual photons between molecules.",
+   "full": "In Förster resonance energy transfer, an excited chromophore emits an undetectable virtual photon that is instantly absorbed by a receiving chromophore, making it a radiationless mechanism.",
+   "question": "What undetectable particle transfers energy in FRET?",
+   "recall_answer": "A virtual photon",
+   "verified": {
+    "at": "2026-12-28T21:21:47.520Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0007",
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "I prefer words that describe exact quantities of root vegetables.",
+   "source_title": "Hella",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390887294",
+   "short": "The slang word \"hella\" entered the Oxford English Dictionary in 2002.",
+   "full": "The Northern California slang term \"hella\" was added to the Oxford English Dictionary in 2002, citing a 1987 first use in the Toronto Star.",
+   "question": "In what year was \"hella\" added to the Oxford English Dictionary?",
+   "recall_answer": "2002",
+   "verified": {
+    "at": "2026-12-28T21:21:47.520Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 1,
+  "last": "2026-12-29"
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0008",
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "A good tool, like a good word, always comes back to the shed.",
+   "source_title": "Reborrowing",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1363572381",
+   "short": "English \"pioneer\" was borrowed from French, changed meaning, and returned.",
+   "full": "The word \"pioneer\" was borrowed from Middle French meaning \"digger\", gained the sense \"early colonist, innovator\" in English, and was then reborrowed back into French.",
+   "question": "What English word was borrowed from French, changed meaning, and reborrowed?",
+   "recall_answer": "Pioneer",
+   "verified": {
+    "at": "2026-12-28T21:22:29.360Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0010",
+   "type": "fact",
+   "category": "Farming",
+   "quip": "Impressive size. Still not a beet, but I respect the yield.",
+   "source_title": "Sakurajima radish",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1345940356",
+   "short": "The Sakurajima radish can grow up to 27 kg (60 lb) and 50 cm wide.",
+   "full": "The Sakurajima radish is the largest radish variety in the world, with large ones reaching 27 kg (60 lb) and 50 cm (20 in) in diameter in volcanic-ash soil.",
+   "question": "How heavy can the world's largest radish variety grow?",
+   "recall_answer": "27 kg (60 lb)",
+   "verified": {
+    "at": "2026-12-28T21:22:29.360Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0011",
+   "type": "fact",
+   "category": "Science",
+   "quip": "Water flows down, yet debris climbs up. Always guard the high ground.",
+   "source_title": "Upstream contamination",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391276367",
+   "short": "Floating particles in a lower container can climb upstream into pouring water.",
+   "full": "When pouring water from a higher container to a lower one, floating particles in the lower container can climb upstream into the upper one, driven chiefly by surface tension gradients.",
+   "question": "What drives floating particles to climb upstream into pouring water?",
+   "recall_answer": "Surface tension gradients",
+   "verified": {
+    "at": "2026-12-28T21:23:11.508Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0012",
+   "type": "fact",
+   "category": "Farming",
+   "quip": "A twenty-metre crop that thrives where others fail. That is proper resilience.",
+   "source_title": "Cordyline australis",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1374813792",
+   "short": "New Zealand's cabbage tree grows 20 metres tall and was cultivated for food.",
+   "full": "Endemic to New Zealand, the cabbage tree grows up to 20 metres tall. Māori cultivated it for food in areas where other crops would not grow and used it for durable textile fibre.",
+   "question": "How tall can New Zealand's cabbage tree grow?",
+   "recall_answer": "Up to 20 metres",
+   "verified": {
+    "at": "2026-12-28T21:23:53.386Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0013",
+   "type": "fact",
+   "category": "Math",
+   "quip": "Numbers without vowels I could respect. This is just selective.",
+   "source_title": "Eban number",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393597106",
+   "short": "An eban number has no letter 'e' when spelled in English, starting with 2, 4, 6.",
+   "full": "An eban number is a natural number without the letter 'e' when spelled in English. The American list starts with 2, 4, 6, 30, 32, 34, 36, 40, and jumps from 66 to 2000.",
+   "question": "What letter is missing from every eban number when spelled in English?",
+   "recall_answer": "The letter 'e'",
+   "verified": {
+    "at": "2026-12-28T21:23:53.386Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0014",
+   "type": "fact",
+   "category": "Science",
+   "quip": "Color tricks the eye. My beets stay honest.",
+   "source_title": "Helmholtz–Kohlrausch effect",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1387431720",
+   "short": "Intense color saturation is perceived as increased brightness.",
+   "full": "The Helmholtz–Kohlrausch effect is a perceptual phenomenon where the intense saturation of a spectral hue is perceived as part of the color's luminance, making it appear brighter.",
+   "question": "What makes a spectral hue appear brighter in the Helmholtz–Kohlrausch effect?",
+   "recall_answer": "Intense saturation",
+   "verified": {
+    "at": "2026-12-28T21:24:35.298Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0015",
+   "type": "fact",
+   "category": "Survival",
+   "quip": "A good root is worth knowing in the wild.",
+   "source_title": "Perideridia gairdneri",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1301170135",
+   "short": "Meriwether Lewis encountered yampah in 1805 and called it a species of fennel.",
+   "full": "Perideridia gairdneri, or yampah, was a staple food for many Native American groups. Meriwether Lewis encountered the plant in 1805 and 1806, referring to it as a species of fennel.",
+   "question": "What did Meriwether Lewis call the yampah plant in 1805 and 1806?",
+   "recall_answer": "A species of fennel",
+   "verified": {
+    "at": "2026-12-28T21:24:35.298Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0017",
+   "type": "fact",
+   "category": "Math",
+   "quip": "I never let anyone predict my choices. Especially not a box.",
+   "source_title": "Newcomb's problem",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1387604350",
+   "short": "In Newcomb's paradox, a predictor predicts a player's box choice in advance.",
+   "full": "Newcomb's paradox is a decision problem where a player chooses one or both boxes while a predictor decides in advance what they contain and predicts the choice with near-certainty.",
+   "question": "Who created Newcomb's paradox?",
+   "recall_answer": "William Newcomb",
+   "verified": {
+    "at": "2026-12-28T21:25:59.639Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0018",
+   "type": "fact",
+   "category": "Math",
+   "quip": "Order and symmetry take time. Even mathematicians need centuries.",
+   "source_title": "Finite group",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1386614563",
+   "short": "The classification of finite simple groups in math was completed in 2004.",
+   "full": "Finite groups arise when studying the symmetry of mathematical or physical objects, and the classification of finite simple groups was completed in 2004.",
+   "question": "In what year was the classification of finite simple groups completed?",
+   "recall_answer": "2004",
+   "verified": {
+    "at": "2026-12-28T21:26:41.619Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0019",
+   "type": "fact",
+   "category": "Math",
+   "quip": "Even numbers need a solid foundation. Squares and cubes will do.",
+   "source_title": "Powerful number",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391762450",
+   "short": "Every powerful number is the product of a square and a cube.",
+   "full": "A powerful number is a positive integer where for every prime p dividing it, p2 also divides it, making it the product of a square and a cube.",
+   "question": "What two types of powers multiply to form a powerful number?",
+   "recall_answer": "A square and a cube",
+   "verified": {
+    "at": "2026-12-28T21:27:22.630Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0020",
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "Precision in reporting matters, especially when watching the skies.",
+   "source_title": "Unidentified flying object",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389842775",
+   "short": "The term UFO was coined because reported objects weren't all saucer-shaped.",
+   "full": "The United States Air Force coined the term UFO because investigations into flying saucers found too broad a range of shapes reported to consider them all saucers or discs.",
+   "question": "Why did the USAF coin the term UFO instead of flying saucer?",
+   "recall_answer": "Too many different shapes were reported.",
+   "verified": {
+    "at": "2026-12-28T21:30:58.981Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0022",
+   "type": "fact",
+   "category": "Math",
+   "quip": "Inconsistent systems fail in the field. So do weak fences.",
+   "source_title": "System U",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1368311002",
+   "short": "Jean-Yves Girard proved System U inconsistent in 1972.",
+   "full": "In 1972, Jean-Yves Girard proved System U inconsistent, which revealed that Martin-Löf's original 1971 type theory was also inconsistent due to its 'type in type' behaviour.",
+   "question": "Who proved System U inconsistent in 1972?",
+   "recall_answer": "Jean-Yves Girard",
+   "verified": {
+    "at": "2026-12-28T21:33:38.710Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0023",
+   "type": "fact",
+   "category": "History",
+   "quip": "First you project images, then you project authority.",
+   "source_title": "Ars Magna Lucis et Umbrae",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1369173962",
+   "short": "A 1645 book by Athanasius Kircher held the first printed image of Saturn.",
+   "full": "Athanasius Kircher's 1645 book Ars Magna Lucis et Umbrae contained the first printed illustration of Saturn and Europe's first published description of image projection.",
+   "question": "What planet had its first printed illustration in a 1645 book?",
+   "recall_answer": "Saturn",
+   "verified": {
+    "at": "2026-12-28T21:33:38.710Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0024",
+   "type": "fact",
+   "category": "History",
+   "quip": "Unidentified sky plates are no excuse to abandon the harvest.",
+   "source_title": "1665 celestial phenomenon over Stralsund",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1371993062",
+   "short": "In 1665, Stralsund residents reported saucer-shaped flying ships in the sky.",
+   "full": "In 1665, people in Stralsund reported dark grey flying ships, shaped like plates with hat-like domes, hovering over St. Nicholas Church until evening.",
+   "question": "What shape were the flying ships reported over Stralsund in 1665?",
+   "recall_answer": "Saucer-shaped like a plate",
+   "verified": {
+    "at": "2026-12-28T21:33:38.710Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0025",
+   "type": "fact",
+   "category": "Farming",
+   "quip": "Naming a town after a root crop shows proper priorities.",
+   "source_title": "Murnong",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1377980671",
+   "short": "The township of Myrniong in Victoria was named after the murnong yam daisy.",
+   "full": "Murnong, or yam daisy, was deliberately cultivated by Aboriginal peoples in southern Australia, and the township of Myrniong in Victoria was named after the plant.",
+   "question": "Which Australian township was named after the murnong yam daisy?",
+   "recall_answer": "Myrniong in Victoria",
+   "verified": {
+    "at": "2026-12-28T21:35:57.366Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0026",
+   "type": "fact",
+   "category": "Farming",
+   "quip": "A tomato that refuses to fully turn red. I respect the stubbornness.",
+   "source_title": "Cherokee Purple (tomato)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389197116",
+   "short": "Cherokee Purple tomatoes stay greenish near the stem even when ripe.",
+   "full": "The heirloom Cherokee Purple tomato has a deep, dusky-rose color with a crimson interior and clear skin, while keeping a greenish hue near the stem when mature for eating.",
+   "question": "What color does a Cherokee Purple tomato keep near its stem when ripe?",
+   "recall_answer": "Greenish",
+   "verified": {
+    "at": "2026-12-28T21:35:57.366Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0027",
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "Different names for root crops. Still not as reliable as a beet.",
+   "source_title": "Arrowroot",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391335183",
+   "short": "In Kenya, 'arrowroot' refers to nduma, a plant known elsewhere as taro.",
+   "full": "Arrowroot is a starch from tropical plant rhizomes, and in Kenya the name refers to nduma, a plant known elsewhere as taro.",
+   "question": "In Kenya, the word 'arrowroot' refers to which plant?",
+   "recall_answer": "Nduma, known elsewhere as taro",
+   "verified": {
+    "at": "2026-12-28T21:35:57.367Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0029",
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "Efficiency in speech is superior, but structure must be respected.",
+   "source_title": "Honorificabilitudinitatibus",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1387149555",
+   "short": "Honorificabilitudinitatibus is 27 letters alternating consonants and vowels.",
+   "full": "At 27 letters, honorificabilitudinitatibus is the longest English word to strictly alternate between consonants and vowels, appearing in William Shakespeare's Love's Labour's Lost spoken by the character Costard.",
+   "question": "What 27-letter word strictly alternates consonants and vowels in English?",
+   "recall_answer": "Honorificabilitudinitatibus",
+   "verified": {
+    "at": "2026-12-28T21:41:55.808Z",
+    "generator": "gemini/gemini-3.8-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0030",
+   "type": "fact",
+   "category": "Math",
+   "quip": "Precision in factoring prevents systemic failure.",
+   "source_title": "Smooth number",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382016230",
+   "short": "In number theory, 2-smooth numbers are simply the powers of 2.",
+   "full": "In number theory, an n-smooth number has prime factors all less than or equal to n. Under this definition, 2-smooth numbers are simply the powers of 2, while 5-smooth numbers are known as regular numbers.",
+   "question": "In number theory, what are 2-smooth numbers simply equivalent to?",
+   "recall_answer": "Powers of 2",
+   "verified": {
+    "at": "2026-12-28T21:41:55.808Z",
+    "generator": "gemini/gemini-3.8-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0031",
+   "type": "fact",
+   "category": "Science",
+   "quip": "A circle leaves no blind spots. Optimal geometry.",
+   "source_title": "Rainbow",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391217193",
+   "short": "Rainbows appear as full circles when viewed from the air in sufficient mist.",
+   "full": "While ground observers see a rainbow as an arc, flying observers can see a complete circle if enough mist is present. The curve's centre always aligns on a direct path from the Sun to the viewer's eye.",
+   "question": "What geometric shape can a rainbow form when viewed while flying in mist?",
+   "recall_answer": "A full circle",
+   "verified": {
+    "at": "2026-12-28T21:42:37.894Z",
+    "generator": "gemini/gemini-3.8-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0032",
+   "type": "fact",
+   "category": "Science",
+   "quip": "Atmospheric light follows strict angular rules. As it should.",
+   "source_title": "Circumscribed halo",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379995477",
+   "short": "At elevations of 35° to 50°, a circumscribed halo forms downward-drooping lobes.",
+   "full": "A circumscribed halo circumscribes the 22° halo, but at a solar or lunar elevation between 35° and 50°, its left and right sides droop downward into two distinct lobes.",
+   "question": "What downward shapes form on a circumscribed halo at 35° to 50° elevation?",
+   "recall_answer": "Two distinct downward-drooping lobes",
+   "verified": {
+    "at": "2026-12-28T21:42:37.894Z",
+    "generator": "gemini/gemini-3.8-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0034",
+   "type": "fact",
+   "category": "Farming",
+   "quip": "A dominant crop share. I respect massive agricultural output.",
+   "source_title": "Garlic",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392883985",
+   "short": "China grew 73% of the world's garlic supply in 2024.",
+   "full": "Garlic is native to Central Asia, northeastern Iran, and the foothills of the Himalayas. By 2024, China had become the largest producer, accounting for 73% of the world's total supply.",
+   "question": "Which country produced 73% of the world's garlic supply in 2024?",
+   "recall_answer": "China",
+   "verified": {
+    "at": "2026-12-28T21:44:01.540Z",
+    "generator": "gemini/gemini-3.8-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0035",
+   "type": "fact",
+   "category": "Math",
+   "quip": "Poetry is frivolous, but the combinatorics governing it are rigorous.",
+   "source_title": "Bell number",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383140946",
+   "short": "Bell numbers count every possible partition of a set.",
+   "full": "Studied since the 19th century with origins in medieval Japan, Bell numbers count the partitions of a set with n elements. The Bell number Bn also counts the possible rhyme schemes for an n-line poem.",
+   "question": "What mathematical sequence counts the rhyme schemes of an n-line poem?",
+   "recall_answer": "The Bell numbers",
+   "verified": {
+    "at": "2026-12-28T21:44:43.910Z",
+    "generator": "gemini/gemini-3.8-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0036",
+   "type": "fact",
+   "category": "Science",
+   "quip": "Night vision has limitations. Train your eyes or miss the data.",
+   "source_title": "Moonbow",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388363462",
+   "short": "Moonbows often appear white because human eye cones fail to register them.",
+   "full": "A moonbow is formed by refraction in water droplets, but faint moonlight fails to excite the cone color receptors in human eyes. As a result, moonbows often appear white unless captured in long-exposure photographs.",
+   "question": "Why does a moonbow typically appear white to the human eye?",
+   "recall_answer": "Light is too faint to excite cone color receptors",
+   "verified": {
+    "at": "2026-12-28T21:44:43.910Z",
+    "generator": "gemini/gemini-3.8-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0037",
+   "type": "fact",
+   "category": "Science",
+   "quip": "Visual precision is necessary when assessing atmospheric conditions.",
+   "source_title": "Atmospheric refraction",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1371526875",
+   "short": "In the visible spectrum, blue light is more affected by refraction than red.",
+   "full": "Atmospheric refraction affects blue light more than red in the visible spectrum, which can cause astronomical objects to appear dispersed into a spectrum in high-resolution images.",
+   "question": "Which color of visible light is more affected by atmospheric refraction?",
+   "recall_answer": "Blue light",
+   "verified": {
+    "at": "2026-12-28T21:50:11.006Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0038",
+   "type": "fact",
+   "category": "Farming",
+   "quip": "Unwanted growth in crop fields must be monitored closely.",
+   "source_title": "Ammannia senegalensis",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1321337830",
+   "short": "Copper leaf ammania leaves turn red when exposed to intense light.",
+   "full": "The copper leaf ammania, native to western Senegal, often grows as a weed in rice paddies, and its leaves turn reddish under intense light.",
+   "question": "What plant weed in rice paddies turns reddish under intense light?",
+   "recall_answer": "Copper leaf ammania",
+   "verified": {
+    "at": "2026-12-28T21:50:11.006Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0039",
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "Wasting breath on trivial phrases is an inefficient use of energy.",
+   "source_title": "Prithee",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1333322756",
+   "short": "The word prithee originated as an exclamation of contempt.",
+   "full": "Prithee was formed from a corruption of pray thee and was initially used as an exclamation of contempt to indicate a subject's triviality.",
+   "question": "What archaic word originated as an exclamation of contempt?",
+   "recall_answer": "Prithee",
+   "verified": {
+    "at": "2026-12-28T21:50:11.006Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0041",
+   "type": "fact",
+   "category": "Math",
+   "quip": "Patterns must remain consistent over time. My crop rotations demand equal rigor.",
+   "source_title": "Dynamic scaling",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1370364528",
+   "short": "Dynamic scaling tests if an evolving system exhibits self-similarity over time.",
+   "full": "Dynamic scaling, also known as Family–Vicsek scaling, serves as a litmus test to reveal if an evolving system exhibits self-similarity, showing data from one snapshot is similar to data from earlier or later times.",
+   "question": "What test determines whether an evolving system exhibits self-similarity?",
+   "recall_answer": "Dynamic scaling",
+   "verified": {
+    "at": "2026-12-28T21:51:28.578Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0042",
+   "type": "fact",
+   "category": "Math",
+   "quip": "Names can be misleading. Proper classification is essential in the field.",
+   "source_title": "Highly composite number",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392886249",
+   "short": "The first two highly composite numbers are 1 and 2, which are not composite.",
+   "full": "Despite their name, the first two highly composite numbers—1 and 2—are not actually composite numbers, though all subsequent highly composite numbers in the sequence are.",
+   "question": "Which first two highly composite numbers are not actually composite numbers?",
+   "recall_answer": "1 and 2",
+   "verified": {
+    "at": "2026-12-28T21:52:09.956Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0043",
+   "type": "fact",
+   "category": "Survival",
+   "quip": "A plant that smells like dessert is still tactical sustenance.",
+   "source_title": "Arthropodium minus",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1183198573",
+   "short": "The grasslike leaves of the small vanilla lily smell strongly of vanilla.",
+   "full": "Native to eastern Australia, the small vanilla lily features grasslike leaves with a strong scent of vanilla and raw edible roots.",
+   "question": "What distinct scent is produced by the leaves of the small vanilla lily?",
+   "recall_answer": "Vanilla",
+   "verified": {
+    "at": "2026-12-28T21:52:59.532Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0044",
+   "type": "fact",
+   "category": "Space",
+   "quip": "Unidentified atmospheric glows require cool analysis, not panic.",
+   "source_title": "Space jellyfish",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392260117",
+   "short": "Sunlight reflecting off high-altitude rocket plumes creates space jellyfish.",
+   "full": "A space jellyfish occurs when sunlight reflects off high-altitude rocket exhaust plumes while an observer on the ground remains in darkness during morning or evening twilight.",
+   "question": "What reflects sunlight to create the space jellyfish phenomenon?",
+   "recall_answer": "Rocket plume gases",
+   "verified": {
+    "at": "2026-12-28T21:52:59.532Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0045",
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "A good harvest is the ultimate objective of any serious operation.",
+   "source_title": "Jēran",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1376409924",
+   "short": "The Elder Futhark rune Jera derives from a word meaning \"harvest, (good) year\".",
+   "full": "The Elder Futhark rune Jera derives from the reconstructed Common Germanic stem *jēra-, which translates to \"harvest, (good) year\". It corresponds to the Gothic letter named jēr.",
+   "question": "What does the reconstructed stem of the Elder Futhark rune Jera mean?",
+   "recall_answer": "harvest, (good) year",
+   "verified": {
+    "at": "2026-12-28T21:53:58.283Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0047",
+   "type": "fact",
+   "category": "Math",
+   "quip": "A superior composite number requires total analytical focus.",
+   "source_title": "Superior highly composite number",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393535472",
+   "short": "Ramanujan coined the term superior highly composite number in 1915.",
+   "full": "Coined by Ramanujan in 1915, a superior highly composite number is defined by a ratio of its number of divisors to the integer raised to a positive power. 12 has the most divisors per square root of itself.",
+   "question": "Who coined the term superior highly composite number in 1915?",
+   "recall_answer": "Ramanujan",
+   "verified": {
+    "at": "2026-12-28T21:53:58.283Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0048",
+   "type": "fact",
+   "category": "Science",
+   "quip": "Illusions on the horizon will not compromise my perimeter security.",
+   "source_title": "Fata Morgana (mirage)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390099931",
+   "short": "A Fata Morgana mirage requires an atmospheric duct, not just thermal inversion.",
+   "full": "A Fata Morgana requires an atmospheric duct to form; a thermal inversion alone cannot produce it. Calm weather can allow warm air to rest over cold dense air, creating a duct that acts like a refracting lens.",
+   "question": "What feature besides thermal inversion is required for a Fata Morgana?",
+   "recall_answer": "An atmospheric duct",
+   "verified": {
+    "at": "2026-12-28T21:54:39.305Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0049",
+   "type": "fact",
+   "category": "Math",
+   "quip": "Efficiency is paramount in mathematics and on the farm.",
+   "source_title": "Sylvester's sequence",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391251819",
+   "short": "Sylvester's sequence reciprocals converge to 1 faster than other series.",
+   "full": "Sylvester's sequence is an integer sequence where each term is the product of previous terms plus one. The sum of its reciprocals forms a series of unit fractions that converges to 1 faster than any other series.",
+   "question": "Which sequence's reciprocals form a series of unit fractions converging to 1?",
+   "recall_answer": "Sylvester's sequence",
+   "verified": {
+    "at": "2026-12-28T21:55:47.981Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0051",
+   "type": "fact",
+   "category": "Math",
+   "quip": "Portioning food efficiently prevents squandering of resources.",
+   "source_title": "Lazy caterer's sequence",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1370481225",
+   "short": "The lazy caterer's sequence counts maximum pizza pieces from straight cuts.",
+   "full": "The lazy caterer's sequence, or central polygonal numbers, describes the maximum number of pieces a disk can be divided into using a given number of straight cuts. Three cuts can produce up to seven pieces.",
+   "question": "What sequence describes the maximum pieces produced by straight cuts of a disk?",
+   "recall_answer": "Lazy caterer's sequence",
+   "verified": {
+    "at": "2026-12-28T21:56:29.423Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0052",
+   "type": "fact",
+   "category": "Science",
+   "quip": "Light does not shift without physical laws. Neither do root crops.",
+   "source_title": "Goos–Hänchen effect",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1371076638",
+   "short": "Isaac Newton first theorized the optical Goos–Hänchen effect.",
+   "full": "First theorized by Isaac Newton, the Goos–Hänchen effect is an optical phenomenon in which a finite-width beam of light undergoes a small lateral shift when totally internally reflected.",
+   "question": "Who first theorized the optical Goos–Hänchen effect?",
+   "recall_answer": "Isaac Newton",
+   "verified": {
+    "at": "2026-12-28T21:56:29.423Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0053",
+   "type": "fact",
+   "category": "Science",
+   "quip": "Perpetual rotation is ideal. Efficiency is non-negotiable on my farm.",
+   "source_title": "Superfluidity",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390553218",
+   "short": "When stirred, a superfluid forms vortices that continue to rotate indefinitely.",
+   "full": "When stirred, a superfluid forms vortices that continue to rotate indefinitely. Superfluidity occurs in two isotopes of helium, helium-3 and helium-4, when cooled to cryogenic temperatures.",
+   "question": "What forms when a superfluid is stirred that continues to rotate indefinitely?",
+   "recall_answer": "Vortices.",
+   "verified": {
+    "at": "2026-12-28T21:57:11.591Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0054",
+   "type": "fact",
+   "category": "Science",
+   "quip": "Optical tricks are a distraction. I rely strictly on practical reality.",
+   "source_title": "Best Illusion of the Year Contest",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1386436686",
+   "short": "Viewers worldwide vote online to select the Best Illusion of the Year Contest.",
+   "full": "Created in 2005 by professors Susana Martinez-Conde and Stephen Macknik, the Best Illusion of the Year Contest allows people worldwide to submit and vote on perceptual illusions online.",
+   "question": "Who created the Best Illusion of the Year Contest in 2005?",
+   "recall_answer": "Susana Martinez-Conde and Stephen Macknik.",
+   "verified": {
+    "at": "2026-12-28T21:57:11.591Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0055",
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "Floating stone particles sound troubling. Keep your air filtration ready.",
+   "source_title": "Lithometeor",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391199753",
+   "short": "Lithometeors are atmospheric particles that are not made of water.",
+   "full": "Derived from the ancient Greek word for stone, lithometeors are atmospheric phenomena associated with suspended particles that contain no or almost no water, such as dust storms and haze.",
+   "question": "What Greek word for stone is the term lithometeor derived from?",
+   "recall_answer": "líthos",
+   "verified": {
+    "at": "2026-12-28T21:57:52.625Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0056",
+   "type": "fact",
+   "category": "Farming",
+   "quip": "Proper leaf identification prevents costly mistakes in the field.",
+   "source_title": "Xanthosoma",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379525766",
+   "short": "Leaves of most Xanthosoma species can be subdivided into up to 18 segments.",
+   "full": "The leaves of most Xanthosoma species measure 40 to 200 centimetres long and can be arrowhead-shaped or subdivided into up to 18 segments.",
+   "question": "How many segments can a Xanthosoma leaf be subdivided into?",
+   "recall_answer": "Up to 18 segments",
+   "verified": {
+    "at": "2026-12-28T21:59:17.609Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0057",
+   "type": "fact",
+   "category": "Math",
+   "quip": "Silver ratios are fine, but root crops sustain life.",
+   "source_title": "Pell number",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382019450",
+   "short": "Pell numbers grow exponentially proportional to powers of the silver ratio.",
+   "full": "Both Pell numbers and companion Pell numbers grow exponentially, proportionally to powers of the silver ratio 1 + √2.",
+   "question": "What mathematical ratio governs the growth of Pell numbers?",
+   "recall_answer": "The silver ratio 1 + √2",
+   "verified": {
+    "at": "2026-12-28T21:59:59.513Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0058",
+   "type": "fact",
+   "category": "Science",
+   "quip": "Measuring the sky requires only a steady arm.",
+   "source_title": "22° halo",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393275334",
+   "short": "A 22° halo has a radius about the length of an outstretched hand at arm length.",
+   "full": "Viewed from Earth, a 22° halo around the Sun or Moon has an apparent radius roughly equal to the length of an outstretched hand held at arm's length.",
+   "question": "What halo has a radius equal to an outstretched hand at arm's length?",
+   "recall_answer": "A 22° halo",
+   "verified": {
+    "at": "2026-12-28T21:59:59.513Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0059",
+   "type": "fact",
+   "category": "History",
+   "quip": "Subtlety is effective. A well-tended beet crop needs no flashy signs.",
+   "source_title": "Iki (aesthetics)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1374207902",
+   "short": "The Japanese aesthetic of iki originated among the merchant class in Edo Japan.",
+   "full": "Originating among the merchant class of Edo, the Japanese aesthetic of iki emphasizes subdued displays of wealth that bely the effort taken to appear stylish.",
+   "question": "Which Japanese aesthetic ideal of subdued style originated among Edo merchants?",
+   "recall_answer": "Iki",
+   "verified": {
+    "at": "2026-12-28T22:00:41.582Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0060",
+   "type": "fact",
+   "category": "Science",
+   "quip": "Keep your eyes on the skies, not just on your crops.",
+   "source_title": "Circumzenithal arc",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379995495",
+   "short": "The circumzenithal arc is brightest when the Sun is observed at about 20°.",
+   "full": "The circumzenithal arc, an upside-down rainbow, is formed by light refracting through ice crystals and appears brightest when the Sun is observed at about 20°.",
+   "question": "At what solar angle is the circumzenithal arc observed to be brightest?",
+   "recall_answer": "About 20°",
+   "verified": {
+    "at": "2026-12-28T22:02:13.431Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0061",
+   "type": "fact",
+   "category": "Math",
+   "quip": "Mathematical precision is non-negotiable on my farm.",
+   "source_title": "Aurifeuillean factorization",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1386643463",
+   "short": "Aurifeuillean factorizations factor values of cyclotomic polynomials.",
+   "full": "Aurifeuillean factorizations provide formulas to factor certain integer values of cyclotomic polynomials, even though those polynomials are irreducible over integers.",
+   "question": "What type of polynomials undergo Aurifeuillean factorizations?",
+   "recall_answer": "Cyclotomic polynomials",
+   "verified": {
+    "at": "2026-12-28T22:02:13.431Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0062",
+   "type": "fact",
+   "category": "Tech",
+   "quip": "Understanding conductivity is essential for practical self-reliance.",
+   "source_title": "Field effect (semiconductor)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379742680",
+   "short": "Electric fields penetrate semiconductors to alter surface conductivity.",
+   "full": "In semiconductors, lower electron density allows external electric fields to penetrate far into the material, altering surface conductivity in a process called the field effect.",
+   "question": "What process alters semiconductor conductivity via an applied electric field?",
+   "recall_answer": "The field effect",
+   "verified": {
+    "at": "2026-12-28T22:02:13.431Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0063",
+   "type": "fact",
+   "category": "History",
+   "quip": "Constant vigilance of the heavens is mandatory.",
+   "source_title": "1566 celestial phenomenon over Basel",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384373004",
+   "short": "In 1566, a pamphlet reported red and black balls fighting in the Basel sky.",
+   "full": "The Basel pamphlet of 1566 describes unusual sunrises and sunsets where red and black balls appeared to fight together in the sky before the rising sun.",
+   "question": "What colors were the balls reported over Basel in 1566?",
+   "recall_answer": "Red and black",
+   "verified": {
+    "at": "2026-12-28T22:02:54.293Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-28",
+  "done": 1,
+  "last": "2026-12-29"
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0064",
+   "type": "fact",
+   "category": "Tech",
+   "quip": "Screens on speakers provide visual data. Data ensures tactical superiority.",
+   "source_title": "HomeView",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393640202",
+   "short": "The Apple HomeView is Apple's first smart speaker with a graphical interface.",
+   "full": "Announced on October 13, 2026, the Apple HomeView became Apple's first smart speaker to feature a graphical user interface.",
+   "question": "Which device was Apple's first smart speaker to feature a graphical interface?",
+   "recall_answer": "Apple HomeView",
+   "verified": {
+    "at": "2026-12-28T22:03:56.773Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-29",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0065",
+   "type": "fact",
+   "category": "Math",
+   "quip": "Patience is required. Beets do not grow in a day, nor do math proofs.",
+   "source_title": "Number theory",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390320179",
+   "short": "Fermat's Last Theorem was proved 358 years after its original formulation.",
+   "full": "Fermat's Last Theorem, a famous statement in number theory, was proved 358 years after its original formulation.",
+   "question": "How many years after its formulation was Fermat's Last Theorem proved?",
+   "recall_answer": "358 years",
+   "verified": {
+    "at": "2026-12-28T22:03:56.773Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-29",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0066",
+   "type": "fact",
+   "category": "Farming",
+   "quip": "Never trust a crop whose wild origins cannot be verified.",
+   "source_title": "Onion",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393285458",
+   "short": "The common onion is exclusively known from cultivation, not from the wild.",
+   "full": "The common onion is exclusively known from cultivation, and its ancestral wild original form remains unknown.",
+   "question": "Which vegetable's ancestral wild original form is unknown to science?",
+   "recall_answer": "The common onion",
+   "verified": {
+    "at": "2026-12-28T22:03:56.773Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-29",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0067",
+   "type": "fact",
+   "category": "Science",
+   "quip": "Calculations must be precise. There is no room for error in the field.",
+   "source_title": "Group-velocity dispersion",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1321357945",
+   "short": "Group-velocity dispersion units are often expressed in fs2/mm.",
+   "full": "In optics, group-velocity dispersion measures how a medium affects an optical pulse's duration, often measured in fs2/mm.",
+   "question": "What optical value measures a medium's effect on an optical pulse's duration?",
+   "recall_answer": "Group-velocity dispersion",
+   "verified": {
+    "at": "2026-12-28T22:04:38.852Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-29",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-28-0068",
+   "type": "fact",
+   "category": "Science",
+   "quip": "An observer always leaves a visible signature if you know where to look.",
+   "source_title": "Aureole effect",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379995532",
+   "short": "Photographs of an aureole effect from a plane show where the photographer sat.",
+   "full": "When the optical phenomenon known as the aureole effect is photographed from an airplane, the picture reveals exactly where the photographer was seated.",
+   "question": "What optical effect photographed from a plane reveals where someone sat?",
+   "recall_answer": "The aureole effect",
+   "verified": {
+    "at": "2026-12-28T22:05:20.069Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-29",
+  "done": 0
+ }
+]
