@@ -131,15 +131,18 @@ export function quoteInSource(quote, passage) {
   return q.split(' ').length >= 4 && ` ${loose(passage)} `.includes(` ${q} `);
 }
 
+/** Fields the AI verifier must cover. A Fact-or-False claim is judged by the verdict instead. */
+export const checkedFields = i => i.type === 'fact_or_false' ? ['explanation'] : ['short', 'full', 'recall'];
+
 /** Judge the AI verifier's report in code: its opinion only counts if its quotes are real. */
 export function judgeReport(item, passage, r) {
   if (!r) return ['verifier: no report for this item'];
   const why = [];
   if (r.topic_ok !== true) why.push('verifier: off topic');
-  if (r.avoid_list_ok !== true) why.push('verifier: avoid list');
+  if (r.touches_avoided_topic !== false) why.push('verifier: avoid list');
   if (r.quip_ok !== true) why.push('verifier: quip adds a claim');
-  const claims = Array.isArray(r.claims) ? r.claims : [];
-  for (const f of item.type === 'fact_or_false' ? ['explanation'] : ['short', 'full', 'recall'])
+  const claims = (Array.isArray(r.claims) ? r.claims : []).filter(c => !(item.type === 'fact_or_false' && c.field === 'claim'));
+  for (const f of checkedFields(item))
     if (!claims.some(c => c.field === f)) why.push(`verifier: ${f} not checked`);
   for (const c of claims) {
     if (c.supported !== true) why.push(`verifier: unsupported: ${c.claim}`);

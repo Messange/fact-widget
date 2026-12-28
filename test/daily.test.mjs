@@ -5,6 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { runDaily } from '../src/daily.mjs';
 import { ModelChain } from '../src/llm.mjs';
+import { judgeReport } from '../src/checks.mjs';
 import { loadConfig, readJSON, addDays, daysBetween } from '../src/util.mjs';
 import { parseHooks } from '../src/wikipedia.mjs';
 
@@ -35,7 +36,7 @@ function world({ bad = () => false, llmDown = () => false } = {}) {
     calls.ver++;
     assert.ok(!user.includes('"answer"'), 'verifier must not see the intended answer');
     return reply({ results: [...user.matchAll(/CASE (\d+)\nPASSAGE \([^)]*\): (The \S+ plant grows \S+ leaves near)/g)].map(([, i, q]) => ({ index: +i,
-      claims: ['short', 'full', 'explanation', 'recall'].map(field => ({ field, claim: 'c', supported: true, quote: q })), verdict: 'true', verdict_quote: q, topic_ok: true, avoid_list_ok: true, quip_ok: true })) });
+      claims: ['short', 'full', 'explanation', 'recall'].map(field => ({ field, claim: 'c', supported: true, quote: q })), verdict: 'true', verdict_quote: q, topic_ok: true, touches_avoided_topic: false, quip_ok: true })) });
   };
   return { fetchFn, calls };
 }
@@ -106,6 +107,34 @@ test('model chain: falls back, respects the daily cap, never lets a model verify
   await chain.json('', '', 'x', {}); await chain.json('', '', 'x', {});
   assert.deepEqual(hits, [c.generators[0].model, c.generators[1].model]);
   assert.ok(chain.available('gemini/' + c.generators[1].model).every(s => s.model !== c.generators[1].model));
+});
+
+test('model chain: a badly formatted reply is retried, and never drops the model for the whole run', async () => {
+  const hits = [], bad = () => res({ error: { code: 'json_validate_failed' } }, 400);
+  let broken = 1;
+  const fetchFn = async (u, o) => { const m = JSON.parse(o.body).model; hits.push(m);
+    return m === cfg.verifiers[0].model && broken-- > 0 ? bad() : res({ choices: [{ message: { content: '{}' } }] }); };
+  const chain = new ModelChain(cfg.verifiers, cfg, {}, { fetchFn, wait: async () => {}, env, log: () => {} });
+  const [a, b] = cfg.verifiers.map(v => v.model);
+  await chain.json('', '', 'x', {}); assert.deepEqual(hits.splice(0), [a, a]);
+  broken = 3;
+  await chain.json('', '', 'x', {}); assert.deepEqual(hits.splice(0), [a, a, a, b]);
+  await chain.json('', '', 'x', {}); assert.deepEqual(hits.splice(0), [a]);
+  const all = new ModelChain(cfg.verifiers, cfg, {}, { fetchFn: async () => bad(), wait: async () => {}, env, log: () => {} });
+  await assert.rejects(all.json('', '', 'x', {}), /no usable model left.*json_validate_failed/);
+});
+
+test('verifier report: a listed "claim" is ignored for Fact or False only; everything else stays strict', () => {
+  const passage = 'The plant grows green leaves near rivers.', quote = 'plant grows green leaves';
+  const ok = field => ({ field, claim: 'c', supported: true, quote }), stray = { field: 'claim', claim: 'c', supported: false, quote: '' };
+  const r = { topic_ok: true, touches_avoided_topic: false, quip_ok: true, verdict: 'false', verdict_quote: quote };
+  const fof = { type: 'fact_or_false', answer: false }, fact = { type: 'fact' };
+  assert.deepEqual(judgeReport(fof, passage, { ...r, claims: [stray, ok('explanation')] }), []);
+  assert.match(judgeReport(fof, passage, { ...r, claims: [stray] }).join(), /explanation not checked/);
+  assert.match(judgeReport({ ...fof, answer: true }, passage, { ...r, claims: [stray, ok('explanation')] }).join(), /verdict false/);
+  assert.match(judgeReport(fact, passage, { ...r, claims: [ok('short'), ok('full'), ok('recall'), stray] }).join(), /unsupported/);
+  assert.match(judgeReport(fact, passage, { ...r, claims: [ok('short'), ok('full')] }).join(), /recall not checked/);
+  for (const v of [true, undefined]) assert.match(judgeReport(fof, passage, { ...r, touches_avoided_topic: v, claims: [ok('explanation')] }).join(), /avoid list/);
 });
 
 test('Did You Know hooks: picks the bold article', () => {
