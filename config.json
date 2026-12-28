@@ -1,0 +1,39 @@
+{
+  "timeZone": "America/New_York",
+  "slotsPerDay": 64,
+  "mix": { "factOrFalsePairs": 5, "recallPairs": 5, "newRecallTracksPerDay": 2 },
+  "recallDays": [1, 3, 7],
+  "limits": { "short": 80, "full": 220, "quip": 90, "claim": 80, "explanation": 160, "question": 80, "recall_answer": 60 },
+  "categories": ["Science", "Space", "History", "Word Origins", "Math", "Tech", "Survival", "Farming", "Beets"],
+  "bufferTarget": 150,
+  "maxRunMinutes": 45,
+  "sameSourceDays": 60,
+  "fuzzyDuplicateThreshold": 0.6,
+  "keepDeckDays": 30,
+  "generatorBatch": 8,
+  "verifierBatch": 3,
+  "factOrFalseEvery": 7,
+  "passageMaxChars": 2200,
+  "passageMinChars": 450,
+  "wikipedia": {
+    "userAgent": "FactWidgetBot/1.0 (personal non-commercial trivia widget)",
+    "minIntervalMs": 6500,
+    "maxRequestsPerRun": 40,
+    "categoriesRefreshedPerRun": 14,
+    "poolMaxAgeDays": 30
+  },
+  "providers": {
+    "gemini": { "url": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions", "keyEnv": "GEMINI_API_KEY" },
+    "groq": { "url": "https://api.groq.com/openai/v1/chat/completions", "keyEnv": "GROQ_API_KEY" }
+  },
+  "generators": [
+    { "provider": "gemini", "model": "gemini-4-hydrogen", "maxRequestsPerDay": 14, "minIntervalMs": 15000, "maxTokens": 16000 },
+    { "provider": "gemini", "model": "gemini-3.8-flash", "maxRequestsPerDay": 14, "minIntervalMs": 15000, "maxTokens": 16000 },
+    { "provider": "gemini", "model": "gemini-3.6-flash", "maxRequestsPerDay": 14, "minIntervalMs": 15000, "maxTokens": 16000 }
+  ],
+  "verifiers": [
+    { "provider": "groq", "model": "openai/gpt-oss-120b", "maxRequestsPerDay": 45, "minIntervalMs": 42000, "maxTokens": 2600 },
+    { "provider": "groq", "model": "openai/gpt-oss-20b", "maxRequestsPerDay": 45, "minIntervalMs": 42000, "maxTokens": 2600 },
+    { "provider": "gemini", "model": "gemini-3.5-flash-lite", "maxRequestsPerDay": 14, "minIntervalMs": 15000, "maxTokens": 12000 }
+  ]
+}

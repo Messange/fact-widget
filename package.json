@@ -1,0 +1,12 @@
+{
+  "name": "fact-widget",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test",
+    "daily": "node src/daily.mjs",
+    "dry-run": "node src/daily.mjs --dry-run",
+    "build-widget": "node src/build-widget.mjs"
+  }
+}
