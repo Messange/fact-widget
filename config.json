@@ -22,18 +22,19 @@
     "categoriesRefreshedPerRun": 14,
     "poolMaxAgeDays": 30
   },
+  "usage": { "paused": false, "maxRequestsPerDay": 120, "keepInReserve": 5 },
   "providers": {
-    "gemini": { "url": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions", "keyEnv": "GEMINI_API_KEY" },
-    "groq": { "url": "https://api.groq.com/openai/v1/chat/completions", "keyEnv": "GROQ_API_KEY" }
+    "gemini": { "url": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions", "keyEnv": "GEMINI_API_KEY", "resetTimeZone": "America/Los_Angeles" },
+    "groq": { "url": "https://api.groq.com/openai/v1/chat/completions", "keyEnv": "GROQ_API_KEY", "resetTimeZone": "UTC" }
   },
   "generators": [
-    { "provider": "gemini", "model": "gemini-4-hydrogen", "maxRequestsPerDay": 14, "minIntervalMs": 15000, "maxTokens": 16000 },
-    { "provider": "gemini", "model": "gemini-3.8-flash", "maxRequestsPerDay": 14, "minIntervalMs": 15000, "maxTokens": 16000 },
-    { "provider": "gemini", "model": "gemini-3.6-flash", "maxRequestsPerDay": 14, "minIntervalMs": 15000, "maxTokens": 16000 }
+    { "provider": "gemini", "model": "gemini-4-hydrogen", "maxRequestsPerDay": 14, "maxTokensPerDay": 250000, "minIntervalMs": 15000, "maxTokens": 16000 },
+    { "provider": "gemini", "model": "gemini-3.8-flash", "maxRequestsPerDay": 14, "maxTokensPerDay": 250000, "minIntervalMs": 15000, "maxTokens": 16000 },
+    { "provider": "gemini", "model": "gemini-3.6-flash", "maxRequestsPerDay": 14, "maxTokensPerDay": 250000, "minIntervalMs": 15000, "maxTokens": 16000 }
   ],
   "verifiers": [
-    { "provider": "groq", "model": "openai/gpt-oss-120b", "maxRequestsPerDay": 45, "minIntervalMs": 42000, "maxTokens": 2600 },
-    { "provider": "groq", "model": "openai/gpt-oss-20b", "maxRequestsPerDay": 45, "minIntervalMs": 42000, "maxTokens": 2600 },
-    { "provider": "gemini", "model": "gemini-3.5-flash-lite", "maxRequestsPerDay": 14, "minIntervalMs": 15000, "maxTokens": 12000 }
+    { "provider": "groq", "model": "openai/gpt-oss-120b", "maxRequestsPerDay": 45, "maxTokensPerDay": 180000, "tokensPerMinute": 8000, "minIntervalMs": 42000, "maxTokens": 2600 },
+    { "provider": "groq", "model": "openai/gpt-oss-20b", "maxRequestsPerDay": 45, "maxTokensPerDay": 180000, "tokensPerMinute": 8000, "minIntervalMs": 42000, "maxTokens": 2600 },
+    { "provider": "gemini", "model": "gemini-3.5-flash-lite", "maxRequestsPerDay": 14, "maxTokensPerDay": 250000, "minIntervalMs": 15000, "maxTokens": 12000 }
   ]
 }

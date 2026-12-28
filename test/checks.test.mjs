@@ -6,8 +6,8 @@ const cfg = loadConfig();
 const passage = 'Beetroot is the taproot of Beta vulgaris. In 1747 the chemist Andreas Marggraf extracted sugar from beets. The plant has 18 chromosomes and grew in Babylon about 5,000 years ago. Its color comes from betalains.';
 const item = (o = {}) => ({ type: 'fact', category: 'Beets', short: 'Sugar was extracted from beets in 1747.', full: 'In 1747 the chemist Andreas Marggraf extracted sugar from beets.', quip: 'Good man.',
   question: 'When was sugar first extracted from beets?', recall_answer: '1747', source_title: 'Beetroot', source_url: 'x', ...o });
-const report = (o = {}) => ({ claims: ['short', 'full', 'recall'].map(field => ({ field, claim: 'c', supported: true, quote: 'In 1747 the chemist Andreas Marggraf extracted sugar' })),
-  verdict: 'not_stated', verdict_quote: '', topic_ok: true, touches_avoided_topic: false, quip_ok: true, ...o });
+const report = (o = {}) => ({ claims: ['short', 'full', 'recall'].map(field => ({ field, claim: 'c', supported: true, quotes: ['In 1747 the chemist Andreas Marggraf extracted sugar'] })),
+  verdict: 'not_stated', verdict_quotes: [], topic_ok: true, touches_avoided_topic: false, quip_ok: true, ...o });
 
 test('numbers are normalized', () => {
   assert.deepEqual([...numbers('5,000 and 5000')], [5000]);
@@ -40,7 +40,7 @@ test('show catchphrases are rejected', () => {
 test('verifier: unsupported claims, invented quotes and skipped fields are rejected', () => {
   const bad = report(); bad.claims[1] = { ...bad.claims[1], supported: false };
   assert.match(judgeReport(item(), passage, bad).join(), /unsupported/);
-  const fake = report(); fake.claims[0] = { ...fake.claims[0], quote: 'beets were invented by a wizard' };
+  const fake = report(); fake.claims[0] = { ...fake.claims[0], quotes: ['beets were invented by a wizard'] };
   assert.match(judgeReport(item(), passage, fake).join(), /quote not in source/);
   assert.match(judgeReport(item(), passage, report({ claims: report().claims.slice(1) })).join(), /short not checked/);
   assert.ok(judgeReport(item(), passage, undefined).length);
@@ -48,11 +48,11 @@ test('verifier: unsupported claims, invented quotes and skipped fields are rejec
 });
 test('Fact or False: verdict must match and be proven, "not stated" is rejected', () => {
   const f = { type: 'fact_or_false', category: 'Beets', claim: 'Marggraf extracted sugar from beets in Babylon.', answer: false, explanation: 'x', quip: 'x' };
-  const r = o => report({ claims: [{ field: 'explanation', claim: 'c', supported: true, quote: 'color comes from betalains' }], verdict: 'false', verdict_quote: 'grew in Babylon about 5,000 years ago', ...o });
+  const r = o => report({ claims: [{ field: 'explanation', claim: 'c', supported: true, quotes: ['color comes from betalains'] }], verdict: 'false', verdict_quotes: ['grew in Babylon about 5,000 years ago'], ...o });
   assert.deepEqual(judgeReport(f, passage, r()), []);
   assert.ok(judgeReport(f, passage, r({ verdict: 'not_stated' })).length);
   assert.ok(judgeReport(f, passage, r({ verdict: 'true' })).length);
-  assert.ok(judgeReport(f, passage, r({ verdict_quote: 'made up words right here' })).length);
+  assert.ok(judgeReport(f, passage, r({ verdict_quotes: ['made up words right here'] })).length);
 });
 test('quotes tolerate punctuation, not different words', () => {
   assert.ok(quoteInSource('grew in Babylon about 5000 years', 'It grew in Babylon about 5000 years ago'));

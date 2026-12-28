@@ -134,6 +134,21 @@ export function quoteInSource(quote, passage) {
 /** Fields the AI verifier must cover. A Fact-or-False claim is judged by the verdict instead. */
 export const checkedFields = i => i.type === 'fact_or_false' ? ['explanation'] : ['short', 'full', 'recall'];
 
+/** Models join two real quotes with "..." whatever they are told. Every piece must then pass alone, in passage order. */
+function joinedQuoteInSource(quote, passage) {
+  const pieces = String(quote ?? '').split(/\s*[\[(]?(?:\.{3,}|\u2026)[\])]?\s*/).filter(p => loose(p));
+  const text = ` ${loose(passage)} `;
+  let from = 0;
+  return pieces.length > 1 && pieces.every(p => {
+    const q = ` ${loose(p)} `, at = text.indexOf(q, from);
+    from = at + q.length - 1;
+    return at >= 0 && quoteInSource(p, passage);
+  });
+}
+/** At least one quote, and every single one must be real. */
+const quotesInSource = (quotes, passage) => Array.isArray(quotes) && quotes.length > 0
+  && quotes.every(q => quoteInSource(q, passage) || joinedQuoteInSource(q, passage));
+
 /** Judge the AI verifier's report in code: its opinion only counts if its quotes are real. */
 export function judgeReport(item, passage, r) {
   if (!r) return ['verifier: no report for this item'];
@@ -146,11 +161,11 @@ export function judgeReport(item, passage, r) {
     if (!claims.some(c => c.field === f)) why.push(`verifier: ${f} not checked`);
   for (const c of claims) {
     if (c.supported !== true) why.push(`verifier: unsupported: ${c.claim}`);
-    else if (!quoteInSource(c.quote, passage)) why.push(`verifier: quote not in source: ${c.quote}`);
+    else if (!quotesInSource(c.quotes, passage)) why.push(`verifier: quote not in source: ${[c.quotes].flat().join(' | ')}`);
   }
   if (item.type === 'fact_or_false') {
     if (r.verdict !== String(item.answer)) why.push(`verifier: verdict ${r.verdict}, item says ${item.answer}`);
-    else if (!quoteInSource(r.verdict_quote, passage)) why.push('verifier: verdict quote not in source');
+    else if (!quotesInSource(r.verdict_quotes, passage)) why.push('verifier: verdict quote not in source');
   }
   return why;
 }

@@ -36,7 +36,7 @@ function world({ bad = () => false, llmDown = () => false } = {}) {
     calls.ver++;
     assert.ok(!user.includes('"answer"'), 'verifier must not see the intended answer');
     return reply({ results: [...user.matchAll(/CASE (\d+)\nPASSAGE \([^)]*\): (The \S+ plant grows \S+ leaves near)/g)].map(([, i, q]) => ({ index: +i,
-      claims: ['short', 'full', 'explanation', 'recall'].map(field => ({ field, claim: 'c', supported: true, quote: q })), verdict: 'true', verdict_quote: q, topic_ok: true, touches_avoided_topic: false, quip_ok: true })) });
+      claims: ['short', 'full', 'explanation', 'recall'].map(field => ({ field, claim: 'c', supported: true, quotes: [q] })), verdict: 'true', verdict_quotes: [q], topic_ok: true, touches_avoided_topic: false, quip_ok: true })) });
   };
   return { fetchFn, calls };
 }
@@ -124,12 +124,53 @@ test('model chain: a badly formatted reply is retried, and never drops the model
   await assert.rejects(all.json('', '', 'x', {}), /no usable model left.*json_validate_failed/);
 });
 
+test('usage limits: tokens, overall cap, provider reserve, pause and reset', async () => {
+  const now = new Date('2026-03-02T07:30:00Z'); // still 1 March in California
+  const make = (change = () => {}, headers = {}, usage = {}, at = now) => { const c = structuredClone(cfg), hits = [], waits = []; change(c);
+    const fetchFn = async (u, o) => { hits.push(JSON.parse(o.body).model); return res({ choices: [{ message: { content: '{}' } }], usage: { total_tokens: 4000 } }, 200, headers); };
+    return { hits, waits, usage, chain: new ModelChain(c.verifiers, c, usage, { fetchFn, wait: async ms => { waits.push(ms); }, env, log: () => {}, now: at }) }; };
+  const ask = async (t, n) => { for (let i = 0; i < n; i++) await t.chain.json('', '', 'x', {}); return t.hits; };
+  const [a, b, g] = cfg.verifiers.map(v => v.model);
+
+  assert.deepEqual(await ask(make(c => { c.verifiers[0].maxTokensPerDay = 8000; }), 3), [a, a, b]);
+  assert.deepEqual(await ask(make(() => {}, { 'x-ratelimit-remaining-requests': '5' }), 2), [a, b]);
+  const capped = make(c => { c.usage.maxRequestsPerDay = 2; });
+  await ask(capped, 2); await assert.rejects(ask(capped, 1), /daily budget used\)$/); assert.equal(capped.hits.length, 2);
+  const paused = make(c => { c.usage.paused = true; });
+  await assert.rejects(ask(paused, 1)); assert.equal(paused.hits.length, 0);
+  const slow = make(); await ask(slow, 2);
+  assert.ok(slow.waits[0] > 29000 && slow.waits[0] <= 30000, '4000 tokens at 8000 a minute need 30 s');
+
+  const id = 'gemini/' + g, only = c => { c.verifiers = [{ ...c.verifiers[2], maxRequestsPerDay: 1 }]; }, usage = {};
+  await ask(make(only, {}, usage), 1); assert.deepEqual(usage[id], { day: '2026-03-01', requests: 1, tokens: 4000 });
+  await assert.rejects(ask(make(only, {}, usage), 1));
+  await ask(make(only, {}, usage, new Date('2026-03-02T08:30:00Z')), 1); assert.equal(usage[id].day, '2026-03-02');
+});
+
+test('paused: no AI requests, saved facts still published, no failure email', async () => {
+  const root = temp(), ok = world(), c = structuredClone(cfg); c.usage.paused = true;
+  const go = (r, day, w) => runDaily({ root: r, cfg: c, now: new Date(day + 'T08:30:00Z'), fetchFn: w.fetchFn, wait: async () => {}, env, log: () => {} });
+  for (const d of ['2026-03-01', '2026-03-02', '2026-03-03']) await run(root, d, ok);
+  const w = world(), r = await go(root, '2026-03-04', w);
+  assert.deepEqual([w.calls.gen, w.calls.ver, r.published, r.problems], [0, 0, ['2026-03-05'], []]);
+  assert.deepEqual((await go(temp(), '2026-03-01', world())).problems, []);
+});
+
 test('verifier report: a listed "claim" is ignored for Fact or False only; everything else stays strict', () => {
   const passage = 'The plant grows green leaves near rivers.', quote = 'plant grows green leaves';
-  const ok = field => ({ field, claim: 'c', supported: true, quote }), stray = { field: 'claim', claim: 'c', supported: false, quote: '' };
-  const r = { topic_ok: true, touches_avoided_topic: false, quip_ok: true, verdict: 'false', verdict_quote: quote };
+  const ok = field => ({ field, claim: 'c', supported: true, quotes: [quote] }), stray = { field: 'claim', claim: 'c', supported: false, quotes: [] };
+  const r = { topic_ok: true, touches_avoided_topic: false, quip_ok: true, verdict: 'false', verdict_quotes: [quote] };
   const fof = { type: 'fact_or_false', answer: false }, fact = { type: 'fact' };
   assert.deepEqual(judgeReport(fof, passage, { ...r, claims: [stray, ok('explanation')] }), []);
+  const quotes = (...q) => judgeReport(fof, passage, { ...r, claims: [{ ...ok('explanation'), quotes: q }] }).join();
+  assert.equal(quotes(quote, 'green leaves near rivers'), '');
+  const long = 'The oak is a tree. It was first planted here in 1820 by monks.';
+  const joined = q => judgeReport(fof, long, { ...r, verdict_quotes: ['The oak is a tree'], claims: [{ ...ok('explanation'), quotes: [q] }] }).join();
+  assert.equal(joined('The oak is a tree ... first planted here in 1820'), '');
+  assert.equal(joined('The oak is a tree […] first planted here in 1820'), '');
+  for (const bad of ['first planted here in 1820 ... The oak is a tree', 'The oak is a tree ... by monks', 'The oak is a tree ... planted here by the king', '...'])
+    assert.match(joined(bad), /quote not in source/, bad);
+  for (const bad of [[], [quote, 'leaves made of solid gold'], ['The plant ... near rivers'], [quote, 'rivers']]) assert.match(quotes(...bad), /quote not in source/);
   assert.match(judgeReport(fof, passage, { ...r, claims: [stray] }).join(), /explanation not checked/);
   assert.match(judgeReport({ ...fof, answer: true }, passage, { ...r, claims: [stray, ok('explanation')] }).join(), /verdict false/);
   assert.match(judgeReport(fact, passage, { ...r, claims: [ok('short'), ok('full'), ok('recall'), stray] }).join(), /unsupported/);

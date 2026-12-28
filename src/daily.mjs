@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT, loadConfig, readJSON, writeJSON, dateIn, addDays, daysBetween } from './util.mjs';
-import { ModelChain } from './llm.mjs';
+import { ModelChain, usageReport } from './llm.mjs';
 import { wikiClient, refreshPool, pickTitles, fetchPassages } from './wikipedia.mjs';
 import { produce, historyEntry } from './pipeline.mjs';
 import { buildDeck } from './deck.mjs';
@@ -16,17 +16,18 @@ export async function runDaily({ root = ROOT, cfg = loadConfig(), now = new Date
   const seen = readJSON(f('state/seen.json'), {});
   const pool = readJSON(f('state/pool.json'), {});
   let usage = readJSON(f('state/usage.json'), {});
-  if (usage.date !== today) usage = { date: today, calls: {}, serial: 0 };
+  usage = { date: today, serial: usage.date === today ? usage.serial : 0, models: usage.models ?? {} };
 
   const missing = [today, tomorrow].filter(d => !fs.existsSync(f('deck', d + '.json')));
   if (!missing.length && buffer.length >= cfg.bufferTarget / 2 && !dryRun) { log('Decks are up to date.'); return { published: [], problems }; }
 
   // ---- 1–3: sources, generation, verification ----
   const accepted = [], rejected = [];
-  const opts = { fetchFn, env, log, ...(wait && { wait }) };
-  const generator = new ModelChain(cfg.generators, cfg, usage.calls, opts);
-  const verifier = new ModelChain(cfg.verifiers, cfg, usage.calls, opts);
-  try {
+  const opts = { fetchFn, env, log, now, ...(wait && { wait }) };
+  const generator = new ModelChain(cfg.generators, cfg, usage.models, opts);
+  const verifier = new ModelChain(cfg.verifiers, cfg, usage.models, opts);
+  if (cfg.usage.paused) log('Paused in config.json: no AI requests. Decks use saved facts only.');
+  else try {
     generator.requireKeys('generator'); 
     verifier.requireKeys('verifier');
     const api = wikiClient(cfg, fetchFn, wait);
@@ -59,6 +60,8 @@ export async function runDaily({ root = ROOT, cfg = loadConfig(), now = new Date
     log('generation stopped: ' + e.message);
   }
 
+  for (const line of usageReport(usage.models, cfg, now)) log('usage: ' + line);
+
   if (dryRun) {
     for (const i of accepted) log('\nACCEPTED ' + JSON.stringify(i, null, 1));
     for (const r of rejected) log('\nREJECTED ' + r.reasons.join(' | ') + '\n  ' + JSON.stringify(r.item));
@@ -71,7 +74,7 @@ export async function runDaily({ root = ROOT, cfg = loadConfig(), now = new Date
   const published = [];
   for (const date of missing) {
     const built = buildDeck(date, buffer, tracks, olderItems(f('deck'), date), cfg);
-    if (!built) { problems.push(`Not enough verified items for a full ${date} deck (${buffer.length} in buffer). Nothing partial was published.`); break; }
+    if (!built) { (cfg.usage.paused ? log : m => problems.push(m))(`Not enough verified items for a full ${date} deck (${buffer.length} in buffer). Nothing partial was published.`); break; }
     const used = new Set(built.used.map(i => i.id));
     buffer.splice(0, buffer.length, ...buffer.filter(i => !used.has(i.id)));
     for (const i of built.used) {

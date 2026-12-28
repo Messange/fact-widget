@@ -7,6 +7,7 @@
     "test": "node --test",
     "daily": "node src/daily.mjs",
     "dry-run": "node src/daily.mjs --dry-run",
+    "usage": "node src/usage.mjs",
     "build-widget": "node src/build-widget.mjs"
   }
 }
