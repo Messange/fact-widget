@@ -474,5 +474,40 @@
   "text": "When the optical phenomenon known as the aureole effect is photographed from an airplane, the picture reveals exactly where the photographer was seated.",
   "source_title": "Aureole effect",
   "date": "2026-12-29"
+ },
+ {
+  "id": "2026-12-29-0001",
+  "type": "fact_or_false",
+  "text": "Steven K. Lamoreaux predicted the Casimir effect in 1948. Hendrik Casimir predicted the effect in 1948. Steven K. Lamoreaux quantitatively measured it in a direct experiment in 1997.",
+  "source_title": "Casimir effect",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "2026-12-29-0002",
+  "type": "fact",
+  "text": "In the binary number system, the repeating representation 0.111... equals 1, just as 0.999... equals 1 in base 10.",
+  "source_title": "0.999...",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "2026-12-29-0003",
+  "type": "fact",
+  "text": "The scientific and hobby study of dandelions is known as taraxacology. Many dandelion species produce seeds asexually by apomixis, resulting in offspring genetically identical to the parent.",
+  "source_title": "Taraxacum",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "2026-12-29-0004",
+  "type": "fact",
+  "text": "In 1955, Gene Dresselhaus discovered that spin-orbit interaction causes energy bands to split in crystal systems lacking inversion symmetry, a phenomenon known as the Dresselhaus effect.",
+  "source_title": "Dresselhaus effect",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "2026-12-29-0005",
+  "type": "fact",
+  "text": "Euryhaline organisms adapt to a wide range of salinities. For instance, the short-finned molly, Poecilia sphenops, can survive in fresh water, brackish water, or salt water.",
+  "source_title": "Euryhaline",
+  "date": "2026-12-30"
  }
 ]

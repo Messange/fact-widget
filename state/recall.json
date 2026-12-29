@@ -350,7 +350,8 @@
    "seed": false
   },
   "firstShown": "2026-12-28",
-  "done": 0
+  "done": 1,
+  "last": "2026-12-30"
  },
  {
   "item": {
@@ -658,7 +659,8 @@
    "seed": false
   },
   "firstShown": "2026-12-28",
-  "done": 0
+  "done": 1,
+  "last": "2026-12-30"
  },
  {
   "item": {
@@ -1297,6 +1299,94 @@
    "seed": false
   },
   "firstShown": "2026-12-29",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-29-0002",
+   "type": "fact",
+   "category": "Math",
+   "quip": "Math leaves no room for ambiguity.",
+   "source_title": "0.999...",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393528945",
+   "short": "In the binary number system, 0.111... is exactly equal to 1.",
+   "full": "In the binary number system, the repeating representation 0.111... equals 1, just as 0.999... equals 1 in base 10.",
+   "question": "In the binary number system, what integer is equal to 0.111...?",
+   "recall_answer": "1",
+   "verified": {
+    "at": "2026-12-29T16:03:52.419Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-30",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-29-0003",
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "Tactical botanists know every weed has a precise designation.",
+   "source_title": "Taraxacum",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1386928652",
+   "short": "The scientific and hobby study of dandelions is known as taraxacology.",
+   "full": "The scientific and hobby study of dandelions is known as taraxacology. Many dandelion species produce seeds asexually by apomixis, resulting in offspring genetically identical to the parent.",
+   "question": "What is the scientific study of dandelions called?",
+   "recall_answer": "Taraxacology",
+   "verified": {
+    "at": "2026-12-29T16:05:04.538Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-30",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-29-0004",
+   "type": "fact",
+   "category": "Science",
+   "quip": "Symmetry in structure prevents unwanted physical unpredictability.",
+   "source_title": "Dresselhaus effect",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1286909437",
+   "short": "In 1955, Gene Dresselhaus discovered energy band splitting in crystals.",
+   "full": "In 1955, Gene Dresselhaus discovered that spin-orbit interaction causes energy bands to split in crystal systems lacking inversion symmetry, a phenomenon known as the Dresselhaus effect.",
+   "question": "Who discovered spin-orbit energy band splitting in crystals in 1955?",
+   "recall_answer": "Gene Dresselhaus",
+   "verified": {
+    "at": "2026-12-29T16:05:04.538Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-30",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-29-0005",
+   "type": "fact",
+   "category": "Survival",
+   "quip": "Adaptability across environments is the ultimate survival trait.",
+   "source_title": "Euryhaline",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1380477212",
+   "short": "The short-finned molly can live in fresh water, brackish water, or salt water.",
+   "full": "Euryhaline organisms adapt to a wide range of salinities. For instance, the short-finned molly, Poecilia sphenops, can survive in fresh water, brackish water, or salt water.",
+   "question": "Which short-finned fish can live in fresh, brackish, and salt water?",
+   "recall_answer": "Poecilia sphenops",
+   "verified": {
+    "at": "2026-12-29T16:05:45.634Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2026-12-30",
   "done": 0
  }
 ]

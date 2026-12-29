@@ -1,0 +1,81 @@
+[
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "Early farmers knew the value of systematic planting.",
+   "source_title": "7th millennium BC",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390070812",
+   "short": "Sedentary rice cultivation spread across the Yangtze in the 7th millennium BC.",
+   "full": "In East Asia during the 7th millennium BC, sedentary rice and millet cultivation spread across the Yangtze and Yellow River basins.",
+   "question": "Which crop spread across the Yangtze basin in the 7th millennium BC?",
+   "recall_answer": "Rice"
+  },
+  "reasons": [
+   "verifier: unsupported: In East Asia during the 7th millennium BC, sedentary rice and millet cultivation spread across the Yangtze and Yellow River basins."
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "A true survivalist takes protein where they find it.",
+   "source_title": "Psittacus",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1387169534",
+   "short": "African grey parrots have been observed eating wild snails.",
+   "full": "African grey parrots feed mainly on palm nuts, seeds, fruit, and leafy matter, but observers have also recorded them eating snails.",
+   "question": "What shelled mollusk have African grey parrots been observed eating?",
+   "recall_answer": "Snails"
+  },
+  "reasons": [
+   "verifier: unsupported: African grey parrots have been observed eating wild snails."
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Math",
+   "quip": "Knowledge of numerical properties is tactical preparation.",
+   "source_title": "Gelfond's constant",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393000095",
+   "claim": "Gelfond's constant is both an irrational and a transcendental number.",
+   "answer": true,
+   "explanation": "The exponential of pi, eπ, is both irrational and transcendental, as derived from the Gelfond–Schneider theorem."
+  },
+  "reasons": [
+   "verifier: verdict not_stated, item says true"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Glowing waters make night navigation much easier to manage.",
+   "source_title": "La Parguera Nature Reserve",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1380257801",
+   "short": "Bahía Fosforecente is one of seven year-round bioluminescent Caribbean sites.",
+   "full": "La Parguera Nature Reserve in Puerto Rico protects Bahía Fosforecente, which is one of only seven year-round bioluminescent places in the Caribbean.",
+   "question": "Which Puerto Rican bay is a year-round bioluminescent Caribbean site?",
+   "recall_answer": "Bahía Fosforecente"
+  },
+  "reasons": [
+   "question: name \"Rican\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Science",
+   "quip": "Accurate observation of atmospheric phenomena prevents tactical errors.",
+   "source_title": "Corona (optical phenomenon)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1367465822",
+   "claim": "Halos are formed by diffraction from tiny water droplets.",
+   "answer": false,
+   "explanation": "Halos are formed by refraction from comparatively large ice crystals, whereas coronae are formed by diffraction."
+  },
+  "reasons": [
+   "verifier: unsupported: Halos are formed by diffraction from tiny water droplets.",
+   "verifier: verdict quote not in source"
+  ]
+ }
+]
