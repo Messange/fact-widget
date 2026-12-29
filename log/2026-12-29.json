@@ -77,5 +77,711 @@
    "verifier: unsupported: Halos are formed by diffraction from tiny water droplets.",
    "verifier: verdict quote not in source"
   ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Survival",
+   "quip": "Earth is the only comfortable post. Prepare accordingly.",
+   "source_title": "Extreme environment",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1375505567",
+   "short": "Every planet in the Solar System except Earth is an extreme environment.",
+   "full": "Examples of extreme environments—habitats very hard to survive in—include deep ocean trenches, outer space, and every planet in the Solar System except Earth.",
+   "question": "Which planet in the Solar System is not an extreme environment?",
+   "recall_answer": "Earth"
+  },
+  "reasons": [
+   "verifier: quote not in source: Examples of extreme environments include deep ocean trenches, outer space, and the environments of every planet in the Solar System except the Earth",
+   "verifier: quote not in source: Examples of extreme environments include deep ocean trenches, outer space, and the environments of every planet in the Solar System except the Earth"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "It tarnishes rapidly in air. Lack of composure is a weakness.",
+   "source_title": "Europium",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393290209",
+   "short": "Europium is the most chemically reactive of all the lanthanide metals.",
+   "full": "Europium is a soft, silvery-white lanthanide metal that tarnishes rapidly in air and is the most chemically reactive of the lanthanides.",
+   "question": "Which lanthanide metal is the most chemically reactive?",
+   "recall_answer": "Europium"
+  },
+  "reasons": [
+   "verifier: quote not in source: it is the most chemically reactive of the lanthanides",
+   "verifier: quote not in source: soft, silvery-white lanthanide metal that tarnishes rapidly in air | it is the most chemically reactive of the lanthanides",
+   "verifier: quote not in source: it is the most chemically reactive of the lanthanides"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Fourteen seconds is barely enough time to inspect a root cellar.",
+   "source_title": "Darmstadtium",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390322206",
+   "short": "Darmstadtium's most stable isotope has a half-life of about 14 seconds.",
+   "full": "Darmstadtium is an extremely radioactive synthetic element whose most stable known isotope, darmstadtium-281, has a half-life of approximately 14 seconds.",
+   "question": "What is the half-life of darmstadtium-281?",
+   "recall_answer": "Approximately 14 seconds"
+  },
+  "reasons": [
+   "verifier: quote not in source: Darmstadtium is an extremely radioactive synthetic element whose most stable known isotope, darmstadtium-281, has a half-life of approximately 14 seconds"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Precision in numbers is precision in rations.",
+   "source_title": "Factorial prime",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1375576888",
+   "short": "In June 2025, 24 unique factorial primes of the form n! + 1 were known.",
+   "full": "A factorial prime is a prime number one less or one more than a factorial; as of June 2025, 24 unique factorial primes of the form n! + 1 are known.",
+   "question": "What is a prime number one less or one more than a factorial?",
+   "recall_answer": "A factorial prime"
+  },
+  "reasons": [
+   "verifier: quote not in source: as of June 2025. ... (resulting in 24 unique factorial primes - the prime 2 occurs twice)",
+   "verifier: quote not in source: A factorial prime is a prime number that is one less or one more than a factorial | as of June 2025. ... (resulting in 24 unique factorial primes - the prime 2 occurs twice)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "Measuring the planet takes discipline. Most people cannot measure a shed.",
+   "source_title": "Arabic mile",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1362259404",
+   "short": "In 833, scholar Al-Farghani calculated Earth's circumference as 20,400 miles.",
+   "full": "In 833, Arabian scholar Al-Farghani gave 20,400 miles as Earth's circumference, using an Arabian mile equal to 4,000 cubits.",
+   "question": "How many cubits equaled one Arabian mile according to Al-Farghani?",
+   "recall_answer": "4,000 cubits"
+  },
+  "reasons": [
+   "verifier: quote not in source: Al-Farghani gave 20,400 miles as the circumference of the Earth ... in 833",
+   "verifier: quote not in source: Al-Farghani gave 20,400 miles as the circumference of the Earth ... in 833 | Al-Farghani of the ninth century (AD) tells us that 1 mile is equal to 4000 cubits"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Precision matters. Clocks must run true, even in the field.",
+   "source_title": "Second",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393569108",
+   "short": "An SI second is defined by 9,192,631,770 cycles of a caesium-133 atom transition.",
+   "full": "The formal SI second is defined by taking the fixed numerical value of the unperturbed ground-state hyperfine transition frequency of the Cs-133 atom to be 9192631770 when expressed in the unit hertz.",
+   "question": "Which atom's hyperfine transition frequency defines the formal SI second?",
+   "recall_answer": "Caesium-133"
+  },
+  "reasons": [
+   "short: 81 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Nutritional discipline keeps the body running like a fortified machine.",
+   "source_title": "Mineral (nutrient)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392003410",
+   "short": "The five major minerals in the human body are calcium, phosphorus and three more.",
+   "full": "The five major minerals in the human body are calcium, phosphorus, potassium, sodium, and magnesium, while four organogenic elements make up roughly 96% of the human body by weight.",
+   "question": "Which five elements are the major minerals in the human body?",
+   "recall_answer": "Calcium, phosphorus, potassium, sodium, and magnesium"
+  },
+  "reasons": [
+   "short: 81 chars, limit 80",
+   "short: number 3 not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "I do not buy from door-to-door visitors. I inspect the perimeter instead.",
+   "source_title": "Peddler",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1378183120",
+   "short": "In the 19th-century United States, traveling peddlers were called drummers.",
+   "full": "In the 19th-century United States, the word drummer was frequently used to refer to a traveling salesman or peddler who peddled door-to-door goods.",
+   "question": "What word was used in the 19th-century US for a peddler or traveling salesman?",
+   "recall_answer": "Drummer"
+  },
+  "reasons": [
+   "question: name \"US\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "I look at clouds and see only weather patterns to exploit.",
+   "source_title": "Hidden face",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1369768053",
+   "short": "Pareidolia is the perception of a recognizable pattern in something different.",
+   "full": "Pareidolia is the recognition or perception of a specific pattern or form in something essentially different, such as seeing hidden faces in objects or landscapes.",
+   "question": "What is the term for perceiving a specific pattern like a face in other objects?",
+   "recall_answer": "Pareidolia"
+  },
+  "reasons": [
+   "verifier: unsupported: Pareidolia is the perception of a recognizable pattern in something different."
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "A disciplined diet avoids toxic breath. Measure every microgram.",
+   "source_title": "Selenium",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392219518",
+   "short": "Chronic intake of over 800 μg of selenium per day causes garlic breath.",
+   "full": "Chronic intake of more than 800 μg of selenium per day is toxic to humans, leading to selenosis with symptoms like garlic breath, fatigue, diarrhea, hair loss, joint pain, and nail brittleness.",
+   "question": "What element causes garlic breath and hair loss when consumed over 800 μg daily?",
+   "recall_answer": "Selenium"
+  },
+  "reasons": [
+   "full: avoid list (toxic)",
+   "quip: avoid list (toxic)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Superior memory retention. An admirable working animal.",
+   "source_title": "Rico (dog)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1366960970",
+   "short": "A Border Collie named Rico remembered item names for four weeks.",
+   "full": "A Border Collie named Rico understood over 200 simple words, successfully retrieved an average of 37 out of 40 items, and could remember items' names for four weeks after his last exposure.",
+   "question": "How many weeks could the Border Collie Rico remember items' names after exposure?",
+   "recall_answer": "Four weeks"
+  },
+  "reasons": [
+   "question: 81 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Zero cannot be ignored in calculations. Or in perimeter defense.",
+   "source_title": "Multiplicative digital root",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1385944829",
+   "short": "Multiplicative digital roots in base 10 can be 0 to 9, unlike digital roots.",
+   "full": "In base 10, multiplicative digital roots can range from 0 to 9, whereas standard digital roots can only result in numbers from 1 to 9.",
+   "question": "What number can a base-10 multiplicative digital root be that a digital root cannot?",
+   "recall_answer": "0"
+  },
+  "reasons": [
+   "question: 84 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "A fork in the path reveals who possesses superior tactical reasoning.",
+   "source_title": "T-maze",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1357447894",
+   "short": "A T-maze uses a simple forked passage to test rodent memory and spatial learning.",
+   "full": "In behavioral science, a T-maze or Y-maze provides rodents with a simple forked passage to test reference memory, working memory, and spatial learning through stimuli.",
+   "question": "Which simple apparatus tests rodent spatial learning via a forked passage?",
+   "recall_answer": "A T-maze (or Y-maze)"
+  },
+  "reasons": [
+   "short: 81 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Infinite steps that end at two. Efficient and contained.",
+   "source_title": "Arithmetico-geometric sequence",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1377609998",
+   "short": "Gabriel's staircase is an infinite arithmetico-geometric series that sums to 2.",
+   "full": "The infinite arithmetico-geometric series known as Gabriel's staircase sums the elements of the sequence 0/1, 1/2, 2/4, 3/8, 4/16, 5/32, and evaluates exactly to 2.",
+   "question": "What is the exact sum of the infinite series known as Gabriel's staircase?",
+   "recall_answer": "2"
+  },
+  "reasons": [
+   "full: number 0 not in source",
+   "full: number 4 not in source",
+   "full: number 3 not in source",
+   "full: number 8 not in source",
+   "full: number 16 not in source",
+   "full: number 5 not in source",
+   "full: number 32 not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "Reusing old names for new standards creates unnecessary confusion.",
+   "source_title": "Italian units of measurement",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1356209631",
+   "short": "Milan adopted the metric system in 1803 during the Napoleonic Wars.",
+   "full": "Milan adopted the metric system in 1803 during the Napoleonic Wars, though it reused the names of older units instead of abandoning them.",
+   "question": "Which city adopted the metric system in 1803 during the Napoleonic Wars?",
+   "recall_answer": "Milan"
+  },
+  "reasons": [
+   "short: avoid list (Wars)",
+   "full: avoid list (Wars)",
+   "question: avoid list (Wars)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "A container you can fill with paint, but never finish painting the outside of.",
+   "source_title": "Gabriel's horn",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383966928",
+   "short": "Gabriel's horn has an infinite surface area but a finite volume.",
+   "full": "The geometric figure Gabriel's horn, also called Torricelli's trumpet, possesses an infinite surface area despite containing a strictly finite volume.",
+   "question": "Which geometric shape features infinite surface area but finite volume?",
+   "recall_answer": "Gabriel's horn"
+  },
+  "reasons": [
+   "verifier: quote not in source: Gabriel's horn ... has infinite surface area but finite volume"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Order extracted from primes. Highly disciplined.",
+   "source_title": "Backhouse's constant",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1337626679",
+   "short": "Backhouse's constant is calculated using prime numbers as coefficients.",
+   "full": "Backhouse's constant, valued at approximately 1.456074948, is defined using a power series whose successive coefficients are prime numbers.",
+   "question": "Which sequence of numbers provides the successive coefficients for Backhouse's constant?",
+   "recall_answer": "Prime numbers"
+  },
+  "reasons": [
+   "question: 88 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "A preserved plum in your pocket ensures total vehicular readiness.",
+   "source_title": "Kiamoy",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391896179",
+   "short": "Filipino kiamoy treats are commonly eaten as a remedy for car sickness.",
+   "full": "Kiamoy, a Filipino treat made with dried fruits preserved in brine and vinegar, is commonly eaten as a remedy for car sickness.",
+   "question": "What form of motion-related illness is commonly treated by eating kiamoy?",
+   "recall_answer": "Car sickness"
+  },
+  "reasons": [
+   "question: avoid list (illness)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "Basalt fortifications should be maintained, not recycled into docks.",
+   "source_title": "Jeju Fortress",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391652083",
+   "short": "Jeju Fortress walls were demolished in 1926 to expand the city's port.",
+   "full": "The Jeju Fortress walls were finally demolished in 1926, when material from the fortifications was repurposed to expand the city's port.",
+   "question": "What city facility was expanded using stone from the Jeju Fortress walls in 1926?",
+   "recall_answer": "The city's port"
+  },
+  "reasons": [
+   "question: 81 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Science",
+   "quip": "Hiding in plain sight requires proper classification.",
+   "source_title": "Mimicry in vertebrates",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392281353",
+   "claim": "Camouflage is meant to be seen by other animals, unlike mimicry.",
+   "answer": false,
+   "explanation": "Mimicry is meant to be seen by a dupe, while animals use camouflage to remain hidden."
+  },
+  "reasons": [
+   "verifier: verdict true, item says false"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Survival",
+   "quip": "A practical beverage. Clean fluids are essential for survival.",
+   "source_title": "Nettle beer",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1385374985",
+   "short": "Nettle beer's alcohol content was enough to kill bacteria in 19th-century water.",
+   "full": "In the 19th-century UK, nettle beer contained less than 2% alcohol, but that was sufficient to kill bacteria and make it safer to drink than some water sources.",
+   "question": "Which plant brew was safer than some 19th-century UK water sources due to alcohol?",
+   "recall_answer": "Nettle beer"
+  },
+  "reasons": [
+   "short: avoid list (kill)",
+   "full: avoid list (kill)",
+   "question: 82 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Predictable rodent paths make perimeter defense simple.",
+   "source_title": "Mice problem",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1316562080",
+   "short": "Four mice on a unit square chasing each other at unit speed meet in one unit.",
+   "full": "In the classic mice problem on a unit square, mice chasing their neighbors at unit speed meet after one unit of time because the distance between neighbors decreases at a unit speed.",
+   "question": "How long does it take unit-speed mice on a unit square corners to meet?",
+   "recall_answer": "One unit of time"
+  },
+  "reasons": [
+   "short: number 4 not in source",
+   "short: name \"Four\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Survival",
+   "quip": "Proper meat preservation keeps a pantry ready for any crisis.",
+   "source_title": "Wiltshire cure",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1323048152",
+   "short": "Wiltshire cure bacon shifted from a dry salt rub to a brine soak during WW1.",
+   "full": "Developed in Calne, Wiltshire, the Wiltshire cure originally cured bacon dry in salt for 10–14 days. Since the First World War, it has switched entirely to a wet cure soaking meat in brine for 4–5 days.",
+   "question": "How long is meat soaked in brine under modern Wiltshire curing?",
+   "recall_answer": "4–5 days"
+  },
+  "reasons": [
+   "short: number 1 not in source",
+   "short: name \"WW1\" not in source",
+   "full: avoid list (War)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Science",
+   "quip": "Volatile elements demand absolute respect and heavy-duty storage.",
+   "source_title": "Caesium",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389050549",
+   "claim": "Caesium is chemically inert and will not react with water below 0 °C.",
+   "answer": false,
+   "explanation": "Caesium is pyrophoric and reacts with water even down to −116 °C (−177 °F)."
+  },
+  "reasons": [
+   "claim: number 0 not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "A grid must maintain strict order. Chaos is unacceptable.",
+   "source_title": "Magic square",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393399155",
+   "short": "Counting all magic squares is an unsolved math problem for orders above 5.",
+   "full": "In mathematics, the full enumeration of higher-order magic squares remains an open challenge for all orders where n is greater than 5.",
+   "question": "Above what order number does enumerating magic squares remain an open challenge?",
+   "recall_answer": "5"
+  },
+  "reasons": [
+   "short: name \"Counting\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Tech",
+   "quip": "Thin margins can still provide unmatched durability.",
+   "source_title": "Carbon film (technology)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1179825748",
+   "claim": "Carbon film coatings have thicknesses of just a few micrometres.",
+   "answer": true,
+   "explanation": "Carbon films are deposited in the form of thin films with thicknesses of just a few micrometres."
+  },
+  "reasons": [
+   "verifier: quote not in source: Carbon films are deposited in the form of thin films with film thicknesses of just a few micrometres.",
+   "verifier: verdict not_stated, item says true"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Survival",
+   "quip": "Knowing which wild vegetation supplies pungent calories is essential.",
+   "source_title": "Barbarea orthoceras",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1329737595",
+   "short": "American yellowrocket has edible leaves and roots tasting like horseradish.",
+   "full": "American yellowrocket, Barbarea orthoceras, features leaves that can be consumed raw or cooked, while its roots can have a horseradish-like flavor.",
+   "question": "What wild plant has leaves eaten raw or cooked and horseradish-like roots?",
+   "recall_answer": "American yellowrocket (Barbarea orthoceras)"
+  },
+  "reasons": [
+   "verifier: quote not in source: American yellowrocket, Barbarea orthoceras, features leaves that can be consumed raw or cooked, while its roots can have a horseradish-like flavor."
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "Surveying the land precisely prevents boundary disputes with neighbors.",
+   "source_title": "Umbilicus (reference point)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1292760489",
+   "short": "Roman city planners used a central reference point called an umbilicus.",
+   "full": "In Roman city planning, the umbilicus urbis served as the reference point to map out city spaces and sacred boundaries, positioned where the cardo maximus and decumanus maximus intersected.",
+   "question": "What central reference point did Roman planners use to map out cities?",
+   "recall_answer": "Umbilicus (or umbilicus urbis)"
+  },
+  "reasons": [
+   "verifier: quote not in source: the umbilicus ... represented the reference point used by the city planners to map out the city spaces, including the pomerium | The standard city plan included two major thoroughfares, decumanus maximus and cardo maximus, intersecting at the umbilicus"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Science",
+   "quip": "Density matters. Lightness can be a liability if you are unprepared.",
+   "source_title": "Lithium",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391270815",
+   "claim": "Lithium is the densest solid element under standard conditions.",
+   "answer": false,
+   "explanation": "Under standard conditions, lithium is actually the least dense metal and the least dense solid element."
+  },
+  "reasons": [
+   "verifier: verdict quote not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Science",
+   "quip": "Temperature control is crucial for any harvest.",
+   "source_title": "Boletus nobilissimus",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1332835634",
+   "claim": "Boletus nobilissimus grows in open oak forests after warm weather of 30 °C or more.",
+   "answer": true,
+   "explanation": "Boletus nobilissimus is found in abundance in open oak forests following heavy rains and warm weather of 30 °C or more."
+  },
+  "reasons": [
+   "claim: 83 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Accuracy in calculations prevents operational failure.",
+   "source_title": "Pi",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392963377",
+   "short": "In the 5th century AD, Chinese mathematicians approximated pi to seven digits.",
+   "full": "Using geometrical techniques in the 5th century AD, Chinese mathematicians approximated the value of pi to seven digits.",
+   "question": "How many digits did Chinese mathematicians approximate pi to in the 5th century AD?",
+   "recall_answer": "Seven digits"
+  },
+  "reasons": [
+   "question: 83 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Flawless execution requires precise spatial awareness.",
+   "source_title": "Sphere eversion",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392287740",
+   "short": "A sphere can be turned inside out continuously without cutting or creasing it.",
+   "full": "In differential topology, a sphere can be smoothly and continuously turned inside out in three-dimensional space without cutting, tearing, or creating any crease, allowing self-intersections.",
+   "question": "What process turns a mathematical sphere inside out without tearing it?",
+   "recall_answer": "Sphere eversion"
+  },
+  "reasons": [
+   "quip: avoid list (execution)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Numbers do not lie. They reveal tactical potential.",
+   "source_title": "Taxicab number",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1381353516",
+   "short": "The number 1729 is the smallest integer expressible as two cubes in two ways.",
+   "full": "The number 1729 is the smallest positive integer that can be expressed as a sum of two positive integer cubes in two distinct ways: 1 cubed plus 12 cubed, and 9 cubed plus 10 cubed.",
+   "question": "What is the smallest number expressible as the sum of two cubes in two ways?",
+   "recall_answer": "1729"
+  },
+  "reasons": [
+   "full: number 1 not in source",
+   "full: number 12 not in source",
+   "full: number 9 not in source",
+   "full: number 10 not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Farming",
+   "quip": "Large harvests bring financial self-reliance.",
+   "source_title": "Mortgage Lifter",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383412409",
+   "short": "The original Mortgage Lifter tomato could weigh up to two pounds.",
+   "full": "Developed by William Estler in 1922, the original Mortgage Lifter tomato cultivar features a mild sweet flavor and can weigh as much as two pounds.",
+   "question": "Which 1922 tomato cultivar can weigh up to two pounds?",
+   "recall_answer": "Mortgage Lifter"
+  },
+  "reasons": [
+   "full: name \"William\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Rapid thermal changes yield unique physical properties.",
+   "source_title": "Order and disorder",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1354198317",
+   "short": "Quenching a liquid produces glass, which is an example of a quenched state.",
+   "full": "In physics, when a disordered state is not in thermodynamic equilibrium, it is called quenched disorder; glass is obtained by quenching, or supercooling, a liquid.",
+   "question": "What material is produced by supercooling or quenching a liquid?",
+   "recall_answer": "Glass"
+  },
+  "reasons": [
+   "verifier: quote not in source: when a disordered state is not in thermodynamic equilibrium, one speaks of quenched disorder | glass is obtained by quenching (supercooling) a liquid"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Survival",
+   "quip": "Fumble-free gear fasteners save vital frostbite-prevention time.",
+   "source_title": "Cord lock",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391053074",
+   "short": "Plastic cord locks allow mountaineers to adjust gear with heavy gloves on.",
+   "full": "Plastic cord locks permit mountaineers to tighten drawstrings on clothing and equipment without tying knots, which is vital in cold conditions when hands are in heavy gloves.",
+   "question": "What fast device lets mountaineers tighten drawstrings without knots?",
+   "recall_answer": "Cord lock"
+  },
+  "reasons": [
+   "verifier: quote not in source: Plastic cord lock ... attaches to drawstrings and tightens without the use of knots | Cord locks allow mountaineers to fasten clothing and camping equipment quickly in cold conditions when the fingers are encased in heavy gloves"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Science",
+   "quip": "Understanding thermodynamic irreversibility prevents crop heat loss.",
+   "source_title": "Thermoelectric effect",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382778311",
+   "claim": "Joule heating is generally classified as a thermoelectric effect.",
+   "answer": false,
+   "explanation": "Joule heating is not generally termed a thermoelectric effect because it is thermodynamically irreversible, unlike the Peltier-Seebeck and Thomson effects."
+  },
+  "reasons": [
+   "verifier: verdict true, item says false"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Numbers follow hidden patterns. A wise farmer measures everything.",
+   "source_title": "Erdős arcsine law",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1225546208",
+   "short": "The Erdős arcsine law relates prime divisors to the arcsine distribution.",
+   "full": "Formulated by Paul Erdős in 1969, the Erdős arcsine law states that the prime divisors of a number have a distribution related to the arcsine distribution.",
+   "question": "Which distribution describes prime divisors in the Erdős arcsine law?",
+   "recall_answer": "Arcsine distribution"
+  },
+  "reasons": [
+   "full: name \"Formulated\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Space",
+   "quip": "Fluid dynamics change off Earth. Preparation requires studying every environment.",
+   "source_title": "Low-gravity process engineering",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379718725",
+   "short": "Mercury and Gemini missions in the 1960s first studied fluids in microgravity.",
+   "full": "Experiments during the Mercury and Gemini programs in the 1960s provided humanity's first insights into how fluids behave in microgravity.",
+   "question": "Which 1960s space programs provided the first insights into microgravity fluids?",
+   "recall_answer": "Mercury and Gemini"
+  },
+  "reasons": [
+   "verifier: quote not in source: Experiments during the Mercury and Gemini programs in the 1960s provided humanity's first insights into how fluids behave in microgravity"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Tactics can flip failure into victory if executed properly.",
+   "source_title": "Parrondo's paradox",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1381623132",
+   "short": "Alternating between two losing games can create a net winning strategy.",
+   "full": "Parrondo's paradox demonstrates that combining two individually losing coin-flip games can create a net winning strategy by shifting players into advantageous states.",
+   "question": "What paradox shows that combining two losing strategies yields a winning one?",
+   "recall_answer": "Parrondo's paradox"
+  },
+  "reasons": [
+   "quip: avoid list (executed)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Numbers do not lie. Order must be maintained.",
+   "source_title": "Harmonic divisor number",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1366759115",
+   "short": "Øystein Ore conjectured 1 is the only odd harmonic divisor number.",
+   "full": "Øystein Ore showed every perfect number is a harmonic divisor number and conjectured there are no odd harmonic divisor numbers except for 1.",
+   "question": "What is conjectured to be the only odd harmonic divisor number?",
+   "recall_answer": "1"
+  },
+  "reasons": [
+   "verifier: quote not in source: Øystein Ore showed every perfect number is a harmonic divisor number and conjectured that there are no odd harmonic divisor numbers other than 1"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Farming",
+   "quip": "Poorly designed incentives destroy viable crop yields.",
+   "source_title": "Sowing Life",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1385102160",
+   "short": "Mexico's Sowing Life program prompted farmers to cut down healthy trees.",
+   "full": "Mexico's Sowing Life program accidentally incentivized deforestation when farmers cut down healthy trees to qualify for land subsidies, clearing 72,830 hectares.",
+   "question": "Which Mexican program led farmers to cut down trees to gain subsidies?",
+   "recall_answer": "Sowing Life"
+  },
+  "reasons": [
+   "short: name \"Mexico's\" not in source",
+   "full: name \"Mexico's\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Tech",
+   "quip": "Continuous monitoring of stored provisions is basic survival practice.",
+   "source_title": "Smart refrigerator",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1374546244",
+   "claim": "A 2021 study tested smart fridges using cameras to track inventory.",
+   "answer": true,
+   "explanation": "A 2021 IEEE study tested a smart-refrigerator system using multiple cameras and neural networks to identify items entering and leaving."
+  },
+  "reasons": [
+   "verifier: verdict not_stated, item says true"
+  ]
  }
 ]

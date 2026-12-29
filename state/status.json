@@ -1,13 +1,10 @@
 {
- "at": "2026-12-29T15:53:51.476Z",
- "accepted": 5,
- "rejected": 5,
- "buffer": 0,
- "published": [
-  "2026-12-30"
- ],
+ "at": "2026-12-29T21:54:54.301Z",
+ "accepted": 51,
+ "rejected": 43,
+ "buffer": 51,
+ "published": [],
  "problems": [
-  "no usable model left (gemini/gemini-4-hydrogen: HTTP 503 [{ \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ]; gemini/gemini-3.8-flash: HTTP 503 [{ \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ]; gemini/gemini-3.6-flash: HTTP 503 [{ \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ])",
-  "2026-12-30: 54 slots repeat older facts because the buffer ran low."
+  "no usable model left (gemini/gemini-4-hydrogen: The operation was aborted due to timeout)"
  ]
 }
