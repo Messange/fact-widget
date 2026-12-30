@@ -546,5 +546,294 @@
   "reasons": [
    "verifier: off topic"
   ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "Misleading labels are a tactical liability.",
+   "source_title": "Lexicostatistics",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1349830570",
+   "short": "The term lexicostatistics uses mathematical equations, not statistics.",
+   "full": "Despite its name, lexicostatistics uses mathematical equations rather than statistics to compare the percentage of lexical cognates between languages.",
+   "question": "What does lexicostatistics use instead of statistics?",
+   "recall_answer": "Mathematical equations"
+  },
+  "reasons": [
+   "verifier: quote not in source: Despite its name, lexicostatistics uses mathematical equations rather than statistics to compare the percentage of lexical cognates between languages"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Space",
+   "quip": "The ancients tracked the sky better than most track their own pantries.",
+   "source_title": "Octaeteris",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1329561170",
+   "short": "An octaeteris is an eight-year cycle that aligns Moon phases and Venus.",
+   "full": "An octaeteris is an eight-year cycle after which the Moon's phase repeats on nearly the same calendar date, while also aligning with five Venusian visibility cycles and thirteen Venusian orbits.",
+   "question": "How many solar years make up an octaeteris cycle?",
+   "recall_answer": "Eight"
+  },
+  "reasons": [
+   "verifier: quote not in source: octaeteris ... is the period of eight solar years after which the moon phase occurs on the same day of the year | also in a very good synchronicity with five Venusian visibility cycles"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "History",
+   "quip": "Know which rooms are still standing before you book a seat.",
+   "source_title": "Auditorium Building",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393817019",
+   "claim": "The Auditorium Building's theater was converted into classrooms.",
+   "answer": false,
+   "explanation": "The theater still exists; only the former offices and hotel were converted into classrooms for Roosevelt University."
+  },
+  "reasons": [
+   "verifier: verdict true, item says false"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Tech",
+   "quip": "Never drive heavy equipment onto untested soil.",
+   "source_title": "Bevameter",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1230013342",
+   "short": "A bevameter measures soil strength using a plate the size of a wheel.",
+   "full": "A bevameter measures the mechanical properties of soil for vehicle mobility using penetration and shear tests, with a contact area sized to match the wheel or track.",
+   "question": "What does a bevameter measure for vehicle mobility studies?",
+   "recall_answer": "Mechanical properties of soil"
+  },
+  "reasons": [
+   "verifier: unsupported: A bevameter measures soil strength using a plate the size of a wheel."
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Farming",
+   "quip": "Recruiting termites for soil prep is bold. I respect it.",
+   "source_title": "Zaï",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1358463831",
+   "short": "Zaï farming pits attract termites and boost crop yields by up to 500 percent.",
+   "full": "In the Zaï farming technique, pits filled with manure attract termites whose tunnels break up the soil, improving yields of trees, sorghum, and millet by up to 500 percent.",
+   "question": "By how much can Zaï holes improve crop yields?",
+   "recall_answer": "Up to 500 percent"
+  },
+  "reasons": [
+   "full: avoid list (manure)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Science",
+   "quip": "Half-measures have no place in cellular biology.",
+   "source_title": "Protoplast",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1365945655",
+   "claim": "Protoplasts retain part of their cell wall, unlike spheroplasts.",
+   "answer": false,
+   "explanation": "Protoplasts have their cell wall completely removed, while spheroplasts retain part of their cell wall."
+  },
+  "reasons": [
+   "quip: number 0.5 not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Useful for keeping inventory upside down.",
+   "source_title": "Strobogrammatic number",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393411689",
+   "short": "A strobogrammatic number looks the same when rotated by 180 degrees.",
+   "full": "A strobogrammatic number, such as 69, 96, or 1001, is rotationally symmetric and appears the same right-side up and upside down.",
+   "question": "What is a number that looks the same when rotated by 180 degrees called?",
+   "recall_answer": "A strobogrammatic number"
+  },
+  "reasons": [
+   "verifier: quote not in source: A strobogrammatic number is a number whose numeral is rotationally symmetric, so that it appears the same when rotated by 180 degrees. | e.g., 69, 96, 1001 | appears the same right-side up and upside down"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Unpreparedness is unacceptable, even for an element.",
+   "source_title": "Fermium",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1386938584",
+   "short": "Pure fermium metal has never been prepared, despite being element 100.",
+   "full": "Fermium, atomic number 100, is the heaviest element formed by neutron bombardment of lighter elements, yet pure fermium metal has not been prepared yet.",
+   "question": "Which element with atomic number 100 has never been prepared as a pure metal?",
+   "recall_answer": "Fermium"
+  },
+  "reasons": [
+   "full: avoid list (bombardment)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "That is a lot of land to fence. I respect the ambition.",
+   "source_title": "Tsarist Russia",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392691153",
+   "short": "Between 1550 and 1700, Russia grew 35,000 square kilometres annually.",
+   "full": "Between 1550 and 1700, Tsarist Russia grew on average 35,000 square kilometres (14,000 sq mi) annually, primarily eastwards into Siberia.",
+   "question": "How much did Russia grow annually on average from 1550 to 1700?",
+   "recall_answer": "35,000 square kilometres (14,000 sq mi)"
+  },
+  "reasons": [
+   "verifier: quote not in source: Between 1550 and 1700, Russia grew on average 35,000 square kilometres (14,000 sq mi) annually, primarily eastwards into Siberia."
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "A good bridge outlasts its builder. Just like a root cellar.",
+   "source_title": "Roman bridge",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1374377080",
+   "short": "Ancient Romans were the first civilization to build large, permanent bridges.",
+   "full": "The ancient Romans were the first civilization to build large, permanent bridges, and most stone bridges used concrete, the first use of concrete in bridge-building.",
+   "question": "Who was the first civilization to build large, permanent bridges?",
+   "recall_answer": "The ancient Romans"
+  },
+  "reasons": [
+   "verifier: quote not in source: The ancient Romans were the first civilization to build large, permanent bridges, and most used concrete, the first use of this material in bridge-building."
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Tech",
+   "quip": "Binary is fine, but decimal gets the harvest counted faster.",
+   "source_title": "Decimal computer",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389979117",
+   "claim": "Early decimal computers operated on numbers in decimal instead of binary.",
+   "answer": true,
+   "explanation": "Decimal computers represented and operated on numbers and addresses in decimal format instead of binary, and were common through the 1960s and into the 1970s."
+  },
+  "reasons": [
+   "verifier: quote not in source: represents and operated on numbers and addresses in decimal format – instead of binary | Decimal computers were common from the early machines through the 1960s and into the 1970s",
+   "verifier: verdict not_stated, item says true"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Survival",
+   "quip": "Free climate control. Just open two windows and let the wind work.",
+   "source_title": "Cross ventilation",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392218700",
+   "short": "Cross ventilation is powered by wind and requires no energy input.",
+   "full": "Cross ventilation uses wind entering one opening and exiting another on the opposite side, requiring no energy input. In Germany, this is called lüften and Stoßlüften.",
+   "question": "What is cross ventilation called in Germany?",
+   "recall_answer": "lüften and Stoßlüften"
+  },
+  "reasons": [
+   "quip: number 2 not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Farming",
+   "quip": "I prefer to relocate bees with a calm voice, but a vacuum works.",
+   "source_title": "Bee vac",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1373789333",
+   "short": "A bee vac sucks up live honeybees into a solid bin without harming them.",
+   "full": "A bee vac is a vacuum cleaner designed to suck up live honeybees without killing or damaging them, using a solid reception bin instead of a dustbag.",
+   "question": "What does a bee vac use instead of a dustbag?",
+   "recall_answer": "A solid reception bin"
+  },
+  "reasons": [
+   "full: avoid list (killing)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Invisible energy revealing new elements. Science is relentless.",
+   "source_title": "Polonium",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393518817",
+   "short": "Polonium was the first element discovered solely by its strong radioactivity.",
+   "full": "Discovered on 18 August 1898 by Marie Skłodowska-Curie and Pierre Curie, polonium was the first element identified solely by its strong radioactivity and was named after Poland.",
+   "question": "Which element was the first to be discovered solely by its radioactivity?",
+   "recall_answer": "Polonium"
+  },
+  "reasons": [
+   "verifier: quote not in source: Polonium was the first element to be discovered in this way.",
+   "verifier: quote not in source: Polonium was discovered on 18 August 1898 by Marie Skłodowska-Curie and Pierre Curie | Polonium was the first element to be discovered in this way | Polonium was named after Marie Skłodowska-Curie's homeland of Poland"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Science",
+   "quip": "Heat ruins everything, including magnetic order. Keep your cellar cool.",
+   "source_title": "Antiferromagnetism",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392127368",
+   "claim": "Antiferromagnetic order only exists above the Néel temperature.",
+   "answer": false,
+   "explanation": "Antiferromagnetic order vanishes at and above the Néel temperature, where the material typically becomes paramagnetic."
+  },
+  "reasons": [
+   "verifier: quote not in source: Antiferromagnetic order vanishes at and above the Néel temperature – named after Louis Néel | Above the Néel temperature, the material is typically paramagnetic",
+   "verifier: verdict quote not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Nothing pulls you in. Something higher up is always pushing.",
+   "source_title": "Suction",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393041298",
+   "short": "From a physics view, suction does not pull objects; higher pressure pushes them.",
+   "full": "In physics, suction is not a pulling force. When pressure is lowered in one area, the fluid or gas in the higher-pressure region pushes toward it, because a perfect vacuum has zero pressure.",
+   "question": "In physics, what actually causes movement during suction?",
+   "recall_answer": "Higher pressure pushing toward lower pressure"
+  },
+  "reasons": [
+   "verifier: quote not in source: suction is not a pulling force | When pressure is lowered in one area, the fluid or gas in the higher-pressure region pushes toward it | If all gas or fluid is removed, the result is a perfect vacuum, corresponding to zero absolute pressure"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Survival",
+   "quip": "Patience and repeated boiling. Just like preparing a proper beet.",
+   "source_title": "Tyndallization",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389253591",
+   "short": "Tyndallization sterilizes food by boiling it for 15 minutes three days in a row.",
+   "full": "Tyndallization sterilizes heat-sensitive items like plant seeds by boiling them for 15 minutes three days in a row, letting surviving spores germinate between heatings so the next day kills them.",
+   "question": "How many days in a row does tyndallization boil a substance?",
+   "recall_answer": "Three days in succession"
+  },
+  "reasons": [
+   "full: avoid list (kills)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "Even in ruins, a few words survive. Always keep records.",
+   "source_title": "Corpus language",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1376459410",
+   "short": "German linguists call barely recorded extinct languages 'rubble languages.'",
+   "full": "Languages known only from a few words and phrases are called Trümmersprache, literally 'rubble languages,' in German linguistics. Examples include Etruscan and Vandalic.",
+   "question": "What do German linguists literally call barely attested extinct languages?",
+   "recall_answer": "Rubble languages"
+  },
+  "reasons": [
+   "verifier: quote not in source: Languages known only from a few words and phrases are called Trümmersprache, literally \"rubble languages,\" in German linguistics.",
+   "verifier: quote not in source: Languages known only from a few words and phrases are called Trümmersprache, literally \"rubble languages,\" in German linguistics. Examples include Etruscan and Vandalic.",
+   "verifier: quote not in source: Languages known only from a few words and phrases are called Trümmersprache, literally \"rubble languages,\" in German linguistics."
+  ]
  }
 ]

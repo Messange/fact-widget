@@ -513,5 +513,415 @@
    "verifier": "groq/openai/gpt-oss-120b"
   },
   "seed": false
+ },
+ {
+  "id": "2026-12-30-0028",
+  "type": "fact",
+  "category": "Space",
+  "quip": "Even irregular moons need a solid perimeter.",
+  "source_title": "Himalia (moon)",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393322377",
+  "short": "Himalia is Jupiter's largest irregular moon, at around 140 km wide.",
+  "full": "Himalia is the largest irregular satellite of Jupiter, with a diameter of around 140 km (90 mi). Its spectrum shows ammoniated phyllosilicates, indicating a composition similar to Ceres.",
+  "question": "What is the largest irregular satellite of Jupiter?",
+  "recall_answer": "Himalia",
+  "verified": {
+   "at": "2026-12-30T21:46:38.426Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0029",
+  "type": "fact",
+  "category": "Science",
+  "quip": "A survivalist microbe. I respect the preparation.",
+  "source_title": "Bacillus subtilis",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393915805",
+  "short": "Bacillus subtilis forms tough endospores to survive extreme conditions.",
+  "full": "The bacterium Bacillus subtilis can form a tough, protective endospore that lets it tolerate extreme environmental conditions, and it is used industrially to produce secreted enzymes.",
+  "question": "What does Bacillus subtilis form to survive extreme conditions?",
+  "recall_answer": "A tough, protective endospore",
+  "verified": {
+   "at": "2026-12-30T21:47:20.214Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0030",
+  "type": "fact",
+  "category": "Science",
+  "quip": "A plant that defends every inch of itself. Admirable.",
+  "source_title": "Aralia spinosa",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384293416",
+  "short": "Devil's walking stick has sharp spines on its stems, petioles, and leaves.",
+  "full": "Aralia spinosa, known as devil's walking stick, has viciously sharp spines on its stems, petioles, and even leaf midribs, and is often mistaken for the medicinal toothache tree.",
+  "question": "What plant is nicknamed devil's walking stick for its sharp spines?",
+  "recall_answer": "Aralia spinosa",
+  "verified": {
+   "at": "2026-12-30T21:47:20.214Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0031",
+  "type": "fact",
+  "category": "History",
+  "quip": "A sensible design. Storm waves are poor guests.",
+  "source_title": "Pile lighthouse",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1378367502",
+  "short": "Florida's reef pile lighthouses have living quarters set high above storm waves.",
+  "full": "On open reefs near the Florida Keys, pile lighthouses are tall skeletal towers with living and working quarters set high above the reach of storm waves.",
+  "question": "Where are living quarters set in Florida's reef pile lighthouses?",
+  "recall_answer": "High above the reach of storm waves",
+  "verified": {
+   "at": "2026-12-30T21:49:51.874Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0032",
+  "type": "fact",
+  "category": "Farming",
+  "quip": "Moisture control is everything. Even for beets.",
+  "source_title": "Grain bin",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1322826239",
+  "short": "Drying grain bins use stirring machines to mix dry bottom grain with wet top.",
+  "full": "Drying grain bins often use a stirring machine to mix dried grain at the bottom with wetter grain near the top, promoting even moisture levels throughout the bin.",
+  "question": "What do drying grain bins use to mix bottom and top grain?",
+  "recall_answer": "A stirring machine",
+  "verified": {
+   "at": "2026-12-30T21:49:51.874Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0033",
+  "type": "fact_or_false",
+  "category": "Math",
+  "quip": "I prefer my numbers factored and my rows straight.",
+  "source_title": "Multiplicative partition",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384656080",
+  "claim": "The term 'multiplicative partition' was introduced in 1983.",
+  "answer": true,
+  "explanation": "Although studied since at least 1923, the name 'multiplicative partition' appears to have been introduced by Hughes & Shallit in 1983.",
+  "verified": {
+   "at": "2026-12-30T21:49:51.874Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0034",
+  "type": "fact",
+  "category": "Tech",
+  "quip": "A good survivalist never relies on just one signature.",
+  "source_title": "Forking lemma",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1368820575",
+  "short": "The forking lemma helps prove digital signature security using a second forgery.",
+  "full": "First used in 1996, the forking lemma shows an adversary with the same random tape can create a second forgery with a different random oracle.",
+  "question": "What does the forking lemma help prove the security of?",
+  "recall_answer": "Digital signature schemes",
+  "verified": {
+   "at": "2026-12-30T21:50:33.763Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0035",
+  "type": "fact",
+  "category": "Science",
+  "quip": "Even light needs a push to get started.",
+  "source_title": "Spontaneous emission",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389588442",
+  "short": "Lasers start via spontaneous emission before switching to stimulated emission.",
+  "full": "Lasers start via spontaneous emission, where a quantum system emits a photon, then during continuous operation work by stimulated emission.",
+  "question": "How do lasers start before switching to stimulated emission?",
+  "recall_answer": "Via spontaneous emission",
+  "verified": {
+   "at": "2026-12-30T21:50:33.763Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0036",
+  "type": "fact",
+  "category": "Space",
+  "quip": "That is a very long wait between harvests.",
+  "source_title": "Sedna (dwarf planet)",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392245205",
+  "short": "Sedna takes approximately 11,400 years to complete one orbit around the Sun.",
+  "full": "The dwarf planet Sedna takes approximately 11,400 years to complete one orbit around the Sun, with an aphelion 937 astronomical units away, about 19 times farther than Pluto.",
+  "question": "How long does it take Sedna to complete one orbit around the Sun?",
+  "recall_answer": "Approximately 11,400 years",
+  "verified": {
+   "at": "2026-12-30T21:52:49.378Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0037",
+  "type": "fact",
+  "category": "Science",
+  "quip": "Nature's own perimeter lighting. Very efficient.",
+  "source_title": "Milky seas effect",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393341729",
+  "short": "Milky seas are glowing ocean areas visible from satellites orbiting Earth.",
+  "full": "Milky seas are areas of seawater up to 100,000 km2 that glow continuously from luminous bacteria, brightly enough to be visible from satellites orbiting Earth.",
+  "question": "What causes the glowing ocean phenomenon known as milky seas?",
+  "recall_answer": "Luminous bacteria",
+  "verified": {
+   "at": "2026-12-30T21:52:49.378Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0038",
+  "type": "fact",
+  "category": "Science",
+  "quip": "A mushroom that smells like crab. Nature is full of decoys.",
+  "source_title": "Russula xerampelina",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1365630634",
+  "short": "The shrimp russula mushroom smells of shellfish or crab when fresh.",
+  "full": "Russula xerampelina, also called the shrimp russula or crab brittlegill, is an edible mushroom notable for smelling of shellfish or crab when fresh.",
+  "question": "What does the fresh shrimp russula mushroom smell like?",
+  "recall_answer": "Shellfish or crab",
+  "verified": {
+   "at": "2026-12-30T21:53:30.470Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0039",
+  "type": "fact",
+  "category": "Space",
+  "quip": "Even the Moon reveals more to those who watch patiently.",
+  "source_title": "Near side of the Moon",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379491866",
+  "short": "Up to 59% of the Moon's surface is visible from Earth over a sidereal month.",
+  "full": "Although only half the Moon is visible at any moment, libration allows up to 59% of the lunar surface to be visible from Earth over a sidereal month.",
+  "question": "Up to what percentage of the Moon's surface is visible over a sidereal month?",
+  "recall_answer": "59%",
+  "verified": {
+   "at": "2026-12-30T21:53:30.470Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0040",
+  "type": "fact_or_false",
+  "category": "Farming",
+  "quip": "Microbes hoarding nitrogen is just poor farm management. I would evict them.",
+  "source_title": "Immobilization (soil science)",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1368843470",
+  "claim": "Soil microbes can lock up inorganic nitrogen, making it unavailable to plants.",
+  "answer": true,
+  "explanation": "In immobilization, bacteria consume inorganic nitrogen to form amino acids and biological macromolecules, making it unavailable for plant uptake.",
+  "verified": {
+   "at": "2026-12-30T21:57:13.463Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0041",
+  "type": "fact",
+  "category": "Word Origins",
+  "quip": "Droughts are serious business. A polite request for rain is tactical.",
+  "source_title": "Send 'er down, Huey!",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384056191",
+  "short": "'Send 'er down, Huey!' is an Australian phrase said when rain begins.",
+  "full": "In Australia, 'Send 'er down, Huey!' is an idiomatic phrase uttered at the onset of rain, treating God with familiarity to ask for plenty of rainfall.",
+  "question": "What Australian phrase asks for rain at its onset?",
+  "recall_answer": "Send 'er down, Huey!",
+  "verified": {
+   "at": "2026-12-30T21:57:13.463Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0042",
+  "type": "fact",
+  "category": "Word Origins",
+  "quip": "Everyone thinks their own beet variety is the original. Bias is everywhere.",
+  "source_title": "Teeter's law",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1239721755",
+  "short": "Teeter's law does not actually appear in any of Karl Teeter's works.",
+  "full": "Teeter's law states that the language a linguist knows best always seems most archaic, yet it apparently does not appear in any of Karl Teeter's works.",
+  "question": "What does Teeter's law say about the language a linguist knows best?",
+  "recall_answer": "It always turns out to be the most archaic.",
+  "verified": {
+   "at": "2026-12-30T21:57:13.463Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0043",
+  "type": "fact_or_false",
+  "category": "Space",
+  "quip": "Following behind is a solid tactical position. You let Tethys take the hits.",
+  "source_title": "Calypso (moon)",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383300297",
+  "claim": "Saturn's moon Calypso orbits 60 degrees ahead of Tethys.",
+  "answer": false,
+  "explanation": "Calypso resides in Tethys's trailing Lagrangian point (L5), 60 degrees behind Tethys, while Telesto is in the leading point.",
+  "verified": {
+   "at": "2026-12-30T21:57:54.377Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0044",
+  "type": "fact",
+  "category": "Tech",
+  "quip": "Read-only data. Like a seed catalog you are not allowed to mark up.",
+  "source_title": "Const",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1386911105",
+  "short": "In some programming languages, const marks data as read-only.",
+  "full": "In some programming languages, const is a type qualifier that indicates data is read-only, and in the C family it is part of the type itself.",
+  "question": "What does the keyword const indicate in programming languages?",
+  "recall_answer": "That the data is read-only",
+  "verified": {
+   "at": "2026-12-30T21:59:31.602Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0045",
+  "type": "fact",
+  "category": "Science",
+  "quip": "Laser ablation sounds dramatic. I prefer a sharp hoe.",
+  "source_title": "Tricarbon",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1387309146",
+  "short": "Tricarbon is found in interstellar space and made by laser ablation.",
+  "full": "Tricarbon is a colourless gas found in interstellar space, made in labs by laser ablation, and is the major constituent of carbon vapor between 2000 and 10000 K.",
+  "question": "What process produces tricarbon in a laboratory?",
+  "recall_answer": "Laser ablation",
+  "verified": {
+   "at": "2026-12-30T22:00:13.939Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0046",
+  "type": "fact",
+  "category": "History",
+  "quip": "Four places invented writing. The rest just borrowed the homework.",
+  "source_title": "Mesoamerican writing systems",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388441574",
+  "short": "Mesoamerica is one of four places where writing developed independently.",
+  "full": "Mesoamerica, along with Mesopotamia, Egypt, and China, is one of four known places in the world where writing is thought to have developed independently.",
+  "question": "How many places in the world did writing develop independently?",
+  "recall_answer": "Four (Mesoamerica, Mesopotamia, Egypt, and China)",
+  "verified": {
+   "at": "2026-12-30T22:00:13.939Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0047",
+  "type": "fact",
+  "category": "Survival",
+  "quip": "Know your knots, or your load ends up in the dirt.",
+  "source_title": "Seizing",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1345564176",
+  "short": "Seizing knots can slip under heavy loads as strain shrinks rope diameter.",
+  "full": "Seizings bind two ropes together, but are not recommended for heavy loads because strain reduces the diameter of the main rope and can permit slippage.",
+  "question": "Why are seizings not recommended for heavy loads?",
+  "recall_answer": "Strain reduces rope diameter and permits slippage.",
+  "verified": {
+   "at": "2026-12-30T22:00:54.931Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0048",
+  "type": "fact",
+  "category": "Science",
+  "quip": "Plants use osmotic pressure to move supplies. Efficient.",
+  "source_title": "Pressure flow hypothesis",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388704798",
+  "short": "Plant sap flows because sugar in leaves draws in water, creating pressure.",
+  "full": "Proposed in 1930 by Ernst Münch, the pressure flow hypothesis explains that high sugar in leaves draws water from the xylem, creating turgor pressure that pushes sap to sugar sinks.",
+  "question": "What draws water into plant phloem to create pressure for sap flow?",
+  "recall_answer": "High concentration of organic substances, particularly sugar",
+  "verified": {
+   "at": "2026-12-30T22:02:00.492Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0049",
+  "type": "fact",
+  "category": "Word Origins",
+  "quip": "Knowing who shares roots with whom is basic tactical intelligence.",
+  "source_title": "Sister language",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1358710455",
+  "short": "Italian and French share about 89% of their words' root origins.",
+  "full": "Italian and French have about 89% lexical overlap, as do Spanish and Portuguese. Spanish and Romanian overlap less, at about 67%, due to different outside influences.",
+  "question": "About what percentage of words do Italian and French share roots?",
+  "recall_answer": "About 89%",
+  "verified": {
+   "at": "2026-12-30T22:03:59.289Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0050",
+  "type": "fact_or_false",
+  "category": "Science",
+  "quip": "A sealant that adapts to the weather. I respect that.",
+  "source_title": "Propolis",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1385557189",
+  "claim": "Bee glue, or propolis, is sticky above 19 °C and brittle below it.",
+  "answer": true,
+  "explanation": "Propolis is sticky above 19 °C (66 °F), while at lower temperatures it becomes hard and brittle.",
+  "verified": {
+   "at": "2026-12-30T22:03:59.290Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
  }
 ]
