@@ -1,612 +1,5 @@
 [
  {
-  "id": "2026-12-29-0006",
-  "type": "fact",
-  "category": "Science",
-  "quip": "Some elements never travel alone. Neither do my best farmhands.",
-  "source_title": "Tantalum",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1387900678",
-  "short": "Tantalum always occurs in geologic sources together with niobium.",
-  "full": "Tantalum is a highly corrosion-resistant metal that always occurs in geologic sources together with the chemically similar element niobium.",
-  "question": "Which element does tantalum always occur with in geologic sources?",
-  "recall_answer": "Niobium",
-  "verified": {
-   "at": "2026-12-29T21:56:39.735Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0007",
-  "type": "fact",
-  "category": "Word Origins",
-  "quip": "If you cannot hear the bells, you are simply out of range.",
-  "source_title": "Cockney",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392818755",
-  "short": "Traditionally, a Cockney is someone born within earshot of Bow Bells.",
-  "full": "The term Cockney is used for a dialect of English spoken mainly in London, and traditionally refers to a person born within earshot of Bow Bells.",
-  "question": "Traditionally, within earshot of what must a Cockney be born?",
-  "recall_answer": "Bow Bells",
-  "verified": {
-   "at": "2026-12-29T21:56:39.735Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0008",
-  "type": "fact",
-  "category": "Science",
-  "quip": "Order is not optional. Even atoms follow strict formations.",
-  "source_title": "Crystal structure",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382260927",
-  "short": "All 3D symmetric particle arrangements fit into 230 space groups.",
-  "full": "In crystallography, all possible symmetric arrangements of particles in three-dimensional space can be described by 230 space groups.",
-  "question": "How many space groups describe all 3D symmetric particle arrangements?",
-  "recall_answer": "230",
-  "verified": {
-   "at": "2026-12-29T21:56:39.735Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0009",
-  "type": "fact",
-  "category": "Math",
-  "quip": "A good ruler keeps both math and crop rows straight.",
-  "source_title": "Cuisenaire rods",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391897480",
-  "short": "Georges Cuisenaire called his coloured math rods réglettes, or 'little rulers'.",
-  "full": "Cuisenaire rods are coloured math learning aids created by Belgian teacher Georges Cuisenaire, who called them réglettes, meaning 'little rulers'.",
-  "question": "What did Georges Cuisenaire call his coloured math rods?",
-  "recall_answer": "Réglettes ('little rulers')",
-  "verified": {
-   "at": "2026-12-29T21:57:22.282Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0010",
-  "type": "fact",
-  "category": "Science",
-  "quip": "A clean harvest is a respectable harvest.",
-  "source_title": "Lactarius subdulcis",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1324940818",
-  "short": "The mild milkcap mushroom produces sweet milk that does not stain fabric.",
-  "full": "Lactarius subdulcis, or the mild milkcap, is an edible mushroom known for its abundant, sweet-tasting milk that, unlike some relatives, does not stain fabric yellow.",
-  "question": "What does the milk of the mild milkcap mushroom not do to fabric?",
-  "recall_answer": "Stain it yellow",
-  "verified": {
-   "at": "2026-12-29T21:57:22.282Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0011",
-  "type": "fact_or_false",
-  "category": "Math",
-  "quip": "Borrowing alphabets is acceptable when the math demands it.",
-  "source_title": "Tate–Shafarevich group",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392725504",
-  "claim": "The Tate–Shafarevich group uses the Cyrillic letter Ш in its notation.",
-  "answer": true,
-  "explanation": "Cassels introduced the notation Ш(A/K), where Ш is the Cyrillic letter 'Sha' for Shafarevich, replacing TS or TŠ.",
-  "verified": {
-   "at": "2026-12-29T21:58:02.894Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0012",
-  "type": "fact",
-  "category": "Science",
-  "quip": "Know your bog mushrooms. A misstep in the swamp is a tactical failure.",
-  "source_title": "Leccinum holopus",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1292637392",
-  "short": "The ghost bolete grows among sphagnum moss in boggy areas near birch trees.",
-  "full": "Leccinum holopus, also called the ghost bolete, associates with birch trees and is typically found in boggy or swampy areas, often growing among sphagnum moss.",
-  "question": "What moss does the ghost bolete often grow among?",
-  "recall_answer": "Sphagnum moss",
-  "verified": {
-   "at": "2026-12-29T21:58:45.716Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0013",
-  "type": "fact",
-  "category": "Farming",
-  "quip": "Celeriac has a large edible hypocotyl. Still no match for a beet.",
-  "source_title": "Celery",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393074844",
-  "short": "Stalk celery, leaf celery, and celeriac were all bred from one wild species.",
-  "full": "The wild celery species Apium graveolens was selectively bred over centuries into three groups: stalk celery, leaf celery, and celeriac.",
-  "question": "How many primary cultivar groups were bred from wild celery?",
-  "recall_answer": "Three",
-  "verified": {
-   "at": "2026-12-29T21:58:45.716Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0014",
-  "type": "fact",
-  "category": "Science",
-  "quip": "I preserve my winter rations the same way. Efficiency is survival.",
-  "source_title": "Freeze drying",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393213530",
-  "short": "Freeze drying removes ice by sublimation, keeping solid food's original shape.",
-  "full": "Freeze drying freezes a product and lowers pressure to remove ice by sublimation instead of heat. Because of the low temperatures, solid foods like strawberries maintain their original shape.",
-  "question": "How does freeze drying remove ice from food without using heat?",
-  "recall_answer": "By sublimation",
-  "verified": {
-   "at": "2026-12-29T22:00:10.259Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0015",
-  "type": "fact",
-  "category": "Survival",
-  "quip": "Proper gear placement prevents capsizing. Always pack with purpose.",
-  "source_title": "Duluth pack",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1385653797",
-  "short": "The Duluth pack is a backpack designed to fit in the bottom of canoes.",
-  "full": "A Duluth pack, originally called the Poirier pack for its inventor Camille Poirier, is a traditional portage backpack designed to fit in the bottom of canoes.",
-  "question": "Where is a Duluth pack specifically designed to fit?",
-  "recall_answer": "In the bottom of canoes",
-  "verified": {
-   "at": "2026-12-29T22:00:10.259Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0016",
-  "type": "fact",
-  "category": "History",
-  "quip": "I map my beet fields on stone. Paper rots in the rain.",
-  "source_title": "History of cartography",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392343402",
-  "short": "The earliest putative maps include etchings on tusk and stone.",
-  "full": "The earliest putative maps include cave paintings and etchings on tusk and stone, and maps of local terrain are believed to have been independently invented by many cultures.",
-  "question": "What materials were used for some of the earliest putative maps?",
-  "recall_answer": "Cave paintings and etchings on tusk and stone",
-  "verified": {
-   "at": "2026-12-29T22:00:10.259Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0017",
-  "type": "fact_or_false",
-  "category": "Farming",
-  "quip": "Nature loves geometry. My planting rows are equally precise.",
-  "source_title": "Romanesco broccoli",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1385869265",
-  "claim": "Romanesco broccoli is a cauliflower that naturally approximates a fractal.",
-  "answer": true,
-  "explanation": "Romanesco broccoli is a cultivar of cauliflower, is chartreuse in color, and has a striking form that naturally approximates a fractal.",
-  "verified": {
-   "at": "2026-12-29T22:00:51.590Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0018",
-  "type": "fact_or_false",
-  "category": "Science",
-  "quip": "Never mistake a perennial for an annual. It will embarrass you.",
-  "source_title": "Viola (plant)",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388729891",
-  "claim": "All Viola species are annual plants.",
-  "answer": false,
-  "explanation": "Some Viola species are perennial plants, some are annual plants, and a few are small shrubs.",
-  "verified": {
-   "at": "2026-12-29T22:07:44.625Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0019",
-  "type": "fact",
-  "category": "History",
-  "quip": "A marble tablet keeps accounting honest. Hard to alter records carved in stone.",
-  "source_title": "Counting board",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1355248958",
-  "short": "The Salamis Tablet, discovered in 1899, is the oldest known counting board.",
-  "full": "Discovered on the Greek island of Salamis in 1899, the marble Salamis Tablet dates to c. 300 BC. It is the oldest known counting board, though thought to have been used more as a gaming board than a calculator.",
-  "question": "What is the oldest known counting board, discovered on a Greek island in 1899?",
-  "recall_answer": "The Salamis Tablet",
-  "verified": {
-   "at": "2026-12-29T22:08:26.903Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0020",
-  "type": "fact_or_false",
-  "category": "Science",
-  "quip": "Barn cats finally contributing to advanced laboratory work. Good.",
-  "source_title": "Streak seeding",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1345508507",
-  "claim": "In streak seeding, a cat whisker is used to dislodge seeds from a crystal.",
-  "answer": true,
-  "explanation": "Streak seeding uses a cat whisker to dislodge seeds from a crystal and draw them through a drop in one smooth motion.",
-  "verified": {
-   "at": "2026-12-29T22:08:26.903Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0021",
-  "type": "fact",
-  "category": "Farming",
-  "quip": "A respectable leaf vegetable, though inferior to root crops.",
-  "source_title": "Bok choy",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393640908",
-  "short": "Bok choy does not form heads and instead grows lighter bulbous bottoms.",
-  "full": "Bok choy is a Chinese cabbage variety that does not form heads, possessing green leaf blades with lighter bulbous bottoms that yield a cluster reminiscent of mustard greens.",
-  "question": "Which Chinese cabbage variety does not form heads and has a bulbous bottom?",
-  "recall_answer": "Bok choy",
-  "verified": {
-   "at": "2026-12-29T22:09:08.099Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0022",
-  "type": "fact",
-  "category": "Science",
-  "quip": "Irregular configurations require immediate discipline. Order must prevail.",
-  "source_title": "Lawrencium",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389462429",
-  "short": "Lawrencium has an s2p electron configuration rather than the s2d of lutetium.",
-  "full": "Lawrencium has an anomalous electron configuration for its periodic table position: it features an s2p configuration instead of the expected s2d configuration found in its homolog lutetium.",
-  "question": "What anomalous electron configuration does the element lawrencium possess?",
-  "recall_answer": "s2p",
-  "verified": {
-   "at": "2026-12-29T22:10:28.758Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0023",
-  "type": "fact",
-  "category": "Math",
-  "quip": "Straight lines make for efficient fence borders and perimeter defense.",
-  "source_title": "Linearity",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390792638",
-  "short": "Linearity of a polynomial means that its degree is less than two.",
-  "full": "In mathematics, the linearity of a polynomial specifically dictates that its degree is less than two, originating from the fact that its single-variable graph forms a straight line.",
-  "question": "In mathematics, linearity of a polynomial requires its degree to be what?",
-  "recall_answer": "Less than two",
-  "verified": {
-   "at": "2026-12-29T22:10:28.758Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0024",
-  "type": "fact",
-  "category": "Math",
-  "quip": "A computer cannot solve it. A shovel and hard manual labor remain superior.",
-  "source_title": "Yang–Mills existence and mass gap",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392784807",
-  "short": "Determining whether a system has a mass gap is undecidable for computers.",
-  "full": "The general task of determining the presence of a mass gap in a system is undecidable, meaning no computer algorithm exists that can compute the answer programmatically.",
-  "question": "What algorithmic property applies to determining a system's mass gap?",
-  "recall_answer": "It is undecidable",
-  "verified": {
-   "at": "2026-12-29T22:11:10.169Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0025",
-  "type": "fact",
-  "category": "Word Origins",
-  "quip": "Trading lengths without permission causes acoustic disarray.",
-  "source_title": "Quantitative metathesis",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1325945270",
-  "short": "In quantitative metathesis, adjacent long and short vowels swap their lengths.",
-  "full": "Quantitative metathesis is a linguistic sound change in which two neighboring vowels—one long and one short—switch lengths so that the long vowel becomes short and the short vowel becomes long.",
-  "question": "What vowel property is exchanged during quantitative metathesis?",
-  "recall_answer": "Vowel length",
-  "verified": {
-   "at": "2026-12-29T22:11:10.169Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0026",
-  "type": "fact",
-  "category": "Science",
-  "quip": "Optical precision shields the eyes and confirms the quantum realm.",
-  "source_title": "Photon polarization",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1374063150",
-  "short": "Polaroid sunglass lenses can perform photon polarization experiments.",
-  "full": "Polaroid sunglass lenses can easily perform many experiments verifying the mathematical machinery of photon polarization.",
-  "question": "What everyday item of eyewear can perform photon polarization experiments?",
-  "recall_answer": "Polaroid sunglass lenses",
-  "verified": {
-   "at": "2026-12-29T22:11:52.243Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0027",
-  "type": "fact",
-  "category": "Science",
-  "quip": "No accidental sparks. That is basic safety discipline.",
-  "source_title": "Beryllium",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392551928",
-  "short": "Tools made of beryllium copper alloys do not spark when striking steel.",
-  "full": "When beryllium is alloyed with copper, the resulting tools and components are strong, hard, and do not create sparks when striking a steel surface.",
-  "question": "What alloy produces tools that do not spark when striking steel surfaces?",
-  "recall_answer": "Beryllium copper",
-  "verified": {
-   "at": "2026-12-29T22:12:34.324Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0028",
-  "type": "fact_or_false",
-  "category": "History",
-  "quip": "A five-foot bar requires proper leverage. Technique matters.",
-  "source_title": "Gandy dancer",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390133226",
-  "claim": "The term gandy dancer derives from a five-foot lining bar used on rail tracks.",
-  "answer": true,
-  "explanation": "Most theories refer to the dancing motions of workers using a five-foot lining bar, called a gandy, as a lever to align tracks.",
-  "verified": {
-   "at": "2026-12-29T22:12:34.324Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0029",
-  "type": "fact",
-  "category": "Farming",
-  "quip": "A reliable tuber, though root vegetables like beets have far more grit.",
-  "source_title": "Potato",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392462280",
-  "short": "Centuries of selective breeding have produced over 5,000 potato varieties.",
-  "full": "First domesticated 7,000–10,000 years ago in southern Peru and northwestern Bolivia, selective breeding of the potato has yielded more than 5,000 distinct varieties worldwide.",
-  "question": "How many varieties of potatoes exist due to selective breeding?",
-  "recall_answer": "Over 5,000",
-  "verified": {
-   "at": "2026-12-29T22:13:16.522Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0030",
-  "type": "fact",
-  "category": "Science",
-  "quip": "Oxygen ruins food. Airtight seals preserve vitality.",
-  "source_title": "Rancidification",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393005595",
-  "short": "The rancid flavors in processed meats are called warmed-over flavor.",
-  "full": "Rancidification occurs when fats undergo autoxidation or hydrolysis from air, light, or moisture. In processed meats, the resulting undesirable tastes are known collectively as warmed-over flavor.",
-  "question": "What collective term describes rancid flavors in processed meats?",
-  "recall_answer": "Warmed-over flavor",
-  "verified": {
-   "at": "2026-12-29T22:13:16.522Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0031",
-  "type": "fact",
-  "category": "Word Origins",
-  "quip": "Ornamentation on a helmet is tactical vanity. But style matters.",
-  "source_title": "Panache",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1360159125",
-  "short": "The word panache originally referred to a cavalryman's helmet-plume.",
-  "full": "The word panache derives from the helmet-plume worn by cavalrymen in the Early Modern period, carrying connotations of flamboyant manner and reckless courage.",
-  "question": "What cavalry equipment piece gave rise to the word panache?",
-  "recall_answer": "A helmet-plume",
-  "verified": {
-   "at": "2026-12-29T22:13:58.437Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0032",
-  "type": "fact",
-  "category": "Science",
-  "quip": "Never let dancing lights distract you from tracking the storm.",
-  "source_title": "Crown flash",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1386954131",
-  "short": "A crown flash occurs when lightning re-orients ice crystals above a cloud.",
-  "full": "A crown flash occurs when electrical changes from lightning re-orient ice crystals above a cumulonimbus cloud, causing reflected sunlight to shift and dance rapidly.",
-  "question": "What phenomenon occurs when cloud electrical shifts re-orient ice crystals?",
-  "recall_answer": "Crown flash",
-  "verified": {
-   "at": "2026-12-29T22:14:40.644Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0033",
-  "type": "fact",
-  "category": "Science",
-  "quip": "Obtaining your vital supplies through your diet requires disciplined foraging.",
-  "source_title": "Bioluminescence",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390050121",
-  "short": "The light-emitting molecule coelenterazine occurs across 11 animal phyla.",
-  "full": "In bioluminescence, luciferins vary little across evolution. One specific luciferin, coelenterazine, is found in 11 different animal phyla, though some species must obtain it through their diet.",
-  "question": "Which light-emitting luciferin molecule is found across 11 animal phyla?",
-  "recall_answer": "Coelenterazine",
-  "verified": {
-   "at": "2026-12-29T22:15:23.066Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0034",
-  "type": "fact",
-  "category": "Math",
-  "quip": "Rationing must be mathematically sound. No one gets an extra portion.",
-  "source_title": "Sperner's lemma",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1386787673",
-  "short": "Sperner's lemma is used in fair division algorithms for cutting cake.",
-  "full": "Sperner's lemma, a mathematical result concerning colorings of triangulations, is applied in fair division algorithms, such as those used for cake cutting.",
-  "question": "What combinatorial result on triangulations is used in cake cutting algorithms?",
-  "recall_answer": "Sperner's lemma",
-  "verified": {
-   "at": "2026-12-29T22:15:23.066Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0035",
-  "type": "fact",
-  "category": "Math",
-  "quip": "It takes up space without forming a solid block. Efficient design.",
-  "source_title": "Smith–Volterra–Cantor set",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393771796",
-  "short": "The Smith–Volterra–Cantor set is nowhere dense yet possesses positive measure.",
-  "full": "On the real line, the Smith–Volterra–Cantor set contains no intervals and is nowhere dense, yet it still has positive measure.",
-  "question": "Which nowhere-dense set of points on the real line retains positive measure?",
-  "recall_answer": "The Smith–Volterra–Cantor set",
-  "verified": {
-   "at": "2026-12-29T22:16:04.444Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0036",
-  "type": "fact",
-  "category": "History",
-  "quip": "Detailed records ensure proper tactical planning.",
-  "source_title": "Mari texts",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390393532",
-  "short": "French teams in Paris have led the translation of the Mari texts.",
-  "full": "Unearthed in the 1930s at Tell Hariri, the Mari texts are thousands of cuneiform clay tablets whose translation and analysis have been conducted mainly by French teams based in Paris.",
-  "question": "Which teams in Paris conducted most analysis of the Mari texts?",
-  "recall_answer": "French teams",
-  "verified": {
-   "at": "2026-12-29T22:16:47.677Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0037",
-  "type": "fact",
-  "category": "Science",
-  "quip": "Heavy elements must be managed with absolute precision.",
-  "source_title": "Barium",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391528135",
-  "short": "Barium gets its name from a Greek word meaning heavy.",
-  "full": "Barium takes its name from the alchemical derivative baryta, which traces back to the Greek word barys, meaning heavy.",
-  "question": "What Greek word meaning heavy gives barium its name?",
-  "recall_answer": "barys",
-  "verified": {
-   "at": "2026-12-29T22:16:47.677Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0038",
-  "type": "fact",
-  "category": "Word Origins",
-  "quip": "Clear communication is indispensable in the field.",
-  "source_title": "Yankee",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388727443",
-  "short": "Eastern New England English of the 19th century was called Yankee dialect.",
-  "full": "The regional dialect of Eastern New England English, especially in the 19th and early 20th century, has been referred to as Yankee or Yankee dialect.",
-  "question": "Which dialect was Eastern New England English called in the 19th century?",
-  "recall_answer": "Yankee dialect",
-  "verified": {
-   "at": "2026-12-29T22:16:47.677Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0039",
-  "type": "fact",
-  "category": "History",
-  "quip": "Proper standard units keep inventory orderly.",
-  "source_title": "Batman (unit)",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382823693",
-  "short": "The Ottoman unit of mass known as the batman was also used to measure area.",
-  "full": "The batman was an Ottoman Empire unit of mass that was also recorded as a unit of area in Uyghur-speaking regions of Central Asia.",
-  "question": "Which Ottoman unit of mass was also recorded as a unit of area?",
-  "recall_answer": "The batman",
-  "verified": {
-   "at": "2026-12-29T22:17:59.631Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
   "id": "2026-12-29-0040",
   "type": "fact_or_false",
   "category": "History",
@@ -618,132 +11,6 @@
   "explanation": "During Virolahti Week, a contest takes place where the best cook of the traditional dish hapanvelli is awarded the title of Miss Hapanvelli.",
   "verified": {
    "at": "2026-12-29T22:18:41.224Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0041",
-  "type": "fact",
-  "category": "Science",
-  "quip": "Optics can deceive the unprepared observer.",
-  "source_title": "Shadow blister effect",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1373507610",
-  "short": "Shadows bulge as they approach due to blocking light in the penumbra.",
-  "full": "The shadow blister effect occurs when two objects approach each other between a non-point light source and a surface; the closer object blocks light in the other's penumbra, expanding its umbra.",
-  "question": "What visual effect causes a shadow to bulge when approaching another shadow?",
-  "recall_answer": "Shadow blister effect",
-  "verified": {
-   "at": "2026-12-29T22:18:41.224Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0042",
-  "type": "fact",
-  "category": "Science",
-  "quip": "Precision angles prevent unwanted loss of light. Efficiency is tactical.",
-  "source_title": "Total internal reflection",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1380935616",
-  "short": "Visible light's critical angle for total internal reflection in water is 49°.",
-  "full": "For visible light passing from water to air, total internal reflection occurs once the angle of incidence exceeds its critical angle of about 49°.",
-  "question": "What is the critical angle for visible light passing from water to air?",
-  "recall_answer": "About 49°",
-  "verified": {
-   "at": "2026-12-29T22:19:23.622Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0043",
-  "type": "fact",
-  "category": "Math",
-  "quip": "Flawed logic leads to total system failure. Maintain mental discipline.",
-  "source_title": "Curry's paradox",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392917178",
-  "short": "Curry's paradox proves an arbitrary claim from a self-referencing sentence.",
-  "full": "Curry's paradox shows that an arbitrary claim can be proved from the mere existence of a sentence stating 'If C, then F', using only basic deduction rules.",
-  "question": "Which logician wrote about Curry's paradox in 1942?",
-  "recall_answer": "Haskell Curry",
-  "verified": {
-   "at": "2026-12-29T22:19:23.622Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0044",
-  "type": "fact",
-  "category": "Math",
-  "quip": "Accurate mapping ensures your root cellar remains properly hidden.",
-  "source_title": "Compass (drawing tool)",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382998128",
-  "short": "A drawing compass can function as a divider to mark out distances on maps.",
-  "full": "In addition to drawing circles, a technical compass can be used as a divider to mark out precise distances on maps.",
-  "question": "What can a drawing compass act as to mark out map distances?",
-  "recall_answer": "A divider",
-  "verified": {
-   "at": "2026-12-29T22:20:05.240Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0045",
-  "type": "fact",
-  "category": "History",
-  "quip": "A true survivor crafts their own tools rather than reselling others.",
-  "source_title": "Marchand-mercier",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388766569",
-  "short": "Paris guild rules banned craftsmen from working with unlearned materials.",
-  "full": "Because Paris guild rules banned craftsmen from using materials outside their apprenticeship, only marchands-merciers were permitted to combine items like Chinese porcelain with gilt-bronze mounts.",
-  "question": "Which group was called sellers of everything, makers of nothing?",
-  "recall_answer": "Marchands-merciers",
-  "verified": {
-   "at": "2026-12-29T22:20:05.240Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0046",
-  "type": "fact",
-  "category": "Science",
-  "quip": "Square cells make storage efficient. Nature understands organization.",
-  "source_title": "Archaea",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393804736",
-  "short": "The archaeon Haloquadratum walsbyi has flat, square cells.",
-  "full": "While most archaea resemble bacteria in shape, the species Haloquadratum walsbyi is notable for having flat, square cells.",
-  "question": "Which species of archaea is known for having flat, square cells?",
-  "recall_answer": "Haloquadratum walsbyi",
-  "verified": {
-   "at": "2026-12-29T22:20:47.487Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0047",
-  "type": "fact",
-  "category": "Word Origins",
-  "quip": "Proper storage requires glass or root cellars. Cardboard is unacceptable.",
-  "source_title": "Plonk (wine)",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1374938028",
-  "short": "In New Zealand, cheap boxed wine is often called Château Cardboard.",
-  "full": "Cheap low-quality wine sold in a cask is known in New Zealand by the informal term Château Cardboard.",
-  "question": "What term is often used in New Zealand for cheap wine sold in a cask?",
-  "recall_answer": "Château Cardboard",
-  "verified": {
-   "at": "2026-12-29T22:20:47.487Z",
    "generator": "gemini/gemini-3.6-flash",
    "verifier": "groq/openai/gpt-oss-120b"
   },
@@ -767,144 +34,481 @@
   "seed": false
  },
  {
-  "id": "2026-12-29-0049",
-  "type": "fact",
-  "category": "History",
-  "quip": "Always verify your perches before measuring land.",
-  "source_title": "Irish measure",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1370639684",
-  "short": "An Irish acre was larger than an English acre by a ratio of 196:121.",
-  "full": "Under Irish measure, land units used a linear perch of 7 yards instead of 5.5 yards, making an Irish acre roughly 62% larger than an English acre.",
-  "question": "By what ratio was an Irish acre larger than an English acre?",
-  "recall_answer": "196:121",
-  "verified": {
-   "at": "2026-12-29T22:21:29.718Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-29-0050",
+  "id": "2026-12-30-0001",
   "type": "fact",
   "category": "Math",
-  "quip": "Unsolved problems demand patience and relentless focus.",
-  "source_title": "Jacobi bound problem",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1342874946",
-  "short": "A mathematical proof of Jacobi's inequality has been open since 1936.",
-  "full": "First recognized as non-rigorous by Joseph Ritt in 1936, a mathematical proof of Jacobi's inequality has remained an open problem ever since.",
-  "question": "Since which year has a mathematical proof of Jacobi's inequality been open?",
-  "recall_answer": "1936",
+  "quip": "Detecting errors early is essential for survival. Redundancy prevents total failure.",
+  "source_title": "Snake-in-the-box",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1377834484",
+  "short": "Snake-in-the-box codes help detect single-bit errors in electrical engineering.",
+  "full": "Vertices of a solution to the snake-in-the-box problem can be used as a Gray code capable of detecting single-bit errors in electrical engineering and computer networks.",
+  "question": "What single-bit errors can snake-in-the-box solution vertices help detect?",
+  "recall_answer": "Single-bit errors",
   "verified": {
-   "at": "2026-12-29T22:21:29.718Z",
+   "at": "2026-12-30T15:29:14.602Z",
    "generator": "gemini/gemini-3.6-flash",
    "verifier": "groq/openai/gpt-oss-120b"
   },
   "seed": false
  },
  {
-  "id": "2026-12-29-0051",
+  "id": "2026-12-30-0002",
   "type": "fact",
   "category": "Science",
-  "quip": "Precision is mandatory when dealing with elemental chemistry.",
-  "source_title": "Thulium",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382487460",
-  "short": "Soluble thulium compounds form complexes with nine water molecules in water.",
-  "full": "In aqueous solution, soluble thulium compounds form coordination complexes with nine water molecules, just like compounds of other late lanthanides.",
-  "question": "How many water molecules form complexes with soluble thulium in solution?",
-  "recall_answer": "Nine water molecules",
+  "quip": "Patience is a tactical requirement. The truth eventually reveals itself.",
+  "source_title": "Askaryan radiation",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384625473",
+  "short": "Askaryan radiation was experimentally observed 38 years after its prediction.",
+  "full": "Postulated by Soviet-Armenian physicist Gurgen Askaryan in 1962, the radio signal known as Askaryan radiation was first observed experimentally in 2000, 38 years later.",
+  "question": "How many years after its 1962 prediction was Askaryan radiation observed?",
+  "recall_answer": "38 years",
   "verified": {
-   "at": "2026-12-29T22:22:26.865Z",
+   "at": "2026-12-30T15:29:14.602Z",
    "generator": "gemini/gemini-3.6-flash",
    "verifier": "groq/openai/gpt-oss-120b"
   },
   "seed": false
  },
  {
-  "id": "2026-12-29-0052",
+  "id": "2026-12-30-0003",
   "type": "fact",
   "category": "Science",
-  "quip": "Always monitor your surroundings for subtle human signals.",
-  "source_title": "Clever Hans",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384581668",
-  "short": "Clever Hans solved math by reading involuntary human body language cues.",
-  "full": "In 1907, psychologist Oskar Pfungst proved the horse Clever Hans was not doing arithmetic, but responding directly to involuntary body language cues from its human trainer.",
-  "question": "What was the horse Clever Hans actually reading to perform arithmetic tasks?",
-  "recall_answer": "Involuntary body language cues",
+  "quip": "Understanding internal plant transport is critical for optimal crop yields.",
+  "source_title": "Leptoid",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1173126612",
+  "short": "Leptoids are food-conducting cells surrounding hydroid strands in mosses.",
+  "full": "In the stems of mosses such as Polytrichaceae, elongated food-conducting cells called leptoids surround strands of water-conducting hydroids.",
+  "question": "What food-conducting cells surround water-conducting hydroids in moss stems?",
+  "recall_answer": "Leptoids",
   "verified": {
-   "at": "2026-12-29T22:22:26.865Z",
+   "at": "2026-12-30T15:29:55.698Z",
    "generator": "gemini/gemini-3.6-flash",
    "verifier": "groq/openai/gpt-oss-120b"
   },
   "seed": false
  },
  {
-  "id": "2026-12-29-0053",
+  "id": "2026-12-30-0004",
+  "type": "fact",
+  "category": "Survival",
+  "quip": "Being seen when lost at sea is a vital survival skill.",
+  "source_title": "Signalling mirror",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392541620",
+  "short": "Retroreflective aids on signalling mirrors excelled on rocking boats.",
+  "full": "Signalling mirrors rely on aiming aids to direct light. British and American tests found retroreflective aids far superior to other designs when signalling distress from rocking boats.",
+  "question": "Which aiming aid on signalling mirrors performed best on rocking boats?",
+  "recall_answer": "Retroreflective aids",
+  "verified": {
+   "at": "2026-12-30T15:30:37.961Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0005",
+  "type": "fact",
+  "category": "Science",
+  "quip": "Speed is essential when dealing with highly reactive elements.",
+  "source_title": "Potassium",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393816199",
+  "short": "Potassium metal forms flaky white potassium peroxide after seconds in air.",
+  "full": "Potassium is a soft silvery white metal that reacts rapidly with atmospheric oxygen, forming flaky white potassium peroxide in only seconds of exposure.",
+  "question": "What forms on potassium metal within seconds of exposure to air?",
+  "recall_answer": "Potassium peroxide",
+  "verified": {
+   "at": "2026-12-30T15:30:37.961Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0006",
   "type": "fact",
   "category": "Tech",
-  "quip": "Over-engineered equipment keeps the darkness at bay.",
-  "source_title": "Carcel lamp",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1268775097",
-  "short": "The 1800 Carcel lamp overflowed its wicks with oil to keep the burner cool.",
-  "full": "Invented in 1800, the Carcel lamp used base clockwork to pump extra oil to its wick, deliberately overflowing it to keep the burner cool.",
-  "question": "What 1800 lamp used internal clockwork to pump oil and cool its burner?",
-  "recall_answer": "The Carcel lamp",
+  "quip": "Precision in terminology prevents tactical errors during audits.",
+  "source_title": "Shellcode",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1371951336",
+  "short": "Shellcode got its name because the original attack opened a command shell.",
+  "full": "Shellcode got its name because the original attack described opening a command shell to control the target machine, though any code injected to gain unauthorized access now uses the term.",
+  "question": "Why did shellcode originally receive its name?",
+  "recall_answer": "It opened a command shell.",
   "verified": {
-   "at": "2026-12-29T22:23:34.464Z",
+   "at": "2026-12-30T15:31:27.005Z",
    "generator": "gemini/gemini-3.6-flash",
    "verifier": "groq/openai/gpt-oss-120b"
   },
   "seed": false
  },
  {
-  "id": "2026-12-29-0054",
+  "id": "2026-12-30-0007",
+  "type": "fact",
+  "category": "Science",
+  "quip": "Dual-sided light absorption maximizes resource intake efficiency.",
+  "source_title": "Leaf",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392240858",
+  "short": "Eucalyptus mature foliage has palisade mesophyll on both sides of its leaves.",
+  "full": "While primary photosynthetic palisade mesophyll tissue sits on the upper side of most plant leaves, mature foliage of Eucalyptus has it on both sides, making its leaves isobilateral.",
+  "question": "Which plant species has palisade mesophyll on both sides of mature leaves?",
+  "recall_answer": "Eucalyptus",
+  "verified": {
+   "at": "2026-12-30T15:32:09.313Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0008",
   "type": "fact",
   "category": "Math",
-  "quip": "Proper classification of tactical assets prevents inventory confusion.",
-  "source_title": "Hundred Fowls Problem",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1368997177",
-  "short": "The fifth-century Chinese Hundred Fowls Problem was named by Louis van Hee.",
-  "full": "First discussed in a fifth-century Chinese math text, the famous Hundred Fowls Problem received its modern name from Belgian historian Louis van Hee.",
-  "question": "Who named the fifth-century Chinese math problem the Hundred Fowls Problem?",
-  "recall_answer": "Louis van Hee",
+  "quip": "Always know which mathematical rules govern your inventory expansion.",
+  "source_title": "Constant-recursive sequence",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390145724",
+  "short": "The factorial sequence is not a constant-recursive sequence.",
+  "full": "Although all arithmetic progressions, geometric progressions, and polynomials are constant-recursive sequences, the factorial sequence 1,1,2,6,24,120 is not constant-recursive.",
+  "question": "Which sequence is explicitly not a constant-recursive sequence?",
+  "recall_answer": "The factorial sequence",
   "verified": {
-   "at": "2026-12-29T22:23:34.464Z",
+   "at": "2026-12-30T15:32:09.313Z",
    "generator": "gemini/gemini-3.6-flash",
    "verifier": "groq/openai/gpt-oss-120b"
   },
   "seed": false
  },
  {
-  "id": "2026-12-29-0055",
+  "id": "2026-12-30-0009",
+  "type": "fact",
+  "category": "History",
+  "quip": "Standardized weights prevent discrepancies during harvest trades.",
+  "source_title": "Våg",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1348773869",
+  "short": "The old Scandinavian unit våg varied from about 8 to 23.15 kilograms.",
+  "full": "The old Scandinavian weight unit known as a våg varied by region, measuring about 8 kilograms in Sunnmøre but approximately 23.15 kilograms in Sunnhordland.",
+  "question": "What old Scandinavian mass unit varied in weight between regions?",
+  "recall_answer": "The våg",
+  "verified": {
+   "at": "2026-12-30T15:32:09.314Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0010",
+  "type": "fact",
+  "category": "Science",
+  "quip": "Light does crucial tactical work at the atomic scale.",
+  "source_title": "Fundamental interaction",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392402981",
+  "short": "Electromagnetic interactions are carried by the photon.",
+  "full": "The electromagnetic force is carried by the photon, which creates electric and magnetic fields responsible for chemical bonding and visible light.",
+  "question": "What particle carries the electromagnetic interaction?",
+  "recall_answer": "The photon",
+  "verified": {
+   "at": "2026-12-30T15:34:47.281Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0011",
+  "type": "fact_or_false",
+  "category": "Space",
+  "quip": "Always calculate your energy reserves precisely.",
+  "source_title": "Pioneer 10",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383786253",
+  "claim": "Pioneer 10 was powered by six radioisotope thermoelectric generators.",
+  "answer": false,
+  "explanation": "Pioneer 10 was supplied with electrical power by four radioisotope thermoelectric generators.",
+  "verified": {
+   "at": "2026-12-30T15:34:47.281Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0012",
+  "type": "fact",
+  "category": "Science",
+  "quip": "Consistency under pressure. A discipline every survivalist must respect.",
+  "source_title": "Law of constancy of interfacial angles",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1354851407",
+  "short": "Angles between corresponding faces of a crystal remain constant as it grows.",
+  "full": "Steno's law states that the angles between adjacent corresponding faces of crystals of a specific substance are always constant, regardless of the crystal's size, shape, or mode of growth.",
+  "question": "What remains constant between crystal faces according to Steno's law?",
+  "recall_answer": "Angles between adjacent corresponding faces",
+  "verified": {
+   "at": "2026-12-30T15:36:11.448Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0013",
   "type": "fact",
   "category": "Math",
-  "quip": "Mathematics offers no mercy to those who ignore structural limits.",
-  "source_title": "Matrix mortality problem",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1310985988",
-  "short": "The matrix mortality problem is undecidable for 6 matrices when n = 3.",
-  "full": "In computer science, the matrix mortality problem asks if a zero matrix product exists, and is undecidable for 6 matrices when n = 3.",
-  "question": "For how many matrices of dimension n = 3 is matrix mortality undecidable?",
-  "recall_answer": "6 matrices",
+  "quip": "Order hidden within chaotic data points. Essential math for field analysis.",
+  "source_title": "Correlation dimension",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1332401280",
+  "short": "Correlation dimension calculates fractal dimensions quickly with less noise.",
+  "full": "Introduced by Grassberger and Procaccia in 1983, the correlation dimension measures fractal space and has the advantage of being quickly calculated and less noisy with small point sets.",
+  "question": "Who introduced the correlation dimension technique in 1983?",
+  "recall_answer": "Grassberger and Procaccia",
   "verified": {
-   "at": "2026-12-29T22:24:16.451Z",
+   "at": "2026-12-30T15:36:11.448Z",
    "generator": "gemini/gemini-3.6-flash",
    "verifier": "groq/openai/gpt-oss-120b"
   },
   "seed": false
  },
  {
-  "id": "2026-12-29-0056",
+  "id": "2026-12-30-0014",
+  "type": "fact_or_false",
+  "category": "Math",
+  "quip": "Precision math leaves zero room for wishful thinking.",
+  "source_title": "Foias constant",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1350173926",
+  "claim": "For values of x1 other than the Foias constant, the sequence converges to 1.",
+  "answer": false,
+  "explanation": "For all values of x1 other than the Foias constant, the sequence diverges, having two accumulation points: 1 and infinity.",
+  "verified": {
+   "at": "2026-12-30T15:37:54.340Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0015",
   "type": "fact",
+  "category": "Science",
+  "quip": "Standardized measurements prevent chaos in trade and inventory.",
+  "source_title": "Metrology",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390520949",
+  "short": "The French Revolution led to the creation of the metric system in 1795.",
+  "full": "Modern metrology grew out of the French Revolution's effort to standardise units, leading to the creation of the decimal-based metric system in 1795 from a length standard taken from a natural source.",
+  "question": "In what year did the French Revolution yield the decimal metric system?",
+  "recall_answer": "1795",
+  "verified": {
+   "at": "2026-12-30T15:38:34.908Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0016",
+  "type": "fact_or_false",
+  "category": "Science",
+  "quip": "Your eyes can deceive you. Only raw measurements tell the truth.",
+  "source_title": "Sunbeam",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379995664",
+  "claim": "Sunbeams only appear to converge in the sky due to a visual illusion.",
+  "answer": true,
+  "explanation": "Sunbeams are essentially parallel shafts of light, but linear perspective creates the optical illusion that they converge at a point.",
+  "verified": {
+   "at": "2026-12-30T15:41:01.229Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0017",
+  "type": "fact",
+  "category": "Space",
+  "quip": "Going against the flow requires endurance and absolute stubbornness.",
+  "source_title": "Kallichore (moon)",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390338815",
+  "short": "Jupiter's moon Kallichore orbits the planet in a retrograde direction.",
+  "full": "Kallichore is an elongated moon of Jupiter about 4 km in diameter that orbits in the retrograde direction—opposite to the direction of Jupiter's rotation—at an average distance of 23.0 million km.",
+  "question": "What direction does Jupiter's moon Kallichore orbit relative to Jupiter?",
+  "recall_answer": "Retrograde",
+  "verified": {
+   "at": "2026-12-30T15:41:01.229Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0018",
+  "type": "fact",
+  "category": "Math",
+  "quip": "Mathematical absolute certainty is a comfort in unpredictable times.",
+  "source_title": "Equidigital number",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1335676902",
+  "short": "All prime numbers are equidigital numbers in any number base.",
+  "full": "In number theory, all prime numbers are equidigital numbers in any base. Equidigital numbers have the same count of digits as their prime factorization, including exponents greater than 1.",
+  "question": "Which set of numbers are equidigital in any base?",
+  "recall_answer": "All prime numbers",
+  "verified": {
+   "at": "2026-12-30T15:41:43.030Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0019",
+  "type": "fact_or_false",
+  "category": "Science",
+  "quip": "Deception is a valid tactical survival strategy.",
+  "source_title": "Hornet moth",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1394019234",
+  "claim": "The hornet moth delivers a sting just like a hornet does.",
+  "answer": false,
+  "explanation": "The hornet moth mimics a hornet to make itself unappealing to predators, but it does not sting.",
+  "verified": {
+   "at": "2026-12-30T15:42:25.147Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0020",
+  "type": "fact",
+  "category": "Survival",
+  "quip": "Preserving protein reserves requires exact methods.",
+  "source_title": "Fish preservation",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1347414496",
+  "short": "Kippers are split herring, while bloaters are salted and smoked whole herring.",
+  "full": "In traditional fish preservation, kippers are split herring, whereas bloaters are whole herring that are salted and smoked.",
+  "question": "What is the structural difference between a kipper and a bloater?",
+  "recall_answer": "Kippers are split; bloaters are whole.",
+  "verified": {
+   "at": "2026-12-30T15:42:25.147Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0021",
+  "type": "fact",
+  "category": "Tech",
+  "quip": "Patterns in grid systems convey critical mapping data.",
+  "source_title": "Truchet tiling",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1356553547",
+  "short": "Truchet tiles are square tiles decorated with rotationally asymmetric patterns.",
+  "full": "First described in a 1704 memoir by Sébastien Truchet, Truchet tiles are square tiles decorated with patterns that are not rotationally symmetric.",
+  "question": "In what year did Sébastien Truchet first describe Truchet tiles in a memoir?",
+  "recall_answer": "1704",
+  "verified": {
+   "at": "2026-12-30T15:42:25.147Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0022",
+  "type": "fact_or_false",
   "category": "Word Origins",
-  "quip": "Multiple dialects require absolute linguistic discipline.",
-  "source_title": "Language family",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392030419",
-  "short": "The Austronesian language family contains over 1,000 living languages.",
-  "full": "While a language family usually requires at least two languages, the Austronesian language family contains over 1,000 distinct languages.",
-  "question": "Which language family includes over 1,000 distinct languages?",
-  "recall_answer": "The Austronesian language family",
+  "quip": "Clear communication prevents disastrous tactical misunderstandings.",
+  "source_title": "OK",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390138973",
+  "claim": "The word OK has been described as the most spoken or written word on the planet.",
+  "answer": true,
+  "explanation": "OK has been described as the most frequently spoken or written word on the planet, originating from an abbreviation fad in the 1830s.",
   "verified": {
-   "at": "2026-12-29T22:24:16.451Z",
+   "at": "2026-12-30T15:43:06.649Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0023",
+  "type": "fact",
+  "category": "Math",
+  "quip": "Precision in grid planning is essential on the farm.",
+  "source_title": "Magic constant",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391633727",
+  "short": "Every row, column, or diagonal in a normal 8 x 8 magic square sums to 260.",
+  "full": "In mathematics, a normal 8 x 8 magic square will always equate to 260 for each row, column, or diagonal.",
+  "question": "What does every row, column, and diagonal in a normal 8 x 8 magic square sum to?",
+  "recall_answer": "260",
+  "verified": {
+   "at": "2026-12-30T15:43:49.331Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0024",
+  "type": "fact",
+  "category": "Space",
+  "quip": "An orbit that long requires patience. I possess it.",
+  "source_title": "Kale (moon)",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1337130846",
+  "short": "Jupiter's moon Kale takes 736.55 days to complete a single orbit.",
+  "full": "Jupiter's retrograde irregular moon Kale is about 1.2 miles in diameter and takes 736.55 days to orbit the planet.",
+  "question": "How many days does it take Jupiter's moon Kale to orbit the planet?",
+  "recall_answer": "736.55 days",
+  "verified": {
+   "at": "2026-12-30T15:43:49.331Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0025",
+  "type": "fact",
+  "category": "Science",
+  "quip": "Thick stems withstand harsh environmental conditions.",
+  "source_title": "Secondary growth",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389869163",
+  "short": "Among living pteridophytes, secondary growth occurs exclusively in Isoetes.",
+  "full": "Secondary growth causes plant stems and roots to thicken. Among living pteridophytes, this feature is extremely rare, occurring only in Isoetes.",
+  "question": "What is the only genus of living pteridophytes with secondary growth?",
+  "recall_answer": "Isoetes",
+  "verified": {
+   "at": "2026-12-30T15:43:49.331Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0026",
+  "type": "fact",
+  "category": "Tech",
+  "quip": "Clear system organization prevents catastrophic operational errors.",
+  "source_title": "Indic computing",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1386125549",
+  "short": "Unicode standard version 15.0 specifies codes for 9 Indic scripts in Chapter 12.",
+  "full": "Chapter 12 of Unicode standard version 15.0 specifies codes for 9 Indic scripts, including Devanagari, Tamil, and Bengali.",
+  "question": "How many Indic scripts are coded in Chapter 12 of Unicode version 15.0?",
+  "recall_answer": "9",
+  "verified": {
+   "at": "2026-12-30T15:44:31.035Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-30-0027",
+  "type": "fact",
+  "category": "Science",
+  "quip": "Rigorous scientific mastery ensures success.",
+  "source_title": "Felisa Martín Bravo",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388322003",
+  "short": "Felisa Martín Bravo was the first woman to earn a physics doctorate in Spain.",
+  "full": "In 1926, Felisa Martín Bravo became the first woman to earn a doctorate in physics in Spain, later performing early crystal structure characterizations of nickel oxide, cobalt oxide, and lead(II) sulfide.",
+  "question": "Who was the first woman to earn a doctorate in physics in Spain?",
+  "recall_answer": "Felisa Martín Bravo",
+  "verified": {
+   "at": "2026-12-30T15:46:03.181Z",
    "generator": "gemini/gemini-3.6-flash",
    "verifier": "groq/openai/gpt-oss-120b"
   },

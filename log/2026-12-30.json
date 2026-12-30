@@ -1,0 +1,550 @@
+[
+ {
+  "item": {
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "Etymology helps identify nature. Proper knowledge prevents terrible mistakes.",
+   "source_title": "Cantharellus",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388674811",
+   "short": "Chanterelle mushroom names derive from the Greek word kantharos, meaning cup.",
+   "full": "The common name for chanterelle mushrooms originates from kantharos, the Greek word for a tankard or cup.",
+   "question": "What Greek word meaning tankard or cup gives chanterelle mushrooms their name?",
+   "recall_answer": "kantharos"
+  },
+  "reasons": [
+   "short: name \"Chanterelle\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "Proper record-keeping relies on durable tools. Never trust loose mental arithmetic.",
+   "source_title": "Jeton",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393604658",
+   "short": "European jetons were metallic calculation tokens used on counting boards.",
+   "full": "Produced across Europe from the 13th to 18th centuries, jetons were coin-like tokens created as counters for performing calculations on a lined counting board.",
+   "question": "What European coin-like tokens were used as calculation counters on boards?",
+   "recall_answer": "Jetons"
+  },
+  "reasons": [
+   "short: name \"European\" not in source",
+   "question: name \"European\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Word Origins",
+   "quip": "Efficiency requires clear terms. Complexity leads to structural failure.",
+   "source_title": "KISS principle",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383884598",
+   "claim": "Kelly Johnson created the term KISS principle in 1970.",
+   "answer": false,
+   "explanation": "Kelly Johnson is associated with the phrase, but the term KISS principle was in popular use by 1970."
+  },
+  "reasons": [
+   "verifier: verdict not_stated, item says false"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Farming",
+   "quip": "Gravity dictates root direction. A root that knows down is a root that thrives.",
+   "source_title": "Statocyte",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1360463437",
+   "claim": "Starch-filled amyloplasts sink to the bottom of statocyte cells in roots.",
+   "answer": true,
+   "explanation": "In root caps, starch-filled amyloplasts-statoliths sediment at the lowest part of statocyte cells, contacting the plasma membrane."
+  },
+  "reasons": [
+   "verifier: quote not in source: statocytes contain amyloplasts‑statoliths – starch‑filled amyloplastic organelles – which are sediment at the lowest part of the cells | The statoliths have sunk to the lowest part of the cell where they make contact with the plasma membrane",
+   "verifier: verdict not_stated, item says true"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Proper inventory tracking prevents famine. I keep meticulous counts.",
+   "source_title": "Reckoning board",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1185423011",
+   "short": "The older reckoning board used a 10 × 10 grid of holes to track unit counts.",
+   "full": "The older reckoning board featured a simple 10 × 10 grid of holes. A peg was inserted into a hole and moved along to track counted items, such as a sack of grain or bar of steel.",
+   "question": "What size grid of holes was used on the older type of reckoning board?",
+   "recall_answer": "10 × 10 grid"
+  },
+  "reasons": [
+   "quip: avoid list (famine)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Science",
+   "quip": "Carbon takes many forms, but durability is what truly matters.",
+   "source_title": "Graphite",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393914241",
+   "claim": "Diamond is the most stable form of carbon under standard conditions.",
+   "answer": false,
+   "explanation": "Graphite occurs naturally and is the most stable form of carbon under standard conditions."
+  },
+  "reasons": [
+   "verifier: verdict true, item says false"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Calculations must remain precise when evaluating reserves.",
+   "source_title": "Skewes's number",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388597432",
+   "short": "The prime-counting and logarithmic integral functions cross near e727.95133.",
+   "full": "In number theory, the prime-counting function and logarithmic integral function are known to cross near e raised to the power of 727.95133, though the exact value of Skewes's number remains unknown.",
+   "question": "Near what value do prime-counting and logarithmic integral functions cross?",
+   "recall_answer": "e727.95133"
+  },
+  "reasons": [
+   "verifier: quote not in source: crossing between π(x)<li(x) and π(x)>li(x) near e727.95133≈1.3972×10^316",
+   "verifier: quote not in source: there is a crossing between π(x)<li(x) and π(x)>li(x) near e727.95133≈1.3972×10^316",
+   "verifier: quote not in source: near e727.95133≈1.3972×10^316"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "Effortlessness is a mask. True victory demands rigorous preparation.",
+   "source_title": "Sprezzatura",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379756007",
+   "short": "The word sprezzatura first appeared in a 1528 book by Baldassare Castiglione.",
+   "full": "First appearing in Baldassare Castiglione's 1528 work The Book of the Courtier, the Italian word sprezzatura refers to the ability to make a difficult action appear completely effortless.",
+   "question": "In what 1528 book did the word sprezzatura first appear?",
+   "recall_answer": "The Book of the Courtier"
+  },
+  "reasons": [
+   "verifier: quote not in source: The term \"sprezzatura\" first appeared in Baldassare Castiglione's 1528 The Book of the Courtier | refers to a certain nonchalance, so as to conceal all art and make whatever one does or says appear to be without effort"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "A simple sound can secure consensus in the field.",
+   "source_title": "Eh",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393728213",
+   "short": "The interjection eh was first used in a play in 1707.",
+   "full": "While first mentioned in Middle English, the word eh was first used in a play in 1707 to create or confirm agreement.",
+   "question": "In what year was the word eh first used in a play?",
+   "recall_answer": "1707"
+  },
+  "reasons": [
+   "verifier: quote not in source: In 1707, it was first used in a play, functioning \"to create or confirm agreement.\" | While first mentioned in Middle English, the word eh was first used in a play in 1707"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Farming",
+   "quip": "Underground storage is the superior strategy for preserved provisions.",
+   "source_title": "Kimchi",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391413110",
+   "short": "Traditional winter kimchi vessels are stored underground.",
+   "full": "To prevent winter freezing and slow summer fermentation, traditional winter kimchi vessels called onggi were buried in the ground.",
+   "question": "What traditional earthenware vessels were buried to store kimchi?",
+   "recall_answer": "Onggi"
+  },
+  "reasons": [
+   "verifier: off topic",
+   "verifier: quote not in source: called onggi"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Pests know plant geometry. You must know it better.",
+   "source_title": "Vascular bundle",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1372573331",
+   "short": "Aphids tap into phloem on the underside of plant leaves.",
+   "full": "Aphids gather on the underside of a leaf because phloem, which carries synthesized sugars, is positioned closer to the leaf's lower surface.",
+   "question": "Why do aphids feed on the underside of a leaf?",
+   "recall_answer": "The phloem carrying sugar is closer to the lower surface."
+  },
+  "reasons": [
+   "verifier: quote not in source: phloem is positioned closer to the lower surface"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Damage your crops and they show it. Knowledge of injury signs is vital.",
+   "source_title": "Pulveroboletus ravenelii",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1295965642",
+   "short": "The powdery sulfur bolete mushroom turns greenish blue when injured.",
+   "full": "The powdery sulfur bolete fungus features a bright yellow pore surface on its cap underside that turns greenish blue and then grayish brown when injured.",
+   "question": "What color does the powdery sulfur bolete turn immediately after injury?",
+   "recall_answer": "Greenish blue"
+  },
+  "reasons": [
+   "short: avoid list (injured)",
+   "full: avoid list (injured)",
+   "quip: avoid list (injury)",
+   "question: avoid list (injury)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "Clear penmanship prevents legal land disputes. Keep your logs legible.",
+   "source_title": "Scrivener",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1376215390",
+   "short": "Historical scriveners used handwriting styles like secretary, book, and court hand.",
+   "full": "Medieval scriveners prepared official legal documents like deeds and mortgages, using distinct handwriting styles including secretary hand, book hand, and court hand.",
+   "question": "Which script styles were used by medieval scriveners for legal documents?",
+   "recall_answer": "Secretary hand, book hand, and court hand"
+  },
+  "reasons": [
+   "short: 83 chars, limit 80",
+   "short: name \"Historical\" not in source",
+   "full: name \"Medieval\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Tech",
+   "quip": "Rapid transport of perishables is crucial for maintaining supply lines.",
+   "source_title": "Refrigerator car",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1387794812",
+   "short": "Express milk cars are equipped to travel attached to high-speed passenger trains.",
+   "full": "Milk cars are express railroad refrigerator cars fitted with high-speed trucks and modifications that allow them to travel directly with passenger trains.",
+   "question": "What type of train can express milk cars travel with due to special modifications?",
+   "recall_answer": "Passenger trains"
+  },
+  "reasons": [
+   "short: 81 chars, limit 80",
+   "question: 82 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Tech",
+   "quip": "Digital distribution bypasses unnecessary administrative gatekeepers.",
+   "source_title": "Your Name Here (novel)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1387974095",
+   "claim": "Your Name Here was first made available as a downloadable PDF on a website.",
+   "answer": true,
+   "explanation": "Author Helen DeWitt made the experimental novel available as a downloadable PDF on her personal website in 2008 before its print edition."
+  },
+  "reasons": [
+   "verifier: off topic",
+   "verifier: verdict not_stated, item says true"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Disorder can be calculated if you possess the proper mathematical tools.",
+   "source_title": "Derangement",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392052235",
+   "short": "For n > 0, the subfactorial Dn equals the nearest integer to n!/e.",
+   "full": "In combinatorial mathematics, the subfactorial Dn equals the nearest integer to n!/e for n > 0, where e is Euler's number and n! denotes the factorial of n.",
+   "question": "What subfactorial calculation equals the nearest integer to n!/e for n > 0?",
+   "recall_answer": "Dn"
+  },
+  "reasons": [
+   "short: markup or link",
+   "full: markup or link",
+   "question: markup or link"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "One-way tracks keep things orderly. My farm operates on the same logic.",
+   "source_title": "Unidirectionality hypothesis",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1373562185",
+   "short": "Inflectional endings do not break off to create new pronouns or prepositions.",
+   "full": "The unidirectionality hypothesis states that pronouns and prepositions may fuse with nouns to form inflectional systems, but inflectional endings never break off to create new pronouns or prepositions.",
+   "question": "What hypothesis states inflectional endings never break off to form pronouns?",
+   "recall_answer": "The unidirectionality hypothesis"
+  },
+  "reasons": [
+   "verifier: quote not in source: unidirectionality hypothesis"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "I prefer sharp memory over endless idle talk every single time.",
+   "source_title": "Cognitive tradeoff hypothesis",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1360231332",
+   "short": "Humans sacrificed robust chimpanzee-like working memory for complex language.",
+   "full": "The cognitive tradeoff hypothesis states that early hominids sacrificed the robust short-term working memory seen in chimpanzees in order to acquire complex language skills and hierarchical organization.",
+   "question": "What did early hominids sacrifice for complex language skills?",
+   "recall_answer": "Robust short-term working memory"
+  },
+  "reasons": [
+   "verifier: unsupported: Robust short-term working memory"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "Precision cuts require intense discipline and proper tool maintenance.",
+   "source_title": "Facet",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1351537309",
+   "short": "Europeans did not develop gemstone faceting until the 14th century.",
+   "full": "It was not until the 14th century that faceting—cutting and polishing gemstones to create multiple flat faces—was first developed in Europe. Early diamond cutting simply polished natural shapes.",
+   "question": "In what century was gemstone faceting first developed in Europe?",
+   "recall_answer": "The 14th century."
+  },
+  "reasons": [
+   "short: name \"Europeans\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "Solid construction endures long after the chaos clears.",
+   "source_title": "Dyckman House",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393826447",
+   "short": "The Dyckman House is the oldest remaining farmhouse on Manhattan island.",
+   "full": "Built around 1783–1785 by William Dyckman after his previous home was destroyed in the American Revolutionary War, the Dyckman House is the oldest remaining farmhouse on Manhattan island.",
+   "question": "What is the oldest remaining farmhouse on Manhattan island?",
+   "recall_answer": "The Dyckman House"
+  },
+  "reasons": [
+   "full: avoid list (War)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Space",
+   "quip": "Surveillance of that many targets requires relentless organization.",
+   "source_title": "Moons of Saturn",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390371097",
+   "short": "Saturn has 293 confirmed moons, more than all other planets combined.",
+   "full": "As of June 2026, Saturn has 293 confirmed moons. This is more than all the other planets in the Solar System combined, which have 163 moons altogether.",
+   "question": "How many confirmed moons did Saturn have as of June 2026?",
+   "recall_answer": "293"
+  },
+  "reasons": [
+   "verifier: quote not in source: As of June 2026, Saturn has 293 moons with confirmed orbits as of June 2026, the most of any planet in the Solar System and more than the other planets' moons combined, which is 163 moons altogether."
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Defensive physical armor is essential for survival in any field.",
+   "source_title": "Erythranthe guttata",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1378632288",
+   "short": "Yellow monkeyflowers use microscopic trichomes to defend against herbivores.",
+   "full": "Erythranthe guttata, the yellow monkeyflower, uses physically resistant protections called trichomes to defend itself against herbivores. It is a model organism with up to 1000 scientific papers focused on it.",
+   "question": "What structures does the yellow monkeyflower use to defend against herbivores?",
+   "recall_answer": "Trichomes"
+  },
+  "reasons": [
+   "verifier: unsupported: Yellow monkeyflowers use microscopic trichomes to defend against herbivores."
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "Proper tool production requires gathering raw materials from your environment.",
+   "source_title": "Broomsquire",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1349493899",
+   "short": "Historical English broomsquires made besom brooms using heather or birch twigs.",
+   "full": "In heathland areas of England, broomsquires made besom brooms for a living by gathering heather or birch twigs from the heathland.",
+   "question": "What plant twigs did historical English broomsquires gather to make brooms?",
+   "recall_answer": "Heather or birch twigs"
+  },
+  "reasons": [
+   "short: name \"Historical\" not in source",
+   "short: name \"English\" not in source",
+   "question: name \"English\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Geometry must be monitored for unwanted warping.",
+   "source_title": "Distortion (mathematics)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1372989604",
+   "short": "In mathematics, a function's distortion measures how it turns circles into ellipses.",
+   "full": "In mathematics, the distortion of a function from the Euclidean plane to itself measures the amount by which it distorts circles to ellipses.",
+   "question": "What shapes are circles distorted into by mathematical distortion?",
+   "recall_answer": "Ellipses"
+  },
+  "reasons": [
+   "short: 84 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Tech",
+   "quip": "Upgrading hardware speed increases operational efficiency.",
+   "source_title": "Atanasoff–Berry computer",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379373072",
+   "short": "The Atanasoff–Berry computer was the first to use vacuum tubes for arithmetic.",
+   "full": "The Atanasoff–Berry computer made computing faster by becoming the first computer to use vacuum tubes to perform arithmetic calculations.",
+   "question": "What components did the Atanasoff–Berry computer first use for arithmetic?",
+   "recall_answer": "Vacuum tubes"
+  },
+  "reasons": [
+   "verifier: quote not in source: its unique contribution was to make computing faster by being first to use vacuum tubes to do arithmetic calculations",
+   "verifier: quote not in source: its unique contribution was to make computing faster by being first to use vacuum tubes to do arithmetic calculations"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Constant vigilance prevents unwanted visitors from stealing your nutrients.",
+   "source_title": "Parasitic plant",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1386570029",
+   "short": "Some parasitic plants locate hosts by detecting volatile chemicals in air or soil.",
+   "full": "Some parasitic plants locate host plants by detecting volatile chemicals given off into the air or soil by host shoots or roots.",
+   "question": "How can some parasitic plants locate their host plants?",
+   "recall_answer": "By detecting volatile chemicals"
+  },
+  "reasons": [
+   "short: 82 chars, limit 80",
+   "short: avoid list (parasitic)",
+   "full: avoid list (parasitic)",
+   "question: avoid list (parasitic)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Pressure reveals what is hidden inside.",
+   "source_title": "Scholander pressure bomb",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1356557108",
+   "short": "A Scholander pressure bomb measures plant water potential using compressed gas.",
+   "full": "Conceived by Per Fredrik Scholander in 1965, the pressure bomb uses pressurized gas to force liquid out of plant tissues to measure water potential.",
+   "question": "Who first conceived the pressure bomb device to measure plant water potential?",
+   "recall_answer": "Per Fredrik Scholander"
+  },
+  "reasons": [
+   "short: avoid list (bomb)",
+   "full: avoid list (bomb)",
+   "question: avoid list (bomb)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Survival under extreme stress is the mark of true strength.",
+   "source_title": "Lysinibacillus odysseyi",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1376510586",
+   "short": "The bacterium Lysinibacillus odysseyi survived 100% desiccation in tests.",
+   "full": "Discovered in a spacecraft clean room, spores of the bacterium Lysinibacillus odysseyi achieved 100% survival when tested against desiccation.",
+   "question": "Which bacterium species achieved 100% survival against desiccation in tests?",
+   "recall_answer": "Lysinibacillus odysseyi"
+  },
+  "reasons": [
+   "verifier: quote not in source: desiccation (100% survival)",
+   "verifier: quote not in source: discovered by scientist Myron T. La Duc ... on the surface of the Mars Odyssey in a clean room at the Jet Propulsion Laboratory | desiccation (100% survival)",
+   "verifier: unsupported: Lysinibacillus odysseyi"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Farming",
+   "quip": "Know your weeds, or they will overrun your fields.",
+   "source_title": "Commelina benghalensis",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1378078522",
+   "claim": "Commelina benghalensis is a perennial herb native to North America.",
+   "answer": false,
+   "explanation": "Commelina benghalensis is native to tropical Asia and Africa, and was introduced to North America."
+  },
+  "reasons": [
+   "verifier: quote not in source: Commelina benghalensis, ... is a perennial herb native to tropical Asia and Africa. | It has been widely introduced to areas outside its native range, including ... both coasts of North America.",
+   "verifier: verdict quote not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "A proper farmer always knows every inch of his perimeter.",
+   "source_title": "Bellman's lost-in-a-forest problem",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389045071",
+   "short": "Bellman's lost-in-a-forest problem is an unsolved geometry puzzle from 1955.",
+   "full": "Formulated by mathematician Richard E. Bellman in 1955, Bellman's lost-in-a-forest problem is an unsolved geometry puzzle asking for the best path to escape a forest of known shape and size.",
+   "question": "Which mathematician formulated the unsolved lost-in-a-forest geometry puzzle?",
+   "recall_answer": "Richard E. Bellman"
+  },
+  "reasons": [
+   "full: name \"Formulated\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Tech",
+   "quip": "Proper heat application yields orderly results.",
+   "source_title": "Clothes iron",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390283095",
+   "short": "Ironing clothes works by loosening ties between long chains of polymer molecules.",
+   "full": "Ironing flattens fabric by loosening the bonds between long chains of polymer molecules inside the fibers, which then lock into their new shape once cooled.",
+   "question": "What structural chains inside fabric fibers are loosened by ironing?",
+   "recall_answer": "Polymer molecules"
+  },
+  "reasons": [
+   "short: 81 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Orderly paths prevent total structural collapse.",
+   "source_title": "Train track (mathematics)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1324217002",
+   "short": "In topology, a train track is a family of curves meeting at vertices called switches.",
+   "full": "In the mathematical field of topology, a train track refers to a family of smooth curves embedded on a surface that meet at specific vertices known as switches.",
+   "question": "What are the vertices called where curves meet in a topological train track?",
+   "recall_answer": "Switches"
+  },
+  "reasons": [
+   "short: 85 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "Direct communication prevents catastrophic misunderstandings.",
+   "source_title": "Latin word order",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393305192",
+   "short": "Latin allows hyperbaton, where a single phrase is split up by other words.",
+   "full": "Latin features a word order structure called hyperbaton, which allows a single phrase to be split up by other words, such as writing Sextus est Tarquinius.",
+   "question": "What Latin linguistic feature splits up a single phrase with other words?",
+   "recall_answer": "Hyperbaton"
+  },
+  "reasons": [
+   "verifier: off topic"
+  ]
+ }
+]
