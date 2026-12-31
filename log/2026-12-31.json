@@ -555,5 +555,422 @@
    "verifier: quote not in source: pepper is kept separate using another mechanism, such as a Hardware Security Module (HSM). | a pepper must be stored separately from the output",
    "verifier: quote not in source: must be stored separately from the output | a pepper must be stored separately from the output"
   ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Space",
+   "quip": "Small, stubborn, and going the wrong way. I respect it.",
+   "source_title": "Thyone (moon)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1337100108",
+   "short": "Jupiter's moon Thyone is just 4 kilometres wide and orbits backward.",
+   "full": "Thyone is a retrograde irregular moon of Jupiter about 4 kilometres in diameter, orbiting at an average distance of 21,605,000 kilometres in 603.58 days.",
+   "question": "How wide is Jupiter's retrograde moon Thyone?",
+   "recall_answer": "About 4 kilometres"
+  },
+  "reasons": [
+   "verifier: quote not in source: Thyone is a retrograde irregular satellite of Jupiter. It was discovered ... Thyone is about 4 kilometres in diameter, and orbits Jupiter at an average distance of 21,605,000 kilometres in 603.58 days"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "Taxing by livestock is imprecise. A good beet harvest is much easier to count.",
+   "source_title": "Volok (unit)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1362720071",
+   "short": "Medieval Lithuanian taxes were once based on horses or bulls working the land.",
+   "full": "Before the volok land unit was introduced in 1547, taxes in Lithuania were based on the number of households or the number of horses or bulls needed to work the land.",
+   "question": "Before 1547, what were Lithuanian taxes based on besides households?",
+   "recall_answer": "Horses or bulls needed to work the land"
+  },
+  "reasons": [
+   "verifier: quote not in source: based on the number of households or number of horses/bulls needed to work the land"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Always store your beets on high ground. You never know.",
+   "source_title": "Meltwater pulse 1B",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1394190226",
+   "short": "Meltwater pulse 1B was a rapid sea level rise 11,500 to 11,200 years ago.",
+   "full": "Meltwater pulse 1B, also called catastrophic rise event 2 in the Caribbean Sea, was a period of rapid post-glacial sea level rise between 11,500 and 11,200 years ago caused by collapsing ice sheets.",
+   "question": "When did the post-glacial sea level rise Meltwater pulse 1B occur?",
+   "recall_answer": "Between 11,500 and 11,200 years ago"
+  },
+  "reasons": [
+   "verifier: quote not in source: Meltwater pulse 1B ... period of either rapid or just accelerated post-glacial sea level rise | between 11,500 and 11,200 years ago"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "History",
+   "quip": "A pumpkin on a tower is a waste of good autumn produce.",
+   "source_title": "Cornell University pumpkin prank",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384606018",
+   "claim": "The 1997 Cornell pumpkin was removed safely by a crane cage in March 1998.",
+   "answer": false,
+   "explanation": "The pumpkin was accidentally knocked down by a crane cage during a rehearsal for its removal in March 1998."
+  },
+  "reasons": [
+   "verifier: quote not in source: was accidentally knocked down by a crane cage during a rehearsal for its removal | in March 1998"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Lava and water make rock. Preparation makes survival.",
+   "source_title": "Palagonite",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1380699264",
+   "short": "Charles Darwin recognized how steam and lava formed Galapagos tuff cones.",
+   "full": "When hot lava meets water, steam reacts with lava fragments to form light-colored palagonite tuff cones, whose origin Charles Darwin recognized in the Galapagos Islands.",
+   "question": "Who recognized the origin of the palagonite tuff cones in the Galapagos?",
+   "recall_answer": "Charles Darwin"
+  },
+  "reasons": [
+   "verifier: unsupported: Charles Darwin recognized how steam and lava formed Galapagos tuff cones.",
+   "verifier: quote not in source: When hot lava meets water, steam reacts with lava fragments to form the light-colored palagonite tuff cones common in areas of basaltic eruptions in contact with water | Charles Darwin recognized the origin of these cones during his visit to the islands"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Boiling it will not work. You need a better plan.",
+   "source_title": "Unique properties of hyperthermophilic archaea",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1373934277",
+   "short": "Pyrolobus fumarii can survive an autoclave's high heat and pressure.",
+   "full": "Discovered in 1997, the archaeon Pyrolobus fumarii lives at 106 °C in hydrothermal vents and can even survive an autoclave designed to kill organisms.",
+   "question": "What sterilizing machine can Pyrolobus fumarii survive?",
+   "recall_answer": "The autoclave"
+  },
+  "reasons": [
+   "full: avoid list (kill)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Even my baskets are mathematically sound.",
+   "source_title": "Goldberg–Coxeter construction",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388311662",
+   "short": "The Goldberg–Coxeter math operation has been applied to basket weaving.",
+   "full": "The Goldberg–Coxeter construction, a graph theory operation on polyhedra, is studied in organic chemistry for fullerenes and has also been applied to basket weaving.",
+   "question": "What unexpected craft uses the Goldberg–Coxeter graph operation?",
+   "recall_answer": "Basket weaving"
+  },
+  "reasons": [
+   "verifier: quote not in source: applied to basket weaving",
+   "verifier: quote not in source: graph operation defined on regular polyhedral graphs | primarily studied in organic chemistry for its application to fullerenes, but it has been applied to basket weaving",
+   "verifier: quote not in source: applied to basket weaving"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Tech",
+   "quip": "Compartmentalization is the first rule of operational security.",
+   "source_title": "ICloud Private Relay",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1381001957",
+   "short": "iCloud Private Relay hides your destination by using two separate relays.",
+   "full": "Apple's iCloud Private Relay routes traffic through two relays: the first sees your IP address but not the destination, and the second sees the destination but not your IP.",
+   "question": "How many relays does iCloud Private Relay use to route traffic?",
+   "recall_answer": "Two"
+  },
+  "reasons": [
+   "verifier: unsupported: iCloud Private Relay hides your destination by using two separate relays."
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Space",
+   "quip": "Even a small rock in space is hard to lose if you track it properly.",
+   "source_title": "S/2004 S 17",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1337367167",
+   "claim": "Saturn's moon S/2004 S 17 is about 168.1 kilometres in diameter.",
+   "answer": false,
+   "explanation": "S/2004 S 17 is about 4 kilometres in diameter; 168.1° is its inclination to the ecliptic."
+  },
+  "reasons": [
+   "verifier: verdict not_stated, item says false"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Tech",
+   "quip": "A flawless defense against blades. I respect the engineering.",
+   "source_title": "Shaft passer",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1241129502",
+   "short": "Heron designed a horse statue where a sword sliced its neck without decapitation.",
+   "full": "In ~100 C.E., Heron described a horse statue with its neck linked to its body by a shaft passer. A sword could slice completely through the neck without the head detaching.",
+   "question": "What ancient inventor described a statue whose neck a sword could slice through?",
+   "recall_answer": "Heron"
+  },
+  "reasons": [
+   "short: 81 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Tech",
+   "quip": "Precision instructions leave zero room for human incompetence.",
+   "source_title": "Automatic Relay Calculator",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379828733",
+   "short": "The first assembly language was developed for the Automatic Relay Calculator.",
+   "full": "The Automatic Relay Calculator, an electromechanical computer built in the mid-1940s, served as the platform for the first assembly language, which was developed by Kathleen Booth.",
+   "question": "Which early computer served as the platform for the first assembly language?",
+   "recall_answer": "Automatic Relay Calculator"
+  },
+  "reasons": [
+   "quip: number 0 not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Tech",
+   "quip": "A sturdy foundation in shifting mud requires absolute determination.",
+   "source_title": "Screw-pile lighthouse",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1353814474",
+   "short": "The first screw-pile lighthouse under construction was built by a blind engineer.",
+   "full": "The first screw-pile lighthouse to begin construction was built on the Thames by Alexander Mitchell, a blind Irish engineer, starting in 1838.",
+   "question": "Who began building the first screw-pile lighthouse in 1838?",
+   "recall_answer": "Alexander Mitchell"
+  },
+  "reasons": [
+   "short: 81 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Even the lower leaves must pull their weight. No slackers in my field.",
+   "source_title": "Diffuse sky radiation",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383024650",
+   "short": "Diffuse skylight enables more efficient whole-plant photosynthesis than direct sun.",
+   "full": "Diffused skylight illuminates under-canopy leaves and allows more efficient total whole-plant photosynthesis than clear skies, which cast shadows and restrict photosynthesis to the top canopy.",
+   "question": "What type of light permits more efficient total whole-plant photosynthesis?",
+   "recall_answer": "Diffused skylight radiation"
+  },
+  "reasons": [
+   "short: 83 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Farming",
+   "quip": "A structured farm calendar separates the prepared from the ruined.",
+   "source_title": "Menologium",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1359668199",
+   "short": "Ancient Roman farmers used almanacs called menologia rustica.",
+   "full": "In ancient Rome, farmers' almanacs that arranged information according to the days of a month were known as menologia rustica.",
+   "question": "What were ancient Roman farmers' almanacs known as?",
+   "recall_answer": "Menologia rustica"
+  },
+  "reasons": [
+   "full: name \"Rome\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Tech",
+   "quip": "Always know which way you are facing. Backward navigation invites disaster.",
+   "source_title": "Lubber line",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1339671139",
+   "claim": "A lubber line points towards the rear of a ship or aircraft.",
+   "answer": false,
+   "explanation": "A lubber line points towards the front of the ship or aircraft, corresponding to the craft's centerline."
+  },
+  "reasons": [
+   "verifier: verdict true, item says false"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Science",
+   "quip": "Precise formulas reveal what foliage consumes.",
+   "source_title": "Canopy conductance",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1282120054",
+   "claim": "Canopy conductance is calculated as a ratio of daily water use to daily mean VPD.",
+   "answer": true,
+   "explanation": "Canopy conductance is defined as the ratio of daily water use to daily mean vapor pressure deficit."
+  },
+  "reasons": [
+   "claim: 81 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "Debts settled regularly prevent chaos. Order must be enforced.",
+   "source_title": "Quarter days",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388876600",
+   "short": "Old British quarter days required public settlement of debts four times a year.",
+   "full": "Observed since the Middle Ages, British quarter days fell close to solstices and equinoxes, forcing debts, unresolved lawsuits, and rents to be settled and publicly recorded four times each year.",
+   "question": "Which quarterly dates forced public debt settlements in medieval Britain?",
+   "recall_answer": "Quarter days"
+  },
+  "reasons": [
+   "question: name \"Britain\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "A guess is not a calculation. Check your figures.",
+   "source_title": "Legendre's constant",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391446973",
+   "short": "Legendre's constant was originally estimated as 1.08366 but actually equals 1.",
+   "full": "Proposed by Adrien-Marie Legendre in 1808 to approximate prime counts, his constant was guessed to be 1.08366, but mathematicians later proved its true value is precisely 1.",
+   "question": "What number was Legendre's mathematical constant proven to equal?",
+   "recall_answer": "1"
+  },
+  "reasons": [
+   "verifier: quote not in source: Legendre's constant was originally estimated as 1.08366 ... its value is equal to 1",
+   "verifier: quote not in source: Legendre proposed in 1808 the formula ... as giving an approximation ... with a \"very satisfying precision\" | Legendre's constant was originally estimated as 1.08366 ... its value is equal to 1"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Tech",
+   "quip": "Separation of components maintains structural discipline.",
+   "source_title": "Zero-width non-joiner",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1375056658",
+   "short": "The zero-width non-joiner character prevents characters from joining into ligatures.",
+   "full": "In computer typography, the zero-width non-joiner (ZWNJ) is a non-printing character that prevents adjacent letters from joining into a ligature, keeping them in their distinct forms without adding a visible space.",
+   "question": "Which non-printing character prevents letters from joining into a ligature?",
+   "recall_answer": "The zero-width non-joiner (ZWNJ)"
+  },
+  "reasons": [
+   "short: 84 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Redundant elements should be eliminated to maximize efficiency.",
+   "source_title": "Null-subject language",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1370092805",
+   "short": "In linguistics, the pro-drop parameter controls whether a language drops subjects.",
+   "full": "In linguistic typology, a null-subject language permits an independent clause to lack an explicit subject, a grammatical property controlled by whether the pro-drop parameter is turned on or off.",
+   "question": "What parameter controls whether a language allows a null subject?",
+   "recall_answer": "The pro-drop parameter"
+  },
+  "reasons": [
+   "short: 82 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Poor soil requires hardier vegetation to survive.",
+   "source_title": "Gumland",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390874523",
+   "short": "Gumland is an acidic New Zealand wetland ecosystem containing buried kauri gum.",
+   "full": "Gumland is a critically endangered, scrubby wetland ecosystem in New Zealand that develops in acidic, low-nutrient soils on former kauri forest land and is known for having kauri gum preserved in the soil.",
+   "question": "What substance is found in the acidic soil of New Zealand gumland ecosystems?",
+   "recall_answer": "Kauri gum"
+  },
+  "reasons": [
+   "verifier: unsupported: Gumland is an acidic New Zealand wetland ecosystem containing buried kauri gum."
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Farming",
+   "quip": "A crop that resists useless commercial branding earns my total respect.",
+   "source_title": "Cucurbita ficifolia",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1374527739",
+   "short": "Despite worldwide cultivation, Cucurbita ficifolia has no named cultivars.",
+   "full": "Although Cucurbita ficifolia squash is cultivated across the Americas, Asia, and Africa, no named agricultural cultivars have been recognized.",
+   "question": "Which cultivated squash species has no recognized named agricultural cultivars?",
+   "recall_answer": "Cucurbita ficifolia"
+  },
+  "reasons": [
+   "full: name \"Asia\" not in source",
+   "full: name \"Africa\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Space",
+   "quip": "Poetic names do not shield an orbital body from harsh cosmic reality.",
+   "source_title": "Anthe (moon)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1377883383",
+   "short": "Saturn's 60th moon, Anthe, was named after a word meaning flowery.",
+   "full": "Anthe, a small moon orbiting Saturn between Mimas and Enceladus, was Saturn's sixtieth confirmed moon and bears a name meaning flowery.",
+   "question": "Which moon of Saturn has a name that translates to flowery?",
+   "recall_answer": "Anthe"
+  },
+  "reasons": [
+   "short: number 60 not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Always stock abundant elements before supply chains falter.",
+   "source_title": "Cerium",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392929452",
+   "short": "Cerium is the most abundant lanthanide element in the Earth's crust.",
+   "full": "Cerium has an estimated abundance in the Earth's crust of 68 ppm, making it the most common of all the lanthanides.",
+   "question": "What is the most common lanthanide element in the Earth's crust?",
+   "recall_answer": "Cerium"
+  },
+  "reasons": [
+   "verifier: quote not in source: Cerium has an estimated abundance in the Earth's crust of 68 ppm | It is the most common of the lanthanides"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Math",
+   "quip": "Crisp geometry leaves no room for hesitation or doubt.",
+   "source_title": "Nef polygon",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379973648",
+   "claim": "Convex polytopes form a special subclass of Nef polyhedra.",
+   "answer": true,
+   "explanation": "Convex polytopes are a special subclass of Nef polyhedra, being intersections of a finite set of half-planes."
+  },
+  "reasons": [
+   "verifier: quote not in source: Convex polytopes are a special subclass of Nef polyhedra, being the intersections of a finite set of half-planes.",
+   "verifier: verdict not_stated, item says true"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Real dreams are mathematical. The rest are merely chemical distractions during sleep.",
+   "source_title": "Sophomore's dream",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1373679671",
+   "short": "Johann Bernoulli discovered the sophomore's dream identities in 1697.",
+   "full": "Discovered in 1697 by Johann Bernoulli, the mathematical identities known as the sophomore's dream equate definite integrals of powers of x to infinite series involving powers of n.",
+   "question": "Who discovered the mathematical identities known as the sophomore's dream?",
+   "recall_answer": "Johann Bernoulli"
+  },
+  "reasons": [
+   "verifier: quote not in source: In mathematics, the sophomore's dream is the pair of identities ... discovered in 1697 by Johann Bernoulli | the sophomore's dream equate definite integrals of powers of x to infinite series involving powers of n"
+  ]
  }
 ]

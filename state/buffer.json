@@ -829,5 +829,626 @@
    "verifier": "groq/openai/gpt-oss-120b"
   },
   "seed": false
+ },
+ {
+  "id": "2026-12-31-0049",
+  "type": "fact",
+  "category": "Science",
+  "quip": "Rare, unstable, and dangerous. Much like an unguarded root cellar.",
+  "source_title": "Promethium",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393746615",
+  "short": "Only 500–600 grams of promethium exist naturally in Earth's crust at once.",
+  "full": "All isotopes of promethium are radioactive, and only about 500–600 grams occur naturally in the Earth's crust at any given time.",
+  "question": "How much promethium naturally exists in Earth's crust at any time?",
+  "recall_answer": "500–600 grams",
+  "verified": {
+   "at": "2026-12-31T21:33:48.954Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0050",
+  "type": "fact",
+  "category": "Word Origins",
+  "quip": "Stripping away unnecessary decoration. A sound philosophy for any bunker.",
+  "source_title": "Sans-serif",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390520576",
+  "short": "The word 'sans-serif' mixes French for 'without' and possibly Dutch for 'line'.",
+  "full": "The term 'sans-serif' comes from the French word 'sans' meaning 'without' and 'serif', possibly from the Dutch word 'schreef' meaning 'line' or pen-stroke.",
+  "question": "What does the French word 'sans' in 'sans-serif' mean?",
+  "recall_answer": "Without",
+  "verified": {
+   "at": "2026-12-31T21:33:48.955Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0051",
+  "type": "fact_or_false",
+  "category": "Tech",
+  "quip": "Clarity in small spaces is vital. Just like labeling seed packets.",
+  "source_title": "Letter case",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392397984",
+  "claim": "Engineering drawings use uppercase because small letters are harder to read.",
+  "answer": true,
+  "explanation": "Engineering design drawings are typically labelled entirely in uppercase, which is easier to distinguish individually when space requires very small lettering.",
+  "verified": {
+   "at": "2026-12-31T21:34:30.733Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0052",
+  "type": "fact",
+  "category": "Farming",
+  "quip": "Good bees need good security. An amulet is a reasonable start.",
+  "source_title": "Lorsch Bee Blessing",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388800178",
+  "short": "A 10th-century German beekeeping prayer was meant to be used as a hive amulet.",
+  "full": "The Lorsch Bee Blessing is a 10th-century Christian beekeeping prayer in Old High German, likely added to a manuscript margin to be removed and used as an apiary amulet.",
+  "question": "What was the 10th-century Lorsch Bee Blessing likely used as?",
+  "recall_answer": "An amulet in an apiary",
+  "verified": {
+   "at": "2026-12-31T21:34:30.734Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0053",
+  "type": "fact",
+  "category": "Math",
+  "quip": "A compass and a good map beat guessing every time.",
+  "source_title": "Isoazimuth",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389458708",
+  "short": "On the Littrow map projection, an azimuth line matches the isoazimuth exactly.",
+  "full": "When navigating with a radio beacon, an azimuth line of position drawn on a Littrow map projection corresponds exactly to the isoazimuth, which is then crossed with a Sumner line to estimate position.",
+  "question": "Which map projection has an exact match between azimuth lines and isoazimuths?",
+  "recall_answer": "The Littrow projection",
+  "verified": {
+   "at": "2026-12-31T21:35:23.861Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0054",
+  "type": "fact",
+  "category": "Science",
+  "quip": "Yeast does the heavy lifting in bread, brew, and biology.",
+  "source_title": "Saccharomyces cerevisiae",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384753745",
+  "short": "Many human cell cycle and signaling proteins were first discovered in yeast.",
+  "full": "Many proteins important in human biology, including cell cycle proteins, signaling proteins, and protein-processing enzymes, were first discovered by studying their homologs in baker's yeast.",
+  "question": "Where were many human cell cycle and signaling proteins first discovered?",
+  "recall_answer": "In baker's yeast (Saccharomyces cerevisiae)",
+  "verified": {
+   "at": "2026-12-31T21:36:05.310Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0055",
+  "type": "fact",
+  "category": "Space",
+  "quip": "Even a dwarf planet knows the value of a good perimeter.",
+  "source_title": "Haumea",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392709198",
+  "short": "Haumea was the first dwarf planet discovered to have a ring system.",
+  "full": "In October 2017, astronomers announced a ring system around Haumea, making it the first trans-Neptunian object and the first dwarf planet known to have rings.",
+  "question": "Which dwarf planet was the first discovered to have a ring system?",
+  "recall_answer": "Haumea",
+  "verified": {
+   "at": "2026-12-31T21:36:05.311Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0056",
+  "type": "fact",
+  "category": "Science",
+  "quip": "That is a lot of water. You would need a very large dike.",
+  "source_title": "West Siberian Glacial Lake",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390055811",
+  "short": "The West Siberian Glacial Lake covered more than 750,000 km2.",
+  "full": "The West Siberian Glacial Lake formed 80,000 years ago and covered more than 750,000 km2, which is more than twice the size of the present-day Caspian Sea.",
+  "question": "How large was the West Siberian Glacial Lake at its maximum extent?",
+  "recall_answer": "More than 750,000 km2",
+  "verified": {
+   "at": "2026-12-31T21:40:40.014Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0057",
+  "type": "fact_or_false",
+  "category": "Survival",
+  "quip": "Never trust a frozen river. Always keep dry boots by the door.",
+  "source_title": "Ice jam",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390418039",
+  "claim": "Ice jam floods can be faster and less predictable than open-water floods.",
+  "answer": true,
+  "explanation": "Ice jams block river flow, and when released, the retained water can cause faster and less predictable floods than open-water floods.",
+  "verified": {
+   "at": "2026-12-31T21:40:40.014Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0058",
+  "type": "fact",
+  "category": "Tech",
+  "quip": "Physical switches. You always know where you stand with a switch.",
+  "source_title": "Sense switch",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1338006621",
+  "short": "Early IBM computers had front-panel sense switches to alter running programs.",
+  "full": "The 1952 IBM 701 had six front-panel sense switches and four lights that could be tested or toggled by software to change a running program's behavior.",
+  "question": "What did operators use front-panel sense switches for on early computers?",
+  "recall_answer": "To set program options",
+  "verified": {
+   "at": "2026-12-31T21:40:40.014Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0059",
+  "type": "fact",
+  "category": "History",
+  "quip": "Precision matters. A shifted ring ruins the whole planting schedule.",
+  "source_title": "Equatorial ring",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1372871184",
+  "short": "An equatorial ring in Alexandria once showed the equinox twice in one day.",
+  "full": "Hellenistic astronomers used equatorial rings to time equinoxes by their shadow, though Ptolemy noted a shifted ring in Alexandria showed the equinox twice in one day.",
+  "question": "What did a shifted equatorial ring in Alexandria show?",
+  "recall_answer": "The equinox occurring twice on the same day",
+  "verified": {
+   "at": "2026-12-31T21:41:21.444Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0060",
+  "type": "fact",
+  "category": "History",
+  "quip": "Delivering mail and watching officials. Efficient.",
+  "source_title": "Barid",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1385876219",
+  "short": "The Umayyad and Abbasid postal service also acted as an intelligence agency.",
+  "full": "The barīd, the state-run courier service of the Umayyad and Abbasid Caliphates, delivered official mail and also functioned as a domestic intelligence agency.",
+  "question": "What dual role did the barīd serve in early Islamic states?",
+  "recall_answer": "Courier service and domestic intelligence agency",
+  "verified": {
+   "at": "2026-12-31T21:41:21.445Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0061",
+  "type": "fact_or_false",
+  "category": "Farming",
+  "quip": "Heavy birds mean more meat for the winter cellar.",
+  "source_title": "Malines chicken",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1357790786",
+  "claim": "The Malines chicken is one of the lightest chicken breeds.",
+  "answer": false,
+  "explanation": "The passage states that the Malines, along with the Jersey Giant, is among the heaviest of all chicken breeds.",
+  "verified": {
+   "at": "2026-12-31T21:42:04.214Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0062",
+  "type": "fact",
+  "category": "Science",
+  "quip": "Unstable and self-destructing. A terrible trait in a crop.",
+  "source_title": "Astatine",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1385522729",
+  "short": "A solid sample of astatine has never been seen because it vaporizes itself.",
+  "full": "Astatine is the rarest naturally occurring element in Earth's crust, and any macroscopic specimen would be immediately vaporized by the heat of its own radioactivity.",
+  "question": "Why has a solid sample of astatine never been seen?",
+  "recall_answer": "It would be vaporized by its own radioactivity",
+  "verified": {
+   "at": "2026-12-31T21:42:45.499Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0063",
+  "type": "fact_or_false",
+  "category": "Word Origins",
+  "quip": "Precision matters. A silent clock is just a timepiece.",
+  "source_title": "Clock",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389057025",
+  "claim": "Traditionally, a clock that did not strike the hours was called a timepiece.",
+  "answer": true,
+  "explanation": "In horology, the term clock was traditionally used for a striking clock, while one that did not strike audibly was called a timepiece.",
+  "verified": {
+   "at": "2026-12-31T21:42:45.500Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0064",
+  "type": "fact",
+  "category": "Science",
+  "quip": "I use grazing mirrors to keep an eye on the perimeter.",
+  "source_title": "Reflection (physics)",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1375853760",
+  "short": "Even hard X-rays and gamma rays can be reflected at shallow angles.",
+  "full": "Reflection works on many electromagnetic waves besides visible light. Even hard X-rays and gamma rays can be reflected at shallow angles with special 'grazing' mirrors.",
+  "question": "What kind of mirror can reflect hard X-rays and gamma rays?",
+  "recall_answer": "Special 'grazing' mirrors at shallow angles.",
+  "verified": {
+   "at": "2026-12-31T21:43:27.615Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0065",
+  "type": "fact",
+  "category": "History",
+  "quip": "Dual-purpose rations are the backbone of any solid cellar.",
+  "source_title": "Bappir",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1375921674",
+  "short": "Sumerian twice-baked barley bread called bappir was mainly used to brew beer.",
+  "full": "Bappir was a Sumerian twice-baked barley bread primarily used in ancient Mesopotamian beer brewing. Its long storage qualities also made it a good emergency ration.",
+  "question": "What was the ancient Sumerian bread bappir primarily used for?",
+  "recall_answer": "Brewing beer.",
+  "verified": {
+   "at": "2026-12-31T21:43:27.615Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0066",
+  "type": "fact",
+  "category": "Farming",
+  "quip": "Humans have been foraging for carbs longer than they care to admit.",
+  "source_title": "History of agriculture",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393776115",
+  "short": "Wild grains were collected and eaten from at least 104,000 years ago.",
+  "full": "Wild grains were collected and eaten from at least 104,000 years ago, though the development of agriculture did not happen until about 12,000 years ago.",
+  "question": "How long ago were wild grains first collected and eaten?",
+  "recall_answer": "At least 104,000 years ago.",
+  "verified": {
+   "at": "2026-12-31T21:44:08.866Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0067",
+  "type": "fact",
+  "category": "Science",
+  "quip": "Always inspect gravel pits for ancient megafauna. Basic farm preparedness.",
+  "source_title": "Lindwurmbrunnen",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384441377",
+  "short": "The Lindwurmbrunnen dragon sculpture was tied to a woolly rhinoceros skull.",
+  "full": "In 1840, Franz Unger hypothesized that Klagenfurt's dragon sculpture, the Lindwurmbrunnen, was inspired by the skull of an extinct woolly rhinoceros unearthed in a gravel pit in 1335.",
+  "question": "Which extinct animal's skull allegedly inspired the Lindwurmbrunnen dragon?",
+  "recall_answer": "Woolly rhinoceros",
+  "verified": {
+   "at": "2026-12-31T21:44:51.447Z",
+   "generator": "gemini/gemini-3.8-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0068",
+  "type": "fact_or_false",
+  "category": "Tech",
+  "quip": "Trust no single party with security codes. Mutual verification is mandatory.",
+  "source_title": "Key-agreement protocol",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1385290913",
+  "claim": "All honest participants influence the key outcome in a key-agreement protocol.",
+  "answer": true,
+  "explanation": "In a key-agreement protocol, honest parties generate a key as a function of information provided by each honest party so that no party predetermines it.",
+  "verified": {
+   "at": "2026-12-31T21:44:51.447Z",
+   "generator": "gemini/gemini-3.8-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0069",
+  "type": "fact",
+  "category": "Science",
+  "quip": "Direct measurement is ideal, but proper deduction gets the job done.",
+  "source_title": "Lattice energy",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388429004",
+  "short": "Lattice energy is deduced via the Born–Haber cycle.",
+  "full": "Because lattice energy cannot be measured directly, it is usually deduced from experimental data via the Born–Haber cycle.",
+  "question": "What cycle is usually used to deduce lattice energy from experimental data?",
+  "recall_answer": "Born–Haber cycle",
+  "verified": {
+   "at": "2026-12-31T21:45:33.526Z",
+   "generator": "gemini/gemini-3.8-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0070",
+  "type": "fact",
+  "category": "Science",
+  "quip": "Most of the obstacle remains submerged. Keep your eyes open.",
+  "source_title": "Pressure ridge (ice)",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391403228",
+  "short": "Sea ice pressure ridges have a sail above water and a keel below.",
+  "full": "In a sea ice pressure ridge, the part that rises above the water surface is known as the sail, while the portion below water is called the keel.",
+  "question": "What is the part of a sea ice pressure ridge above the water called?",
+  "recall_answer": "The sail",
+  "verified": {
+   "at": "2026-12-31T21:45:33.526Z",
+   "generator": "gemini/gemini-3.8-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0071",
+  "type": "fact",
+  "category": "History",
+  "quip": "A clean walking route is a practical tactical advantage.",
+  "source_title": "Crossing sweeper",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393277692",
+  "short": "In the 19th century, crossing sweepers cleared street paths for gratuities.",
+  "full": "During the 19th century, crossing sweepers worked as an informal urban occupation, clearing dirt from the paths of pedestrians crossing city streets in exchange for a gratuity.",
+  "question": "What 19th-century street workers swept paths for pedestrians for tips?",
+  "recall_answer": "Crossing sweepers",
+  "verified": {
+   "at": "2026-12-31T21:46:16.216Z",
+   "generator": "gemini/gemini-3.8-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0072",
+  "type": "fact",
+  "category": "Science",
+  "quip": "Optical illusions will compromise your navigational instincts.",
+  "source_title": "False sunset",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1289014832",
+  "short": "A false sunset can occur when ice crystals reflect and refract sunlight.",
+  "full": "A false sunset occurs when the Sun appears to set or remain visible despite its true position, frequently produced by halo effects from small atmospheric ice crystals reflecting and refracting light.",
+  "question": "What atmospheric phenomenon causes the Sun to appear setting when it is not?",
+  "recall_answer": "A false sunset",
+  "verified": {
+   "at": "2026-12-31T21:46:16.217Z",
+   "generator": "gemini/gemini-3.8-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0073",
+  "type": "fact",
+  "category": "Farming",
+  "quip": "A plant that drops its yield before harvest has failed its duties.",
+  "source_title": "Shattering (agriculture)",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383655114",
+  "short": "An ancient wheat mutation eliminated the brittle rachis to stop seed shattering.",
+  "full": "Early farmers benefited from a mutation that removed the brittle rachis problem in wheat; wild-type wheat heads shattered easily upon touch or wind because abscission layers divided the rachis into segments.",
+  "question": "What defect did an early wheat mutation eliminate to prevent seed dispersal?",
+  "recall_answer": "The brittle rachis problem",
+  "verified": {
+   "at": "2026-12-31T21:46:16.217Z",
+   "generator": "gemini/gemini-3.8-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0074",
+  "type": "fact",
+  "category": "Math",
+  "quip": "Clear boundaries prevent computational chaos.",
+  "source_title": "Riordan number",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1387231417",
+  "short": "Riordan numbers are also known to mathematicians as Motzkin summands.",
+  "full": "First documented by Frank R. Bernhart in 1999, Riordan numbers count certain circle set partitions where blocks contain at least two points and convex hulls remain disjoint. They are also called Motzkin summands.",
+  "question": "What alternate name is given to Riordan numbers in mathematics?",
+  "recall_answer": "Motzkin summands (or ring numbers)",
+  "verified": {
+   "at": "2026-12-31T21:46:57.210Z",
+   "generator": "gemini/gemini-3.8-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0075",
+  "type": "fact",
+  "category": "Science",
+  "quip": "Leek-green is acceptable. Beet-red remains the superior hue.",
+  "source_title": "Praseodymium",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1380062200",
+  "short": "Praseodymium is named after the Ancient Greek word for leek-green.",
+  "full": "Named from the Ancient Greek word prasinos meaning leek-green and didymos meaning twin, praseodymium develops a green oxide coating in air and was isolated from didymium in 1885.",
+  "question": "Which rare-earth element gets its name from the Greek word for leek-green?",
+  "recall_answer": "Praseodymium",
+  "verified": {
+   "at": "2026-12-31T21:47:40.123Z",
+   "generator": "gemini/gemini-3.8-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0076",
+  "type": "fact_or_false",
+  "category": "Math",
+  "quip": "Precision matters. Take the wrong angle and your field boundary collapses.",
+  "source_title": "Golden angle",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392557903",
+  "claim": "The golden angle is the larger of the two angles formed by the golden ratio.",
+  "answer": false,
+  "explanation": "In geometry, the golden angle is explicitly defined as the smaller of the two angles created by sectioning a circle's circumference by the golden ratio.",
+  "verified": {
+   "at": "2026-12-31T21:47:40.123Z",
+   "generator": "gemini/gemini-3.8-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0077",
+  "type": "fact",
+  "category": "Science",
+  "quip": "Scan the sky at all times. Unusual optical phenomena warn of shifting air.",
+  "source_title": "Supralateral arc",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379995482",
+  "short": "A supralateral arc appears at twice the distance of a standard 22° halo.",
+  "full": "The supralateral arc is a rare halo appearing in a wide arc above the sun at about twice the distance of a 22° halo, touching the circumzenithal arc from below and never reaching underneath the sun.",
+  "question": "Which rare atmospheric halo appears at twice the distance of the 22° halo?",
+  "recall_answer": "Supralateral arc",
+  "verified": {
+   "at": "2026-12-31T21:48:21.286Z",
+   "generator": "gemini/gemini-3.8-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0078",
+  "type": "fact",
+  "category": "Tech",
+  "quip": "Accurate boundary calculations prevent trespassing on farmland.",
+  "source_title": "SK-42 reference system",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1325587244",
+  "short": "The Soviet SK-42 system was based on the Krasovsky 1940 ellipsoid.",
+  "full": "Established in the Soviet Union in 1942, the SK-42 reference system was based on the Krasovsky 1940 ellipsoid, which has an equatorial radius of 6,378,245 m and was used to determine state borders.",
+  "question": "What ellipsoid served as the basis for the Soviet SK-42 reference system?",
+  "recall_answer": "The Krasovsky 1940 ellipsoid",
+  "verified": {
+   "at": "2026-12-31T21:49:20.967Z",
+   "generator": "gemini/gemini-3.8-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0079",
+  "type": "fact_or_false",
+  "category": "History",
+  "quip": "A calendar tied to farming is the only sensible system.",
+  "source_title": "Slavic calendar",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391955473",
+  "claim": "Original Slavic month names follow weather conditions and agricultural work.",
+  "answer": true,
+  "explanation": "The original names of months in Slavic languages closely follow natural occurrences like weather patterns and agricultural activities.",
+  "verified": {
+   "at": "2026-12-31T21:49:20.967Z",
+   "generator": "gemini/gemini-3.8-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0080",
+  "type": "fact_or_false",
+  "category": "Farming",
+  "quip": "Function always overrides aesthetics when survival is on the line.",
+  "source_title": "Beefmaster",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1387366193",
+  "claim": "The Beefmaster cattle breed maintains strict color standards.",
+  "answer": false,
+  "explanation": "While brownish-red is the most common color, Beefmaster cattle have no color standards.",
+  "verified": {
+   "at": "2026-12-31T21:51:47.454Z",
+   "generator": "gemini/gemini-3.8-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0081",
+  "type": "fact",
+  "category": "Farming",
+  "quip": "Proper soil depression ensures survival. Haphazard tilling yields only dust and sorrow.",
+  "source_title": "Land imprinter",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389517131",
+  "short": "Land imprinters create soil depressions that remain stable for two years.",
+  "full": "A land imprinter uses angled steel teeth on a metal roller to cut weeds and press seeds into arid soil, leaving imprints that remain stable for approximately two years to funnel water and nutrients toward seedlings.",
+  "question": "How long do impressions from a land imprinter remain stable in arid soil?",
+  "recall_answer": "Approximately two years",
+  "verified": {
+   "at": "2026-12-31T21:54:01.061Z",
+   "generator": "gemini/gemini-3.8-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0082",
+  "type": "fact",
+  "category": "Science",
+  "quip": "Know the prevailing wind before building a perimeter fence. Basic meteorology.",
+  "source_title": "Wind rose",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390307056",
+  "short": "A wind rose's longest spoke reveals the prevailing wind direction.",
+  "full": "Meteorologists use a wind rose diagram to plot wind speed and direction on a polar coordinate system, where the direction of the longest spoke indicates the prevailing wind.",
+  "question": "On a meteorological wind rose, what does the longest spoke indicate?",
+  "recall_answer": "The prevailing wind",
+  "verified": {
+   "at": "2026-12-31T21:54:01.062Z",
+   "generator": "gemini/gemini-3.8-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2026-12-31-0083",
+  "type": "fact_or_false",
+  "category": "Word Origins",
+  "quip": "Check the printed record. Assumptions lead to defeat.",
+  "source_title": "Mad as a hatter",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379779750",
+  "claim": "Lewis Carroll introduced the phrase \"mad as a hatter\" in his book.",
+  "answer": false,
+  "explanation": "The phrase appeared in an 1829 issue of Blackwood's Edinburgh Magazine, predating the Mad Hatter from Alice's Adventures in Wonderland by several decades.",
+  "verified": {
+   "at": "2026-12-31T21:54:42.175Z",
+   "generator": "gemini/gemini-3.8-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
  }
 ]
