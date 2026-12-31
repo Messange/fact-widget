@@ -1,10 +1,12 @@
 {
- "at": "2026-12-30T21:39:12.048Z",
- "accepted": 23,
- "rejected": 18,
- "buffer": 52,
- "published": [],
+ "at": "2026-12-31T15:32:01.799Z",
+ "accepted": 48,
+ "rejected": 34,
+ "buffer": 47,
+ "published": [
+  "2027-01-01"
+ ],
  "problems": [
-  "no usable model left (gemini/gemini-3.8-flash: The operation was aborted due to timeout)"
+  "no usable model left (gemini/gemini-4-hydrogen: The operation was aborted due to timeout; gemini/gemini-3.8-flash: The operation was aborted due to timeout)"
  ]
 }

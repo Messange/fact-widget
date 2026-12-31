@@ -1,0 +1,1244 @@
+{
+ "date": "2027-01-01",
+ "version": 1,
+ "slots": [
+  {
+   "phase": "claim",
+   "item": {
+    "id": "2026-12-29-0048",
+    "type": "fact_or_false",
+    "category": "Science",
+    "quip": "Foraging aids propagation. Tactical harvesting benefits both land and farmer.",
+    "source_title": "Cantharellus friesii",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1213143860",
+    "claim": "Harvesting the fruit bodies of Cantharellus friesii helps propagate the fungus.",
+    "answer": true,
+    "explanation": "Spores of Cantharellus friesii are dispersed along the travels of the collector who harvests the mushroom.",
+    "verified": {
+     "at": "2026-12-29T22:20:47.487Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "verdict",
+   "item": {
+    "id": "2026-12-29-0048",
+    "type": "fact_or_false",
+    "category": "Science",
+    "quip": "Foraging aids propagation. Tactical harvesting benefits both land and farmer.",
+    "source_title": "Cantharellus friesii",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1213143860",
+    "claim": "Harvesting the fruit bodies of Cantharellus friesii helps propagate the fungus.",
+    "answer": true,
+    "explanation": "Spores of Cantharellus friesii are dispersed along the travels of the collector who harvests the mushroom.",
+    "verified": {
+     "at": "2026-12-29T22:20:47.487Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0023",
+    "type": "fact",
+    "category": "Math",
+    "quip": "Precision in grid planning is essential on the farm.",
+    "source_title": "Magic constant",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391633727",
+    "short": "Every row, column, or diagonal in a normal 8 x 8 magic square sums to 260.",
+    "full": "In mathematics, a normal 8 x 8 magic square will always equate to 260 for each row, column, or diagonal.",
+    "verified": {
+     "at": "2026-12-30T15:43:49.331Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "claim",
+   "item": {
+    "id": "2026-12-30-0016",
+    "type": "fact_or_false",
+    "category": "Science",
+    "quip": "Your eyes can deceive you. Only raw measurements tell the truth.",
+    "source_title": "Sunbeam",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379995664",
+    "claim": "Sunbeams only appear to converge in the sky due to a visual illusion.",
+    "answer": true,
+    "explanation": "Sunbeams are essentially parallel shafts of light, but linear perspective creates the optical illusion that they converge at a point.",
+    "verified": {
+     "at": "2026-12-30T15:41:01.229Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "verdict",
+   "item": {
+    "id": "2026-12-30-0016",
+    "type": "fact_or_false",
+    "category": "Science",
+    "quip": "Your eyes can deceive you. Only raw measurements tell the truth.",
+    "source_title": "Sunbeam",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379995664",
+    "claim": "Sunbeams only appear to converge in the sky due to a visual illusion.",
+    "answer": true,
+    "explanation": "Sunbeams are essentially parallel shafts of light, but linear perspective creates the optical illusion that they converge at a point.",
+    "verified": {
+     "at": "2026-12-30T15:41:01.229Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0008",
+    "type": "fact",
+    "category": "Math",
+    "quip": "Always know which mathematical rules govern your inventory expansion.",
+    "source_title": "Constant-recursive sequence",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390145724",
+    "short": "The factorial sequence is not a constant-recursive sequence.",
+    "full": "Although all arithmetic progressions, geometric progressions, and polynomials are constant-recursive sequences, the factorial sequence 1,1,2,6,24,120 is not constant-recursive.",
+    "verified": {
+     "at": "2026-12-30T15:32:09.313Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0003",
+    "type": "fact",
+    "category": "Science",
+    "quip": "A farmer always knows where the next water source lies.",
+    "source_title": "Saprolite",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392673546",
+    "short": "Poorly weathered saprolite grit aquifers can produce groundwater for livestock.",
+    "full": "Saprolite is a chemically weathered rock, and poorly weathered saprolite grit aquifers are capable of producing groundwater that is often suitable for livestock.",
+    "verified": {
+     "at": "2026-12-31T15:34:06.357Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0046",
+    "type": "fact",
+    "category": "History",
+    "quip": "Four places invented writing. The rest just borrowed the homework.",
+    "source_title": "Mesoamerican writing systems",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388441574",
+    "short": "Mesoamerica is one of four places where writing developed independently.",
+    "full": "Mesoamerica, along with Mesopotamia, Egypt, and China, is one of four known places in the world where writing is thought to have developed independently.",
+    "verified": {
+     "at": "2026-12-30T22:00:13.939Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0029",
+    "type": "fact",
+    "category": "Science",
+    "quip": "A survivalist microbe. I respect the preparation.",
+    "source_title": "Bacillus subtilis",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393915805",
+    "short": "Bacillus subtilis forms tough endospores to survive extreme conditions.",
+    "full": "The bacterium Bacillus subtilis can form a tough, protective endospore that lets it tolerate extreme environmental conditions, and it is used industrially to produce secreted enzymes.",
+    "verified": {
+     "at": "2026-12-30T21:47:20.214Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0049",
+    "type": "fact",
+    "category": "Word Origins",
+    "quip": "Knowing who shares roots with whom is basic tactical intelligence.",
+    "source_title": "Sister language",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1358710455",
+    "short": "Italian and French share about 89% of their words' root origins.",
+    "full": "Italian and French have about 89% lexical overlap, as do Spanish and Portuguese. Spanish and Romanian overlap less, at about 67%, due to different outside influences.",
+    "verified": {
+     "at": "2026-12-30T22:03:59.289Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0010",
+    "type": "fact",
+    "category": "Science",
+    "quip": "Light does crucial tactical work at the atomic scale.",
+    "source_title": "Fundamental interaction",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392402981",
+    "short": "Electromagnetic interactions are carried by the photon.",
+    "full": "The electromagnetic force is carried by the photon, which creates electric and magnetic fields responsible for chemical bonding and visible light.",
+    "verified": {
+     "at": "2026-12-30T15:34:47.281Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0041",
+    "type": "fact",
+    "category": "Word Origins",
+    "quip": "Droughts are serious business. A polite request for rain is tactical.",
+    "source_title": "Send 'er down, Huey!",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384056191",
+    "short": "'Send 'er down, Huey!' is an Australian phrase said when rain begins.",
+    "full": "In Australia, 'Send 'er down, Huey!' is an idiomatic phrase uttered at the onset of rain, treating God with familiarity to ask for plenty of rainfall.",
+    "verified": {
+     "at": "2026-12-30T21:57:13.463Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0038",
+    "type": "fact",
+    "category": "Science",
+    "quip": "A mushroom that smells like crab. Nature is full of decoys.",
+    "source_title": "Russula xerampelina",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1365630634",
+    "short": "The shrimp russula mushroom smells of shellfish or crab when fresh.",
+    "full": "Russula xerampelina, also called the shrimp russula or crab brittlegill, is an edible mushroom notable for smelling of shellfish or crab when fresh.",
+    "verified": {
+     "at": "2026-12-30T21:53:30.470Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "claim",
+   "item": {
+    "id": "2026-12-30-0014",
+    "type": "fact_or_false",
+    "category": "Math",
+    "quip": "Precision math leaves zero room for wishful thinking.",
+    "source_title": "Foias constant",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1350173926",
+    "claim": "For values of x1 other than the Foias constant, the sequence converges to 1.",
+    "answer": false,
+    "explanation": "For all values of x1 other than the Foias constant, the sequence diverges, having two accumulation points: 1 and infinity.",
+    "verified": {
+     "at": "2026-12-30T15:37:54.340Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "verdict",
+   "item": {
+    "id": "2026-12-30-0014",
+    "type": "fact_or_false",
+    "category": "Math",
+    "quip": "Precision math leaves zero room for wishful thinking.",
+    "source_title": "Foias constant",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1350173926",
+    "claim": "For values of x1 other than the Foias constant, the sequence converges to 1.",
+    "answer": false,
+    "explanation": "For all values of x1 other than the Foias constant, the sequence diverges, having two accumulation points: 1 and infinity.",
+    "verified": {
+     "at": "2026-12-30T15:37:54.340Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0002",
+    "type": "fact",
+    "category": "Science",
+    "quip": "Patience is a tactical requirement. The truth eventually reveals itself.",
+    "source_title": "Askaryan radiation",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384625473",
+    "short": "Askaryan radiation was experimentally observed 38 years after its prediction.",
+    "full": "Postulated by Soviet-Armenian physicist Gurgen Askaryan in 1962, the radio signal known as Askaryan radiation was first observed experimentally in 2000, 38 years later.",
+    "verified": {
+     "at": "2026-12-30T15:29:14.602Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "claim",
+   "item": {
+    "id": "2026-12-29-0040",
+    "type": "fact_or_false",
+    "category": "History",
+    "quip": "Culinary excellence ensures proper community sustenance.",
+    "source_title": "Hapanvelli",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1359057537",
+    "claim": "The best cook of hapanvelli receives the title Miss Hapanvelli.",
+    "answer": true,
+    "explanation": "During Virolahti Week, a contest takes place where the best cook of the traditional dish hapanvelli is awarded the title of Miss Hapanvelli.",
+    "verified": {
+     "at": "2026-12-29T22:18:41.224Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "verdict",
+   "item": {
+    "id": "2026-12-29-0040",
+    "type": "fact_or_false",
+    "category": "History",
+    "quip": "Culinary excellence ensures proper community sustenance.",
+    "source_title": "Hapanvelli",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1359057537",
+    "claim": "The best cook of hapanvelli receives the title Miss Hapanvelli.",
+    "answer": true,
+    "explanation": "During Virolahti Week, a contest takes place where the best cook of the traditional dish hapanvelli is awarded the title of Miss Hapanvelli.",
+    "verified": {
+     "at": "2026-12-29T22:18:41.224Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0037",
+    "type": "fact",
+    "category": "Science",
+    "quip": "Nature's own perimeter lighting. Very efficient.",
+    "source_title": "Milky seas effect",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393341729",
+    "short": "Milky seas are glowing ocean areas visible from satellites orbiting Earth.",
+    "full": "Milky seas are areas of seawater up to 100,000 km2 that glow continuously from luminous bacteria, brightly enough to be visible from satellites orbiting Earth.",
+    "verified": {
+     "at": "2026-12-30T21:52:49.378Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0032",
+    "type": "fact",
+    "category": "Farming",
+    "quip": "Moisture control is everything. Even for beets.",
+    "source_title": "Grain bin",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1322826239",
+    "short": "Drying grain bins use stirring machines to mix dry bottom grain with wet top.",
+    "full": "Drying grain bins often use a stirring machine to mix dried grain at the bottom with wetter grain near the top, promoting even moisture levels throughout the bin.",
+    "verified": {
+     "at": "2026-12-30T21:49:51.874Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0005",
+    "type": "fact",
+    "category": "Science",
+    "quip": "Speed is essential when dealing with highly reactive elements.",
+    "source_title": "Potassium",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393816199",
+    "short": "Potassium metal forms flaky white potassium peroxide after seconds in air.",
+    "full": "Potassium is a soft silvery white metal that reacts rapidly with atmospheric oxygen, forming flaky white potassium peroxide in only seconds of exposure.",
+    "verified": {
+     "at": "2026-12-30T15:30:37.961Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0024",
+    "type": "fact",
+    "category": "Space",
+    "quip": "An orbit that long requires patience. I possess it.",
+    "source_title": "Kale (moon)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1337130846",
+    "short": "Jupiter's moon Kale takes 736.55 days to complete a single orbit.",
+    "full": "Jupiter's retrograde irregular moon Kale is about 1.2 miles in diameter and takes 736.55 days to orbit the planet.",
+    "verified": {
+     "at": "2026-12-30T15:43:49.331Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0003",
+    "type": "fact",
+    "category": "Science",
+    "quip": "Understanding internal plant transport is critical for optimal crop yields.",
+    "source_title": "Leptoid",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1173126612",
+    "short": "Leptoids are food-conducting cells surrounding hydroid strands in mosses.",
+    "full": "In the stems of mosses such as Polytrichaceae, elongated food-conducting cells called leptoids surround strands of water-conducting hydroids.",
+    "verified": {
+     "at": "2026-12-30T15:29:55.698Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "question",
+   "item": {
+    "id": "2026-12-28-0066-r3",
+    "type": "recall",
+    "category": "Farming",
+    "question": "Which vegetable's ancestral wild original form is unknown to science?",
+    "recall_answer": "The common onion",
+    "full": "The common onion is exclusively known from cultivation, and its ancestral wild original form remains unknown.",
+    "quip": "Never trust a crop whose wild origins cannot be verified.",
+    "refers_to": "2026-12-28-0066",
+    "source_title": "Onion",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393285458",
+    "verified": {
+     "at": "2026-12-28T22:03:56.773Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "answer",
+   "item": {
+    "id": "2026-12-28-0066-r3",
+    "type": "recall",
+    "category": "Farming",
+    "question": "Which vegetable's ancestral wild original form is unknown to science?",
+    "recall_answer": "The common onion",
+    "full": "The common onion is exclusively known from cultivation, and its ancestral wild original form remains unknown.",
+    "quip": "Never trust a crop whose wild origins cannot be verified.",
+    "refers_to": "2026-12-28-0066",
+    "source_title": "Onion",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393285458",
+    "verified": {
+     "at": "2026-12-28T22:03:56.773Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0012",
+    "type": "fact",
+    "category": "Science",
+    "quip": "Consistency under pressure. A discipline every survivalist must respect.",
+    "source_title": "Law of constancy of interfacial angles",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1354851407",
+    "short": "Angles between corresponding faces of a crystal remain constant as it grows.",
+    "full": "Steno's law states that the angles between adjacent corresponding faces of crystals of a specific substance are always constant, regardless of the crystal's size, shape, or mode of growth.",
+    "verified": {
+     "at": "2026-12-30T15:36:11.448Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0006",
+    "type": "fact",
+    "category": "History",
+    "quip": "A rock blocking a light is not a flaw. It is a tactical waypoint.",
+    "source_title": "Hoy Sound Lighthouses",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393884890",
+    "short": "In 1851, Hoy Sound's red light used land to eclipse its beam as a turn signal.",
+    "full": "Mariners entering Hoy Sound in 1851 watched for the High Red Light to be suddenly eclipsed by the land, which signaled it was time to haul toward the Stromness Shore.",
+    "verified": {
+     "at": "2026-12-31T15:36:43.242Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "question",
+   "item": {
+    "id": "2026-12-29-0041-r1",
+    "type": "recall",
+    "category": "Science",
+    "question": "What visual effect causes a shadow to bulge when approaching another shadow?",
+    "recall_answer": "Shadow blister effect",
+    "full": "The shadow blister effect occurs when two objects approach each other between a non-point light source and a surface; the closer object blocks light in the other's penumbra, expanding its umbra.",
+    "quip": "Optics can deceive the unprepared observer.",
+    "refers_to": "2026-12-29-0041",
+    "source_title": "Shadow blister effect",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1373507610",
+    "verified": {
+     "at": "2026-12-29T22:18:41.224Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "answer",
+   "item": {
+    "id": "2026-12-29-0041-r1",
+    "type": "recall",
+    "category": "Science",
+    "question": "What visual effect causes a shadow to bulge when approaching another shadow?",
+    "recall_answer": "Shadow blister effect",
+    "full": "The shadow blister effect occurs when two objects approach each other between a non-point light source and a surface; the closer object blocks light in the other's penumbra, expanding its umbra.",
+    "quip": "Optics can deceive the unprepared observer.",
+    "refers_to": "2026-12-29-0041",
+    "source_title": "Shadow blister effect",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1373507610",
+    "verified": {
+     "at": "2026-12-29T22:18:41.224Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0004",
+    "type": "fact",
+    "category": "Survival",
+    "quip": "Being seen when lost at sea is a vital survival skill.",
+    "source_title": "Signalling mirror",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392541620",
+    "short": "Retroreflective aids on signalling mirrors excelled on rocking boats.",
+    "full": "Signalling mirrors rely on aiming aids to direct light. British and American tests found retroreflective aids far superior to other designs when signalling distress from rocking boats.",
+    "verified": {
+     "at": "2026-12-30T15:30:37.961Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0015",
+    "type": "fact",
+    "category": "Science",
+    "quip": "Standardized measurements prevent chaos in trade and inventory.",
+    "source_title": "Metrology",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390520949",
+    "short": "The French Revolution led to the creation of the metric system in 1795.",
+    "full": "Modern metrology grew out of the French Revolution's effort to standardise units, leading to the creation of the decimal-based metric system in 1795 from a length standard taken from a natural source.",
+    "verified": {
+     "at": "2026-12-30T15:38:34.908Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0001",
+    "type": "fact",
+    "category": "Math",
+    "quip": "Detecting errors early is essential for survival. Redundancy prevents total failure.",
+    "source_title": "Snake-in-the-box",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1377834484",
+    "short": "Snake-in-the-box codes help detect single-bit errors in electrical engineering.",
+    "full": "Vertices of a solution to the snake-in-the-box problem can be used as a Gray code capable of detecting single-bit errors in electrical engineering and computer networks.",
+    "verified": {
+     "at": "2026-12-30T15:29:14.602Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0027",
+    "type": "fact",
+    "category": "Science",
+    "quip": "Rigorous scientific mastery ensures success.",
+    "source_title": "Felisa Martín Bravo",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388322003",
+    "short": "Felisa Martín Bravo was the first woman to earn a physics doctorate in Spain.",
+    "full": "In 1926, Felisa Martín Bravo became the first woman to earn a doctorate in physics in Spain, later performing early crystal structure characterizations of nickel oxide, cobalt oxide, and lead(II) sulfide.",
+    "verified": {
+     "at": "2026-12-30T15:46:03.181Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0020",
+    "type": "fact",
+    "category": "Survival",
+    "quip": "Preserving protein reserves requires exact methods.",
+    "source_title": "Fish preservation",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1347414496",
+    "short": "Kippers are split herring, while bloaters are salted and smoked whole herring.",
+    "full": "In traditional fish preservation, kippers are split herring, whereas bloaters are whole herring that are salted and smoked.",
+    "verified": {
+     "at": "2026-12-30T15:42:25.147Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0048",
+    "type": "fact",
+    "category": "Science",
+    "quip": "Plants use osmotic pressure to move supplies. Efficient.",
+    "source_title": "Pressure flow hypothesis",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388704798",
+    "short": "Plant sap flows because sugar in leaves draws in water, creating pressure.",
+    "full": "Proposed in 1930 by Ernst Münch, the pressure flow hypothesis explains that high sugar in leaves draws water from the xylem, creating turgor pressure that pushes sap to sugar sinks.",
+    "verified": {
+     "at": "2026-12-30T22:02:00.492Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0021",
+    "type": "fact",
+    "category": "Tech",
+    "quip": "Patterns in grid systems convey critical mapping data.",
+    "source_title": "Truchet tiling",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1356553547",
+    "short": "Truchet tiles are square tiles decorated with rotationally asymmetric patterns.",
+    "full": "First described in a 1704 memoir by Sébastien Truchet, Truchet tiles are square tiles decorated with patterns that are not rotationally symmetric.",
+    "verified": {
+     "at": "2026-12-30T15:42:25.147Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0047",
+    "type": "fact",
+    "category": "Survival",
+    "quip": "Know your knots, or your load ends up in the dirt.",
+    "source_title": "Seizing",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1345564176",
+    "short": "Seizing knots can slip under heavy loads as strain shrinks rope diameter.",
+    "full": "Seizings bind two ropes together, but are not recommended for heavy loads because strain reduces the diameter of the main rope and can permit slippage.",
+    "verified": {
+     "at": "2026-12-30T22:00:54.931Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "claim",
+   "item": {
+    "id": "2026-12-30-0011",
+    "type": "fact_or_false",
+    "category": "Space",
+    "quip": "Always calculate your energy reserves precisely.",
+    "source_title": "Pioneer 10",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383786253",
+    "claim": "Pioneer 10 was powered by six radioisotope thermoelectric generators.",
+    "answer": false,
+    "explanation": "Pioneer 10 was supplied with electrical power by four radioisotope thermoelectric generators.",
+    "verified": {
+     "at": "2026-12-30T15:34:47.281Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "verdict",
+   "item": {
+    "id": "2026-12-30-0011",
+    "type": "fact_or_false",
+    "category": "Space",
+    "quip": "Always calculate your energy reserves precisely.",
+    "source_title": "Pioneer 10",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383786253",
+    "claim": "Pioneer 10 was powered by six radioisotope thermoelectric generators.",
+    "answer": false,
+    "explanation": "Pioneer 10 was supplied with electrical power by four radioisotope thermoelectric generators.",
+    "verified": {
+     "at": "2026-12-30T15:34:47.281Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0007",
+    "type": "fact",
+    "category": "Science",
+    "quip": "Dual-sided light absorption maximizes resource intake efficiency.",
+    "source_title": "Leaf",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392240858",
+    "short": "Eucalyptus mature foliage has palisade mesophyll on both sides of its leaves.",
+    "full": "While primary photosynthetic palisade mesophyll tissue sits on the upper side of most plant leaves, mature foliage of Eucalyptus has it on both sides, making its leaves isobilateral.",
+    "verified": {
+     "at": "2026-12-30T15:32:09.313Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0008",
+    "type": "fact",
+    "category": "Space",
+    "quip": "Unnamed rocks are still a threat. A label does not stop an impact.",
+    "source_title": "Provisional designation in astronomy",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389294033",
+    "short": "As of 2019, only 4% of numbered minor planets had been assigned a name.",
+    "full": "As of 2019, approximately 47% of the more than 1,100,000 known minor planets remained unnumbered, and only 4% of numbered objects had been assigned a name.",
+    "verified": {
+     "at": "2026-12-31T15:37:25.447Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0031",
+    "type": "fact",
+    "category": "History",
+    "quip": "A sensible design. Storm waves are poor guests.",
+    "source_title": "Pile lighthouse",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1378367502",
+    "short": "Florida's reef pile lighthouses have living quarters set high above storm waves.",
+    "full": "On open reefs near the Florida Keys, pile lighthouses are tall skeletal towers with living and working quarters set high above the reach of storm waves.",
+    "verified": {
+     "at": "2026-12-30T21:49:51.874Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0035",
+    "type": "fact",
+    "category": "Science",
+    "quip": "Even light needs a push to get started.",
+    "source_title": "Spontaneous emission",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389588442",
+    "short": "Lasers start via spontaneous emission before switching to stimulated emission.",
+    "full": "Lasers start via spontaneous emission, where a quantum system emits a photon, then during continuous operation work by stimulated emission.",
+    "verified": {
+     "at": "2026-12-30T21:50:33.763Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0017",
+    "type": "fact",
+    "category": "Space",
+    "quip": "Going against the flow requires endurance and absolute stubbornness.",
+    "source_title": "Kallichore (moon)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390338815",
+    "short": "Jupiter's moon Kallichore orbits the planet in a retrograde direction.",
+    "full": "Kallichore is an elongated moon of Jupiter about 4 km in diameter that orbits in the retrograde direction—opposite to the direction of Jupiter's rotation—at an average distance of 23.0 million km.",
+    "verified": {
+     "at": "2026-12-30T15:41:01.229Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0007",
+    "type": "fact",
+    "category": "Science",
+    "quip": "It vanishes before you can even store it in a root cellar.",
+    "source_title": "Francium",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392850323",
+    "short": "As little as 1 ounce (28 g) of francium exists in Earth's crust at any time.",
+    "full": "Francium is so unstable that as little as 1 ounce (28 g) exists in the Earth's crust at any given time, and any viewable amount would immediately vaporize from its own decay heat.",
+    "verified": {
+     "at": "2026-12-31T15:36:43.242Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0018",
+    "type": "fact",
+    "category": "Math",
+    "quip": "Mathematical absolute certainty is a comfort in unpredictable times.",
+    "source_title": "Equidigital number",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1335676902",
+    "short": "All prime numbers are equidigital numbers in any number base.",
+    "full": "In number theory, all prime numbers are equidigital numbers in any base. Equidigital numbers have the same count of digits as their prime factorization, including exponents greater than 1.",
+    "verified": {
+     "at": "2026-12-30T15:41:43.030Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0034",
+    "type": "fact",
+    "category": "Tech",
+    "quip": "A good survivalist never relies on just one signature.",
+    "source_title": "Forking lemma",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1368820575",
+    "short": "The forking lemma helps prove digital signature security using a second forgery.",
+    "full": "First used in 1996, the forking lemma shows an adversary with the same random tape can create a second forgery with a different random oracle.",
+    "verified": {
+     "at": "2026-12-30T21:50:33.763Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0009",
+    "type": "fact",
+    "category": "Space",
+    "quip": "Going against traffic is a bold strategy. I respect it.",
+    "source_title": "Iocaste (moon)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1376777502",
+    "short": "Jupiter's moon Iocaste orbits backward at 21.0 million km from the planet.",
+    "full": "Iocaste, a 5 km moon of Jupiter, orbits in the retrograde direction at an average distance of 21.0 million km (13.0 million mi) and is likely a fragment from an ancient collision.",
+    "verified": {
+     "at": "2026-12-31T15:37:25.447Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "question",
+   "item": {
+    "id": "2026-12-29-0049-r1",
+    "type": "recall",
+    "category": "History",
+    "question": "By what ratio was an Irish acre larger than an English acre?",
+    "recall_answer": "196:121",
+    "full": "Under Irish measure, land units used a linear perch of 7 yards instead of 5.5 yards, making an Irish acre roughly 62% larger than an English acre.",
+    "quip": "Always verify your perches before measuring land.",
+    "refers_to": "2026-12-29-0049",
+    "source_title": "Irish measure",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1370639684",
+    "verified": {
+     "at": "2026-12-29T22:21:29.718Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "answer",
+   "item": {
+    "id": "2026-12-29-0049-r1",
+    "type": "recall",
+    "category": "History",
+    "question": "By what ratio was an Irish acre larger than an English acre?",
+    "recall_answer": "196:121",
+    "full": "Under Irish measure, land units used a linear perch of 7 yards instead of 5.5 yards, making an Irish acre roughly 62% larger than an English acre.",
+    "quip": "Always verify your perches before measuring land.",
+    "refers_to": "2026-12-29-0049",
+    "source_title": "Irish measure",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1370639684",
+    "verified": {
+     "at": "2026-12-29T22:21:29.718Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0036",
+    "type": "fact",
+    "category": "Space",
+    "quip": "That is a very long wait between harvests.",
+    "source_title": "Sedna (dwarf planet)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392245205",
+    "short": "Sedna takes approximately 11,400 years to complete one orbit around the Sun.",
+    "full": "The dwarf planet Sedna takes approximately 11,400 years to complete one orbit around the Sun, with an aphelion 937 astronomical units away, about 19 times farther than Pluto.",
+    "verified": {
+     "at": "2026-12-30T21:52:49.378Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0002",
+    "type": "fact",
+    "category": "Word Origins",
+    "quip": "Precision in punctuation prevents misunderstandings. Even on a farm.",
+    "source_title": "Full stop",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393238820",
+    "short": "British English drops the period after contractions that keep the final letter.",
+    "full": "In British usage, a full stop is used after truncations like Rev., but not after contractions that retain the final letter, such as Revd. American English uses it in both.",
+    "verified": {
+     "at": "2026-12-31T15:34:06.357Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0028",
+    "type": "fact",
+    "category": "Space",
+    "quip": "Even irregular moons need a solid perimeter.",
+    "source_title": "Himalia (moon)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393322377",
+    "short": "Himalia is Jupiter's largest irregular moon, at around 140 km wide.",
+    "full": "Himalia is the largest irregular satellite of Jupiter, with a diameter of around 140 km (90 mi). Its spectrum shows ammoniated phyllosilicates, indicating a composition similar to Ceres.",
+    "verified": {
+     "at": "2026-12-30T21:46:38.426Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0044",
+    "type": "fact",
+    "category": "Tech",
+    "quip": "Read-only data. Like a seed catalog you are not allowed to mark up.",
+    "source_title": "Const",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1386911105",
+    "short": "In some programming languages, const marks data as read-only.",
+    "full": "In some programming languages, const is a type qualifier that indicates data is read-only, and in the C family it is part of the type itself.",
+    "verified": {
+     "at": "2026-12-30T21:59:31.602Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0042",
+    "type": "fact",
+    "category": "Word Origins",
+    "quip": "Everyone thinks their own beet variety is the original. Bias is everywhere.",
+    "source_title": "Teeter's law",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1239721755",
+    "short": "Teeter's law does not actually appear in any of Karl Teeter's works.",
+    "full": "Teeter's law states that the language a linguist knows best always seems most archaic, yet it apparently does not appear in any of Karl Teeter's works.",
+    "verified": {
+     "at": "2026-12-30T21:57:13.463Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0039",
+    "type": "fact",
+    "category": "Space",
+    "quip": "Even the Moon reveals more to those who watch patiently.",
+    "source_title": "Near side of the Moon",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379491866",
+    "short": "Up to 59% of the Moon's surface is visible from Earth over a sidereal month.",
+    "full": "Although only half the Moon is visible at any moment, libration allows up to 59% of the lunar surface to be visible from Earth over a sidereal month.",
+    "verified": {
+     "at": "2026-12-30T21:53:30.470Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0026",
+    "type": "fact",
+    "category": "Tech",
+    "quip": "Clear system organization prevents catastrophic operational errors.",
+    "source_title": "Indic computing",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1386125549",
+    "short": "Unicode standard version 15.0 specifies codes for 9 Indic scripts in Chapter 12.",
+    "full": "Chapter 12 of Unicode standard version 15.0 specifies codes for 9 Indic scripts, including Devanagari, Tamil, and Bengali.",
+    "verified": {
+     "at": "2026-12-30T15:44:31.035Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0004",
+    "type": "fact",
+    "category": "Space",
+    "quip": "Orbiting backward takes commitment. I respect that.",
+    "source_title": "Thiazzi (moon)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1337368436",
+    "short": "Saturn's moon Thiazzi is only about 4 kilometres wide and orbits backward.",
+    "full": "Thiazzi is a moon of Saturn about 4 kilometres in diameter that orbits in a retrograde direction at an average distance of 24.168 million km.",
+    "verified": {
+     "at": "2026-12-31T15:34:47.749Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0006",
+    "type": "fact",
+    "category": "Tech",
+    "quip": "Precision in terminology prevents tactical errors during audits.",
+    "source_title": "Shellcode",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1371951336",
+    "short": "Shellcode got its name because the original attack opened a command shell.",
+    "full": "Shellcode got its name because the original attack described opening a command shell to control the target machine, though any code injected to gain unauthorized access now uses the term.",
+    "verified": {
+     "at": "2026-12-30T15:31:27.005Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0030",
+    "type": "fact",
+    "category": "Science",
+    "quip": "A plant that defends every inch of itself. Admirable.",
+    "source_title": "Aralia spinosa",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384293416",
+    "short": "Devil's walking stick has sharp spines on its stems, petioles, and leaves.",
+    "full": "Aralia spinosa, known as devil's walking stick, has viciously sharp spines on its stems, petioles, and even leaf midribs, and is often mistaken for the medicinal toothache tree.",
+    "verified": {
+     "at": "2026-12-30T21:47:20.214Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0009",
+    "type": "fact",
+    "category": "History",
+    "quip": "Standardized weights prevent discrepancies during harvest trades.",
+    "source_title": "Våg",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1348773869",
+    "short": "The old Scandinavian unit våg varied from about 8 to 23.15 kilograms.",
+    "full": "The old Scandinavian weight unit known as a våg varied by region, measuring about 8 kilograms in Sunnmøre but approximately 23.15 kilograms in Sunnhordland.",
+    "verified": {
+     "at": "2026-12-30T15:32:09.314Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0025",
+    "type": "fact",
+    "category": "Science",
+    "quip": "Thick stems withstand harsh environmental conditions.",
+    "source_title": "Secondary growth",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389869163",
+    "short": "Among living pteridophytes, secondary growth occurs exclusively in Isoetes.",
+    "full": "Secondary growth causes plant stems and roots to thicken. Among living pteridophytes, this feature is extremely rare, occurring only in Isoetes.",
+    "verified": {
+     "at": "2026-12-30T15:43:49.331Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0013",
+    "type": "fact",
+    "category": "Math",
+    "quip": "Order hidden within chaotic data points. Essential math for field analysis.",
+    "source_title": "Correlation dimension",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1332401280",
+    "short": "Correlation dimension calculates fractal dimensions quickly with less noise.",
+    "full": "Introduced by Grassberger and Procaccia in 1983, the correlation dimension measures fractal space and has the advantage of being quickly calculated and less noisy with small point sets.",
+    "verified": {
+     "at": "2026-12-30T15:36:11.448Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-30-0045",
+    "type": "fact",
+    "category": "Science",
+    "quip": "Laser ablation sounds dramatic. I prefer a sharp hoe.",
+    "source_title": "Tricarbon",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1387309146",
+    "short": "Tricarbon is found in interstellar space and made by laser ablation.",
+    "full": "Tricarbon is a colourless gas found in interstellar space, made in labs by laser ablation, and is the major constituent of carbon vapor between 2000 and 10000 K.",
+    "verified": {
+     "at": "2026-12-30T22:00:13.939Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  }
+ ]
+}

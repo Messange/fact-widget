@@ -1,0 +1,559 @@
+[
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "Standardized tools beat arm-measuring every single time.",
+   "source_title": "Lachter",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1300840571",
+   "short": "A lachter was a European mining unit equal to a man's outstretched arms.",
+   "full": "The lachter was a common European mining unit of length, roughly equal to the amount a man could contain within his outstretched arms.",
+   "question": "How was the European mining unit called a lachter roughly measured?",
+   "recall_answer": "By a man's outstretched arms"
+  },
+  "reasons": [
+   "short: name \"European\" not in source",
+   "full: name \"European\" not in source",
+   "question: name \"European\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "A pierced sheet of cardboard is low-tech, reliable, and needs no batteries.",
+   "source_title": "Grille (cryptography)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391895643",
+   "short": "In 1526, Jacopo Silvestri described encrypting text using a pierced sheet.",
+   "full": "Described by Jacopo Silvestri in 1526, a grille cipher encrypts plaintext by writing through a pierced sheet of paper or cardboard and hiding the gaps with harmless words.",
+   "question": "Who wrote the earliest known description of a grille cipher in 1526?",
+   "recall_answer": "Jacopo Silvestri."
+  },
+  "reasons": [
+   "full: name \"Described\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Physical artefacts deteriorate. Constants hold the line.",
+   "source_title": "International System of Units",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393556339",
+   "short": "The International System of Units is defined by seven physical constants.",
+   "full": "The International System of Units (SI) is defined by specifying the exact values of seven physical constants, so units no longer depend on physical artefacts.",
+   "question": "How many physical constants define the International System of Units?",
+   "recall_answer": "Seven."
+  },
+  "reasons": [
+   "verifier: quote not in source: The SI is defined by specifying the exact values of seven physical constants | units no longer depend on artefacts made as physical realisations",
+   "verifier: quote not in source: seven physical constants"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Tech",
+   "quip": "Four hundred reserved words. I only need ten to run a farm.",
+   "source_title": "Reserved word",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393791078",
+   "short": "In programming, C has about 33 reserved words while COBOL has about 400.",
+   "full": "The number of reserved words varies widely by programming language: C has about 33, COBOL has about 400, and a few languages like Fortran have none.",
+   "question": "About how many reserved words does the COBOL language have?",
+   "recall_answer": "About 400."
+  },
+  "reasons": [
+   "quip: number 10 not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Farming",
+   "quip": "Too much water ruins a plant. Proper drainage is everything.",
+   "source_title": "Hyperhydricity",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389084972",
+   "short": "Hyperhydricity makes lab-grown plants translucent with too much water.",
+   "full": "Hyperhydricity is a malformation in tissue culture-generated plants that causes excessive hydration, a shortage of chlorophyll, and a translucent look.",
+   "question": "What causes tissue culture-generated plants to turn translucent?",
+   "recall_answer": "Hyperhydricity."
+  },
+  "reasons": [
+   "verifier: quote not in source: excessive hydration ... translucent characteristics",
+   "verifier: quote not in source: Hyperhydricity ... results in excessive hydration | main symptom of hyperhydricity is translucent characteristics signified by a shortage of chlorophyll"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "Structural perimeter defense has been essential for thousands of years.",
+   "source_title": "Peristasis (architecture)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1374485228",
+   "short": "A peristasis is a four-sided colonnade surrounding an ancient Greek temple cella.",
+   "full": "Ancient Greek peripteral temples featured a peristasis, a four-sided hallway of columns around the cella that allowed priests to march around it during cultic processions.",
+   "question": "What is the four-sided hall of columns surrounding a Greek temple cella called?",
+   "recall_answer": "Peristasis"
+  },
+  "reasons": [
+   "short: 81 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Understand the internal structure of your materials or fail when it matters.",
+   "source_title": "Crystal chemistry",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379035033",
+   "short": "Crystal chemistry studies how periodic solid structures govern physical properties.",
+   "full": "Crystal chemistry examines the principles behind periodic structures and uses models like quartz, alumina, and perovskite to explain how atomic arrangements dictate physical properties.",
+   "question": "Which field studies structure-property relations in solid periodic structures?",
+   "recall_answer": "Crystal chemistry"
+  },
+  "reasons": [
+   "short: 83 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Harnessing solar energy is critical for off-grid self-sufficiency.",
+   "source_title": "Solar irradiance",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390897569",
+   "short": "Integrated solar irradiance over time is measured in joules per square metre.",
+   "full": "When solar irradiance is integrated over a given time period, the resulting radiant energy emitted is called solar insolation and is measured in joules per square metre.",
+   "question": "What SI unit measures integrated solar irradiance over a time period?",
+   "recall_answer": "Joules per square metre"
+  },
+  "reasons": [
+   "recall_answer: name \"Joules\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "History",
+   "quip": "Adaptability is key to long-term structural survival.",
+   "source_title": "RKO Bushwick Theatre",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1387847484",
+   "claim": "The RKO Bushwick Theatre opened in 1929 as a church.",
+   "answer": false,
+   "explanation": "It opened as the Bushwick Theatre in 1911, became RKOBT in 1929, and was briefly a church in the 1970s."
+  },
+  "reasons": [
+   "verifier: quote not in source: opened as the Bushwick Theatre in 1911 | became the RKO Bushwick Theatre (RKOBT) in 1929 | It was briefly a church in the 1970s",
+   "verifier: verdict not_stated, item says false"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Structure under strain must be understood to prevent structural failure.",
+   "source_title": "Cauchy–Born rule",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1339943102",
+   "short": "The Cauchy–Born rule links atomic movement in a crystal to bulk solid deformation.",
+   "full": "The Cauchy–Born rule is a solid mechanics hypothesis stating that in a crystalline solid subject to small strain, atomic positions within the lattice follow the overall strain of the medium.",
+   "question": "What rule relates crystal atomic positions to overall solid strain?",
+   "recall_answer": "The Cauchy–Born rule"
+  },
+  "reasons": [
+   "short: 82 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Farming",
+   "quip": "Cold storage transforms stored crops. Nature rewards proper post-harvest management.",
+   "source_title": "Chaerophyllum bulbosum",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1371936937",
+   "short": "Stored turnip-rooted chervil tubers get sweeter as amylases convert starch to sugar.",
+   "full": "After harvest, turnip-rooted chervil tubers are stored for months under cold conditions, during which amylases hydrolyze their starch into sugar to increase sweetness.",
+   "question": "What enzyme hydrolyzes starch in stored turnip-rooted chervil tubers?",
+   "recall_answer": "Amylases"
+  },
+  "reasons": [
+   "short: 84 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Tech",
+   "quip": "Thirty-one years of relentless labor yields precision. I respect such discipline.",
+   "source_title": "Marine chronometer",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383783577",
+   "short": "John Harrison spent 31 years developing the first true marine chronometer.",
+   "full": "The first true marine chronometer was the life work of John Harrison, who spent 31 years of persistent experimentation and testing to revolutionize navigation across the open sea.",
+   "question": "How many years did John Harrison spend developing the marine chronometer?",
+   "recall_answer": "31 years"
+  },
+  "reasons": [
+   "verifier: quote not in source: The first true chronometer was the life work of John Harrison, spanning 31 years of persistent experimentation and testing"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Reflective surfaces aid perimeter defense. Excellent.",
+   "source_title": "Chromium",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390110178",
+   "short": "Polished chromium reflects almost 90% of infrared light.",
+   "full": "Polished chromium metal reflects almost 70% of the visible spectrum and almost 90% of infrared light.",
+   "question": "What percentage of infrared light does polished chromium reflect?",
+   "recall_answer": "Almost 90%"
+  },
+  "reasons": [
+   "verifier: quote not in source: Polished chromium reflects almost 90% of infrared light",
+   "verifier: quote not in source: Polished chromium reflects almost 90% of infrared light"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "Containment of mobile assets is vital for farm safety.",
+   "source_title": "Hammock",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1385226218",
+   "short": "In the early 1920s, parents used hammocks to contain crawling babies.",
+   "full": " Hammocks were used aboard ships by sailors to save space, and eventually by parents in the early 1920s to contain babies who were just learning to crawl.",
+   "question": "What device did parents in the early 1920s use to contain crawling babies?",
+   "recall_answer": "Hammock"
+  },
+  "reasons": [
+   "verifier: no report for this item"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Straight lines are the superior path across any terrain.",
+   "source_title": "Gnomonic projection",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1381482592",
+   "short": "Under gnomonic projection, every great circle projects to a straight line.",
+   "full": "A gnomonic projection projects a sphere onto a plane such that every great circle on the sphere becomes a straight line, making it helpful for navigation.",
+   "question": "Which projection plots all great circle courses as straight lines?",
+   "recall_answer": "Gnomonic projection"
+  },
+  "reasons": [
+   "verifier: quote not in source: A gnomonic projection ... is a perspective projection of a sphere, with center of projection at the sphere's center, onto any plane not passing through the center | Under gnomonic projection every great circle on the sphere is projected to a straight line in the plane | it can be convenient in navigation because great-circle courses are plotted as straight lines"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Math",
+   "quip": "Theoretical assertions mean nothing without practical field execution.",
+   "source_title": "Factorization of polynomials over finite fields",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1375767536",
+   "claim": "Algorithms exist to factor polynomials with coefficients in any field.",
+   "answer": false,
+   "explanation": "Factorization algorithms have only been designed for polynomials with coefficients in a finite field, the rationals, or a finitely generated field extension."
+  },
+  "reasons": [
+   "quip: avoid list (execution)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Survival",
+   "quip": "Chest-mounted navigation gear keeps hands free for critical tasks.",
+   "source_title": "Ski orienteering",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1322840304",
+   "short": "Ski orienteers wear a map holder attached to the chest while racing.",
+   "full": "Ski orienteers navigate narrow snow trails at high speeds using standard skate-skiing gear and a chest-mounted map holder, relying heavily on upper body strength for double-poling.",
+   "question": "Where do ski orienteers attach their map holder while racing?",
+   "recall_answer": "To the chest"
+  },
+  "reasons": [
+   "verifier: quote not in source: navigate narrow snow trails at high speeds | upper body strength is more important because of double-poling needed"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Space",
+   "quip": "Rhythmic orbital motion is predictable. I respect predictability.",
+   "source_title": "Gonggong (dwarf planet)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388695392",
+   "short": "Dwarf planet Gonggong completes three orbits for every ten of Neptune.",
+   "full": "Dwarf planet Gonggong orbits between 33 and 101 astronomical units from the Sun, remaining in a 3:10 orbital resonance with Neptune where it completes three orbits for every ten completed by Neptune.",
+   "question": "How many orbits around the Sun does Gonggong complete for ten of Neptune?",
+   "recall_answer": "Three"
+  },
+  "reasons": [
+   "verifier: quote not in source: orbits between 33–101 astronomical units (4.9–15.1 billion kilometers; 3.1–9.4 billion miles) from the Sun | Gonggong is in a 3:10 orbital resonance with Neptune, in which it completes three orbits around the Sun for every ten orbits completed by Neptune"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Precise geometric structure is essential when storing harvested crops.",
+   "source_title": "Periodic graph (crystallography)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393896950",
+   "short": "A crystal net is periodic in three linearly independent axial directions.",
+   "full": "In crystallography, a crystal net or periodic graph is a three-dimensional Euclidean graph with vertices and edges that is periodic in three linearly independent axial directions.",
+   "question": "In how many independent axial directions is a crystal net periodic?",
+   "recall_answer": "Three"
+  },
+  "reasons": [
+   "verifier: quote not in source: is periodic in three linearly independent axial directions",
+   "verifier: quote not in source: In crystallography, a crystal net or periodic graph is a three-dimensional Euclidean graph ... that is periodic in three linearly independent axial directions."
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Proper identification prevents consuming toxic wild fungi. Precision is key.",
+   "source_title": "Morchella sextelata",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1376498588",
+   "short": "Morchella sextelata cannot be reliably identified without DNA analysis.",
+   "full": "The fungus Morchella sextelata darkens to almost black at maturity and cannot be reliably distinguished from close relatives without using DNA analysis.",
+   "question": "Which fungus requires DNA analysis for reliable identification?",
+   "recall_answer": "Morchella sextelata"
+  },
+  "reasons": [
+   "quip: avoid list (toxic)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Gas monitoring is basic protocol for homestead air security.",
+   "source_title": "EU Methane Regulation",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392677447",
+   "short": "Methane has 82.5 times the warming potential of CO2 over 20 years.",
+   "full": "Methane is a potent greenhouse gas whose global warming potential is 82.5 times that of carbon dioxide on a 20-year timescale.",
+   "question": "How many times more potent is methane than CO2 over 20 years?",
+   "recall_answer": "82.5 times"
+  },
+  "reasons": [
+   "short: number 2 not in source",
+   "short: name \"CO2\" not in source",
+   "question: number 2 not in source",
+   "question: name \"CO2\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "A calendar change must be tracked down to the single day. Precision matters.",
+   "source_title": "Calendar (New Style) Act 1750",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1394109773",
+   "short": "The UK personal tax year ends on 5 April due to an 11-day calendar shift in 1752.",
+   "full": "The UK personal tax year ends on 5 April because the Calendar Act of 1750 moved civil dates forward by eleven days in September 1752, shifting the original 25 March quarter-day forward.",
+   "question": "Why does the UK personal tax year end on 5 April?",
+   "recall_answer": "An 11-day calendar shift in 1752"
+  },
+  "reasons": [
+   "short: 81 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Farming",
+   "quip": "Correct breeding choices ensure maximum field efficiency.",
+   "source_title": "Frieswal",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1252789954",
+   "claim": "The Frieswal cattle breed was created by crossing Holstein Friesian with Jersey.",
+   "answer": false,
+   "explanation": "The Frieswal was developed by crossing the Holstein Friesian with the indigenous Sahiwal to improve milk production."
+  },
+  "reasons": [
+   "claim: name \"Jersey\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "Proper root words prevent confusion in the field.",
+   "source_title": "Etymology of carioca",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1386759691",
+   "short": "The term Carioca originates from an Old Tupi phrase meaning 'Carijó house'.",
+   "full": "Etymologists Edelweiss and Navarro agree that the Old Tupi word Carioca translates to 'Carijó house', referring to Guarani-speaking native people spread between coastal Brazil and Paraguay.",
+   "question": "What is the original Old Tupi meaning of the word Carioca?",
+   "recall_answer": "Carijó house"
+  },
+  "reasons": [
+   "short: name \"Carijo\" not in source",
+   "full: name \"Carijo\" not in source",
+   "recall_answer: name \"Carijo\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Farming",
+   "quip": "Proper livestock selection yields maximum output.",
+   "source_title": "Brown Swiss cattle",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1332756754",
+   "short": "Brown Swiss milk yield was measured at 10231 kg per year in 2013.",
+   "full": "Selective breeding of the Brown Swiss dairy cattle for milk quality eliminated its draft and beef capabilities. In 2013, its milk yield was measured at 10231 kg (22600 lb) per year.",
+   "question": "What was the measured milk yield in kg per year of Brown Swiss cattle in 2013?",
+   "recall_answer": "10231 kg"
+  },
+  "reasons": [
+   "full: name \"Selective\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Farming",
+   "quip": "Proper pickled storage ensures winter survival.",
+   "source_title": "Pikliz",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389638884",
+   "short": "Pikliz is a Haitian condiment made with cabbage, carrots, and peppers.",
+   "full": "Pikliz is a pickled Haitian condiment whose name comes from the word pickle and the French word piquer. It features cabbage, carrots, bell peppers, garlic, onion, and Scotch bonnet peppers pickled in vinegar or citrus juice.",
+   "question": "What pickled Haitian condiment gets its name in part from French piquer?",
+   "recall_answer": "Pikliz"
+  },
+  "reasons": [
+   "full: 224 chars, limit 220"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Math",
+   "quip": "Pattern recognition keeps a farm running efficiently.",
+   "source_title": "Lucas sequence",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388456413",
+   "claim": "Fibonacci numbers and Mersenne numbers are examples of Lucas sequences.",
+   "answer": true,
+   "explanation": "Famous examples of Lucas sequences include the Fibonacci numbers, Mersenne numbers, Pell numbers, Lucas numbers, Jacobsthal numbers, and Fermat numbers."
+  },
+  "reasons": [
+   "verifier: quote not in source: Famous examples of Lucas sequences include the Fibonacci numbers, Mersenne numbers, Pell numbers, Lucas numbers, Jacobsthal numbers, and Fermat numbers",
+   "verifier: verdict quote not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Precise spatial counting is the cornerstone of perimeter defense.",
+   "source_title": "Coordination sequence",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1376023393",
+   "short": "In a square grid, every step i away from the origin has 4i grid points.",
+   "full": "In a square grid, the number of grid points that are a given number of steps from the origin is always a multiple of four, yielding the coordination sequence 1, 4, 8, 12, 16, 20.",
+   "question": "How many grid points are i steps away from the origin in a square grid?",
+   "recall_answer": "4i grid points"
+  },
+  "reasons": [
+   "full: number 8 not in source",
+   "full: number 12 not in source",
+   "full: number 16 not in source",
+   "full: number 20 not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Subatomic behavior requires constant surveillance.",
+   "source_title": "Copernicium",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391495909",
+   "short": "Copernicium may give up its 6d electrons instead of 7s due to relativistic effects.",
+   "full": "Relativistic effects in copernicium may cause it to give up its 6d electrons rather than its 7s ones, making it act more like noble gases such as radon than group 12 elements.",
+   "question": "Which element's relativistic effects cause it to potentially yield 6d electrons?",
+   "recall_answer": "Copernicium"
+  },
+  "reasons": [
+   "short: 83 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "Meticulous record-keeping is vital for harvest logs.",
+   "source_title": "Podyachy",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1372381461",
+   "short": "A podyachy was a Russian bureaucratic official working in 15th-18th century offices.",
+   "full": "From the 15th to 18th centuries in Russia, a podyachy served as a bureaucratic official in local and governmental offices, with junior and middle ranks acting primarily as scribes.",
+   "question": "What were junior and middle podyachyes in Russia usually employed as?",
+   "recall_answer": "Scribes"
+  },
+  "reasons": [
+   "short: 84 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Standardized measurements prevent boundary disputes with neighbors.",
+   "source_title": "Mile",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393753087",
+   "short": "Elizabethan-era England set the statute mile to 5,280 feet in 1593.",
+   "full": "In 1593, Elizabethan-era England made the statute mile equivalent to 8 furlongs or 5,280 feet because of the greater importance of furlongs, altering the older Roman standard of 5,000 feet.",
+   "question": "In what year was the English statute mile standardized to 5,280 feet?",
+   "recall_answer": "1593"
+  },
+  "reasons": [
+   "verifier: unsupported: In 1593, Elizabethan-era England made the statute mile equivalent to 8 furlongs or 5,280 feet because of the greater importance of furlongs, altering the older Roman standard of 5,000 feet."
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Routine weather logs ignore essential atmospheric phenomena. Unfortunate.",
+   "source_title": "Photometeor",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379995696",
+   "short": "Photometeors like halos and light pillars are excluded from routine weather logs.",
+   "full": "Atmospheric optical phenomena caused by sunlight or moonlight, such as halos and light pillars, are classified as photometeors and are not reported in routine weather observation.",
+   "question": "What optical phenomena category includes halos but is absent from weather logs?",
+   "recall_answer": "Photometeors"
+  },
+  "reasons": [
+   "short: 81 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Extreme heat resistance is a key survival attribute.",
+   "source_title": "Iridium",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393892219",
+   "short": "Iridium remains corrosion-resistant at temperatures up to 2,000 °C.",
+   "full": "Discovered in 1803, iridium is the second-densest naturally occurring metal and resists corrosion even when subjected to temperatures as extreme as 2,000 °C.",
+   "question": "Up to what temperature does iridium remain one of the most corrosion-resistant metals?",
+   "recall_answer": "2,000 °C"
+  },
+  "reasons": [
+   "question: 86 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Tech",
+   "quip": "Proper security requires strict physical separation of vital assets.",
+   "source_title": "Pepper (cryptography)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1381741704",
+   "short": "A cryptographic pepper must be stored separately from password hashes.",
+   "full": "In cryptography, a pepper is a secret randomized value added to a password hash that, unlike a salt, must be stored separately from the database, such as in a Hardware Security Module.",
+   "question": "Where should a cryptographic pepper be stored relative to password hashes?",
+   "recall_answer": "Separately"
+  },
+  "reasons": [
+   "verifier: quote not in source: pepper is kept separate using another mechanism, such as a Hardware Security Module (HSM). | a pepper must be stored separately from the output",
+   "verifier: quote not in source: must be stored separately from the output | a pepper must be stored separately from the output"
+  ]
+ }
+]
