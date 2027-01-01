@@ -714,5 +714,165 @@
    "verifier": "groq/openai/gpt-oss-120b"
   },
   "seed": false
+ },
+ {
+  "id": "2027-01-01-0015",
+  "type": "fact_or_false",
+  "category": "History",
+  "quip": "Always respect the ancient tools. They outlast the hype.",
+  "source_title": "Cotton gin",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392239521",
+  "claim": "Eli Whitney invented the very first cotton gin in 1793.",
+  "answer": false,
+  "explanation": "Handheld roller gins were used in the Indian subcontinent since around 500 A.D.; Whitney created a modern mechanical one in 1793.",
+  "verified": {
+   "at": "2027-01-01T21:53:26.437Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-01-0016",
+  "type": "fact",
+  "category": "Beets",
+  "quip": "A beet in disguise is still a beet. I approve.",
+  "source_title": "Chard",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1380658202",
+  "short": "Chard is the exact same species as beetroot.",
+  "full": "Chard is the same species as beetroot and goes by names like silver beet, perpetual spinach, seakale beet, and leaf beet.",
+  "question": "What root vegetable is the same species as chard?",
+  "recall_answer": "Beetroot.",
+  "verified": {
+   "at": "2027-01-01T21:53:26.438Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-01-0017",
+  "type": "fact",
+  "category": "History",
+  "quip": "Never trust a statue without checking its metallurgy.",
+  "source_title": "Electrotyping",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1368669300",
+  "short": "Several 19th-century 'bronze' sculptures are actually electrotyped copper.",
+  "full": "Several important 'bronze' sculptures from the 19th century are actually electrotyped copper, made using a chemical method that forms metal parts.",
+  "question": "What metal are several 19th-century 'bronze' sculptures actually made of?",
+  "recall_answer": "Electrotyped copper.",
+  "verified": {
+   "at": "2027-01-01T21:54:07.839Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-01-0018",
+  "type": "fact",
+  "category": "History",
+  "quip": "A good trader knows how to survive any frontier.",
+  "source_title": "Promyshlenniki",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1340378964",
+  "short": "The promyshlenniki formed the backbone of Russian trading in Alaska.",
+  "full": "The promyshlenniki were Russian and Indigenous Siberian workers who formed the backbone of Russian trading-operations in Russian Alaska, starting as fur-hunters and river-merchants.",
+  "question": "Who formed the backbone of Russian trading-operations in Alaska?",
+  "recall_answer": "The promyshlenniki",
+  "verified": {
+   "at": "2027-01-01T21:55:14.381Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-01-0019",
+  "type": "fact",
+  "category": "Science",
+  "quip": "Recycling is just basic resource management. Every compound counts.",
+  "source_title": "Lead",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393796893",
+  "short": "Lead has the highest atomic number of any stable element.",
+  "full": "Lead has the highest atomic number of any stable element at 82, and about two thirds of the twelve million tonnes produced globally in 2022 came from recycling.",
+  "question": "Which element has the highest atomic number of any stable one?",
+  "recall_answer": "Lead",
+  "verified": {
+   "at": "2027-01-01T21:55:14.381Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-01-0020",
+  "type": "fact",
+  "category": "Tech",
+  "quip": "A bridge that moves on command. Unlike my stubborn mule.",
+  "source_title": "Swing bridge",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393630955",
+  "short": "Some swing bridges rotate only 45 degrees instead of 90 to clear a channel.",
+  "full": "A typical swing bridge rotates about 90 degrees, but one intersecting a navigation channel at an oblique angle may rotate only 45 degrees, or one-eighth turn, to clear the channel.",
+  "question": "How many degrees does a typical swing bridge rotate?",
+  "recall_answer": "Approximately 90 degrees",
+  "verified": {
+   "at": "2027-01-01T21:56:59.503Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-01-0021",
+  "type": "fact",
+  "category": "Tech",
+  "quip": "Folding paper is fine, but try folding a tarp in a gale.",
+  "source_title": "Crease pattern",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1355767646",
+  "short": "A CAD program can automatically generate origami crease patterns for polyhedra.",
+  "full": "An algorithm implemented in a CAD program lets users specify a target polyhedron and automatically generate an origami crease pattern that folds into it.",
+  "question": "What kind of program can auto-generate origami crease patterns?",
+  "recall_answer": "A CAD program",
+  "verified": {
+   "at": "2027-01-01T21:56:59.504Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-01-0022",
+  "type": "fact_or_false",
+  "category": "History",
+  "quip": "Some things are meant to stay secret. Like my root cellar.",
+  "source_title": "Kish tablet",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1386078303",
+  "claim": "The signs on the Kish tablet have not been deciphered.",
+  "answer": true,
+  "explanation": "The signs on the Kish tablet, dated to c. 3200–3000 BC, are purely pictographic and have not been deciphered.",
+  "verified": {
+   "at": "2027-01-01T21:57:41.187Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-01-0023",
+  "type": "fact",
+  "category": "Farming",
+  "quip": "Triple-purpose cattle. That is the kind of efficiency I respect.",
+  "source_title": "Bianca Modenese",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1372289705",
+  "short": "Bianca Modenese cattle were once used for beef, milk, and pulling loads.",
+  "full": "The Bianca Modenese is an Italian cattle breed now raised for beef and milk, but in the past it was a triple-purpose breed also used as a draught animal.",
+  "question": "What third job did Bianca Modenese cattle once have?",
+  "recall_answer": "Draught animal",
+  "verified": {
+   "at": "2027-01-01T21:57:41.187Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
  }
 ]

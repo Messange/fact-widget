@@ -1,25 +1,25 @@
 {
  "date": "2027-01-01",
- "serial": 14,
+ "serial": 23,
  "models": {
   "gemini/gemini-4-hydrogen": {
    "day": "2027-01-01",
-   "requests": 7,
-   "tokens": 12894
+   "requests": 14,
+   "tokens": 29591
   },
   "groq/openai/gpt-oss-120b": {
    "day": "2027-01-01",
-   "requests": 9,
-   "tokens": 25714
+   "requests": 15,
+   "tokens": 43456
   },
   "gemini/gemini-3.8-flash": {
    "day": "2027-01-01",
-   "requests": 3,
+   "requests": 6,
    "tokens": 0
   },
   "gemini/gemini-3.6-flash": {
    "day": "2027-01-01",
-   "requests": 6,
+   "requests": 9,
    "tokens": 10047
   }
  }

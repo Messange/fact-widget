@@ -213,5 +213,124 @@
   "reasons": [
    "verifier: quote not in source: Baggara cattle are ... raised for beef ... in the dry Sahel | Baggara means cattle people in the Shuwa Arabic language"
   ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Space",
+   "quip": "Small, backwards, and named for hallucinations. Sounds like a rough winter.",
+   "source_title": "Pasithee (moon)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1337131919",
+   "short": "Jupiter's moon Pasithee is only about 2 kilometres in diameter.",
+   "full": "Pasithee, a retrograde moon of Jupiter about 2 kilometres wide, orbits the planet in 711.12 days and is named after a goddess of hallucinations.",
+   "question": "About how wide is Jupiter's moon Pasithee?",
+   "recall_answer": "About 2 kilometres in diameter."
+  },
+  "reasons": [
+   "verifier: quote not in source: Pasithee is about 2 kilometres in diameter | orbits Jupiter at an average distance of 23,307,000 km in 711.12 days | Pasithee, better known as Aglaea, ... presides over hallucinations"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Even math gets vanity-flipped before anyone takes a picture.",
+   "source_title": "Burning Ship fractal",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1365247420",
+   "short": "Virtually all images of the Burning Ship fractal are flipped vertically.",
+   "full": "Virtually all images of the Burning Ship fractal, created in 1992, are reflected vertically for aesthetic purposes, and some are reflected horizontally.",
+   "question": "Why are most images of the Burning Ship fractal reflected vertically?",
+   "recall_answer": "For aesthetic purposes."
+  },
+  "reasons": [
+   "verifier: unsupported: Virtually all images of the Burning Ship fractal, created in 1992, are reflected vertically for aesthetic purposes, and some are reflected horizontally."
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Farming",
+   "quip": "A true farmer can coax a beet from even the most stubborn soil.",
+   "source_title": "Albeluvisols",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=983817541",
+   "short": "Albeluvisols cover an estimated 320 million ha across northern regions.",
+   "full": "Albeluvisols cover an estimated 320 million ha in Europe, North Asia, Central Asia, and North America, and in Russia's taiga they support crops like sugar beet.",
+   "question": "How many hectares do Albeluvisols cover?",
+   "recall_answer": "An estimated 320 million ha"
+  },
+  "reasons": [
+   "verifier: quote not in source: Albeluvisols cover an estimated 320 million ha in Europe, North Asia, Central Asia, and North America",
+   "verifier: quote not in source: Albeluvisols cover an estimated 320 million ha in Europe, North Asia, Central Asia, and North America | In the southern and western parts of the taiga in Russia arable crops, such as cereals, potatoes, sugar beet and forage maize, are found",
+   "verifier: quote not in source: Albeluvisols cover an estimated 320 million ha in Europe, North Asia, Central Asia, and North America"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Science",
+   "quip": "Know your native flora. An escapee plant is not a local.",
+   "source_title": "Lilium lancifolium",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1380863072",
+   "claim": "Lilium lancifolium is native to North America and New England.",
+   "answer": false,
+   "explanation": "It is native to China, Japan, Korea, and the Russian Far East, and only occurs in North America as a garden escapee."
+  },
+  "reasons": [
+   "verifier: unsupported: It only occurs in North America as a garden escapee"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "I stick to real butter. Minerals belong in the soil.",
+   "source_title": "Rock butter",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1362166155",
+   "short": "German quarry workmen once spread a mineral called rock butter on bread.",
+   "full": "An 1837 article noted that workmen at a German stone quarry called rock butter steinbutter and ate it spread on bread.",
+   "question": "What did German quarry workmen spread on bread in 1837?",
+   "recall_answer": "Rock butter (steinbutter)"
+  },
+  "reasons": [
+   "short: name \"German\" not in source",
+   "full: name \"German\" not in source",
+   "question: name \"German\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Space",
+   "quip": "Longest day of the year means maximum beet-growing hours.",
+   "source_title": "June solstice",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392400512",
+   "short": "During the June solstice, the Sun is directly over the Tropic of Cancer.",
+   "full": "Occurring annually between 20 and 22 June, the June solstice marks the longest daylight in the Northern Hemisphere, with the Sun directly over the Tropic of Cancer.",
+   "question": "What tropic is the Sun directly over during the June solstice?",
+   "recall_answer": "The Tropic of Cancer"
+  },
+  "reasons": [
+   "short: avoid list (Cancer)",
+   "full: name \"Occurring\" not in source",
+   "full: avoid list (Cancer)",
+   "recall_answer: avoid list (Cancer)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Every harvest is a zero-sum game against the frost.",
+   "source_title": "Minimax theorem",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379571260",
+   "short": "Von Neumann's 1928 minimax theorem started the field of game theory.",
+   "full": "Published in 1928, von Neumann's minimax theorem about two-player zero-sum games is considered the starting point of game theory.",
+   "question": "In what year was von Neumann's minimax theorem published?",
+   "recall_answer": "1928"
+  },
+  "reasons": [
+   "verifier: quote not in source: Published in 1928, von Neumann's minimax theorem about two-player zero-sum games is considered the starting point of game theory",
+   "verifier: quote not in source: published in 1928"
+  ]
  }
 ]
