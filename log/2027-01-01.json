@@ -1,0 +1,217 @@
+[
+ {
+  "item": {
+   "type": "fact",
+   "category": "Tech",
+   "quip": "A log across a creek is a beam bridge. I have built three.",
+   "source_title": "Beam bridge",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391539556",
+   "short": "Beam bridges rarely span more than 250 feet (80 m) without extra piers.",
+   "full": "Because beam bridges have no built-in supports and get weaker as supports move apart, they rarely span more than 250 feet (80 m) per span.",
+   "question": "How far do beam bridges rarely span on a single span?",
+   "recall_answer": "More than 250 feet (80 m)"
+  },
+  "reasons": [
+   "quip: number 3 not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Three hundred sixty-eight backup vents. That volcano is overprepared.",
+   "source_title": "Parasitic cone",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1292483043",
+   "short": "Jeju Island in South Korea features 368 parasitic volcanic cones.",
+   "full": "Jeju Island in South Korea features 368 parasitic cones, called oreums, lined up on either side of its central dormant shield volcano, Hallasan.",
+   "question": "How many parasitic cones are on South Korea's Jeju Island?",
+   "recall_answer": "368"
+  },
+  "reasons": [
+   "short: avoid list (parasitic)",
+   "full: avoid list (parasitic)",
+   "quip: number 300 not in source",
+   "quip: number 68 not in source",
+   "question: avoid list (parasitic)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Slugs learn what not to eat. They still cannot resist my beets.",
+   "source_title": "Avoidance response",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1251976139",
+   "short": "Even slugs have developed the ability to learn food aversions.",
+   "full": "Conditioned food aversion is a defense against potential poisoning, and a wide variety of species, even slugs, have developed the ability to learn it.",
+   "question": "Which unexpected garden pest can learn food aversions?",
+   "recall_answer": "Slugs"
+  },
+  "reasons": [
+   "full: avoid list (poisoning)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "History",
+   "quip": "Same shapes, different meanings. Like a neighbor waving before stealing your shovel.",
+   "source_title": "Alphabets of Anatolia",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1387353047",
+   "claim": "Many Anatolian alphabet letters look like Greek letters but have unrelated sounds.",
+   "answer": true,
+   "explanation": "Many letters in the alphabets of Asia Minor resemble Greek letters but have unrelated readings, most extensively in the case of Carian."
+  },
+  "reasons": [
+   "claim: 82 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Space",
+   "quip": "A three-kilometre rock moving backward. I respect its stubbornness.",
+   "source_title": "Arche (moon)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382214735",
+   "short": "Jupiter's moon Arche is only about 3 kilometres wide and orbits backward.",
+   "full": "Arche, a natural satellite of Jupiter, is about 3 kilometres in diameter and orbits the planet in a retrograde direction in 746.185 days.",
+   "question": "How wide is Jupiter's retrograde moon Arche?",
+   "recall_answer": "About 3 kilometres"
+  },
+  "reasons": [
+   "verifier: quote not in source: Arche is about 3 kilometres in diameter | orbits Jupiter ... in a retrograde direction"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "Every serious survivalist collects manuals on technology.",
+   "source_title": "IPEX (trade show)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1385280808",
+   "short": "Writer Ian Fleming was a major contributor to the 1963 IPEX print exhibition.",
+   "full": "In 1963, the Printing and the Mind of Man exhibition at IPEX foreshadowed the impact of electronics, and writer Ian Fleming, a collector of rare books on technology, was a major contributor.",
+   "question": "Which writer was a major contributor to the 1963 IPEX exhibition?",
+   "recall_answer": "Ian Fleming"
+  },
+  "reasons": [
+   "verifier: unsupported: Writer Ian Fleming was a major contributor to the 1963 IPEX print exhibition.",
+   "verifier: unsupported: In 1963, the Printing and the Mind of Man exhibition at IPEX foreshadowed the impact of electronics, and writer Ian Fleming, a collector of rare books on technology, was a major contributor."
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Math",
+   "quip": "Call a beet a turnip and see how fast you get corrected.",
+   "source_title": "Dirichlet series inversion",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1374038620",
+   "claim": "A Dirichlet series is also called a Mellin generating function.",
+   "answer": false,
+   "explanation": "A Dirichlet series is also called a Dirichlet generating function (DGF), though it is related to the Mellin transformation."
+  },
+  "reasons": [
+   "verifier: verdict true, item says false"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Tech",
+   "quip": "Codes keep sensitive field communications safe from unwanted eyes.",
+   "source_title": "Substitution cipher",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392646860",
+   "short": "Al-Kindi wrote the first published guide to cracking simple substitution ciphers.",
+   "full": "Around 850 AD, Al-Kindi published the first description of how to crack simple substitution ciphers in A Manuscript on Deciphering Cryptographic Messages, introducing frequency analysis.",
+   "question": "Who published the first known guide to cracking simple substitution ciphers?",
+   "recall_answer": "Al-Kindi"
+  },
+  "reasons": [
+   "short: 81 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Survival",
+   "quip": "Preventing nutritional collapse is essential for long-term survival.",
+   "source_title": "Oxalis enneaphylla",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1298232842",
+   "short": "Sailors rounding Cape Horn ate Oxalis enneaphylla leaves to prevent scurvy.",
+   "full": "The plant Oxalis enneaphylla, known as scurvy grass, has leaves rich in vitamin C that sailors traveling around Cape Horn ate to avoid scurvy.",
+   "question": "Which plant's vitamin C-rich leaves were eaten by sailors around Cape Horn?",
+   "recall_answer": "Oxalis enneaphylla"
+  },
+  "reasons": [
+   "short: avoid list (scurvy)",
+   "full: avoid list (scurvy)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Proper mapping tools prevent disorientation when navigating grid zones.",
+   "source_title": "Stereographic projection",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1376614858",
+   "short": "Stereographic computations can be done on graph paper called a stereonet.",
+   "full": "Stereographic computations can be done graphically using a special kind of graph paper called a stereographic net, also known as a stereonet or Wulff net.",
+   "question": "What graph paper is used for graphical stereographic computations?",
+   "recall_answer": "A stereonet"
+  },
+  "reasons": [
+   "verifier: quote not in source: Stereographic computations can be done graphically using a special kind of graph paper called a stereographic net, shortened to stereonet",
+   "verifier: quote not in source: Stereographic computations can be done graphically using a special kind of graph paper called a stereographic net, also known as a stereonet or Wulff net"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Strict boundary conditions prevent total chaos.",
+   "source_title": "Leyland number",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1380031977",
+   "short": "Without requiring variables to be over 1, every positive integer is a Leyland number.",
+   "full": "A Leyland number takes the form x to the power of y plus y to the power of x. Both x and y must be integers greater than 1, otherwise every positive integer would fit the expression x^1 + 1^x.",
+   "question": "Which mathematical condition prevents all positive integers from being Leyland numbers?",
+   "recall_answer": "Requiring x and y to both be greater than 1"
+  },
+  "reasons": [
+   "short: 85 chars, limit 80",
+   "question: 87 chars, limit 80",
+   "recall_answer: name \"Requiring\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Removing unnecessary corners is basic field efficiency.",
+   "source_title": "Alternation (geometry)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383200640",
+   "short": "Alternating a cube reduces its faces to triangles, creating a tetrahedron.",
+   "full": "In geometry, an alternation operation removes alternate vertices. When applied to a cube, the square faces are reduced to degenerate digons, transforming the cube into a tetrahedron.",
+   "question": "What shape is created when a cube undergoes an alternation operation?",
+   "recall_answer": "A tetrahedron"
+  },
+  "reasons": [
+   "verifier: quote not in source: being the tetrahedron"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Farming",
+   "quip": "Clear names prevent confusion when assigning duties.",
+   "source_title": "Baggara cattle",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1293383382",
+   "short": "Baggara means \"cattle people\" in the Shuwa Arabic language.",
+   "full": "Baggara cattle are raised for beef in the dry Sahel by the Baggara people. In their Shuwa Arabic language, the word Baggara translates directly to \"cattle people\".",
+   "question": "What does the word Baggara mean in the Shuwa Arabic language?",
+   "recall_answer": "Cattle people"
+  },
+  "reasons": [
+   "verifier: quote not in source: Baggara cattle are ... raised for beef ... in the dry Sahel | Baggara means cattle people in the Shuwa Arabic language"
+  ]
+ }
+]

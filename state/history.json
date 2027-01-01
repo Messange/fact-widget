@@ -1223,5 +1223,390 @@
   "text": "Iocaste, a 5 km moon of Jupiter, orbits in the retrograde direction at an average distance of 21.0 million km (13.0 million mi) and is likely a fragment from an ancient collision.",
   "source_title": "Iocaste (moon)",
   "date": "2027-01-01"
+ },
+ {
+  "id": "2026-12-30-0019",
+  "type": "fact_or_false",
+  "text": "The hornet moth delivers a sting just like a hornet does. The hornet moth mimics a hornet to make itself unappealing to predators, but it does not sting.",
+  "source_title": "Hornet moth",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-30-0022",
+  "type": "fact_or_false",
+  "text": "The word OK has been described as the most spoken or written word on the planet. OK has been described as the most frequently spoken or written word on the planet, originating from an abbreviation fad in the 1830s.",
+  "source_title": "OK",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-30-0033",
+  "type": "fact_or_false",
+  "text": "The term 'multiplicative partition' was introduced in 1983. Although studied since at least 1923, the name 'multiplicative partition' appears to have been introduced by Hughes & Shallit in 1983.",
+  "source_title": "Multiplicative partition",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-30-0040",
+  "type": "fact_or_false",
+  "text": "Soil microbes can lock up inorganic nitrogen, making it unavailable to plants. In immobilization, bacteria consume inorganic nitrogen to form amino acids and biological macromolecules, making it unavailable for plant uptake.",
+  "source_title": "Immobilization (soil science)",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-30-0043",
+  "type": "fact_or_false",
+  "text": "Saturn's moon Calypso orbits 60 degrees ahead of Tethys. Calypso resides in Tethys's trailing Lagrangian point (L5), 60 degrees behind Tethys, while Telesto is in the leading point.",
+  "source_title": "Calypso (moon)",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0011",
+  "type": "fact",
+  "text": "The Shrira–Pesenson equation describes how a ridge-like solitary wave, called a soliton, can develop a shock wave propagating along its front even if it is only slightly bent.",
+  "source_title": "Shrira–Pesenson equation",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0012",
+  "type": "fact",
+  "text": "A transporter bridge carries a roadway segment across a river in a slung gondola so ships can pass. Fewer than two dozen were built, and just twelve continue to be used today.",
+  "source_title": "Transporter bridge",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0014",
+  "type": "fact",
+  "text": "When diammonium or single super phosphate is applied to soil, plants use only about 30% of the phosphorus. The rest converts into forms crops cannot use, known as the phosphate problem.",
+  "source_title": "Phosphate rich organic manure",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0015",
+  "type": "fact",
+  "text": "In a large active region of the Sun, 1000 nanoflares per second should occur to heat it, and the full life-cycle of a nanoflare was first observed in 2020.",
+  "source_title": "Nanoflare",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0016",
+  "type": "fact",
+  "text": "Discovered in 2010, Jupiter LII is about 1 kilometer wide and was labeled the smallest known moon in the Solar System discovered from Earth.",
+  "source_title": "Jupiter LII",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0018",
+  "type": "fact",
+  "text": "Visual inspection in facility maintenance relies on basic human senses like vision, hearing, touch, and smell, alongside non-specialized inspection equipment.",
+  "source_title": "Visual inspection",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0019",
+  "type": "fact",
+  "text": "While English places finite verbs elsewhere, languages like German, Dutch, and Afrikaans revert to verb-final word order in embedded clauses following a complementizer.",
+  "source_title": "V2 word order",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0020",
+  "type": "fact",
+  "text": "The forward–backward algorithm computes posterior marginals of hidden state variables in two passes—one moving forward in time and one moving backward—a task known as smoothing.",
+  "source_title": "Forward–backward algorithm",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0021",
+  "type": "fact",
+  "text": "The phrase by hook or by crook appeared in print as early as 1380 in the Middle English Controversial Tracts of John Wycliffe, over 260 years before Oliver Cromwell's campaigns.",
+  "source_title": "By hook or by crook",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0022",
+  "type": "fact",
+  "text": "Originating from a folk cure, Streptomyces sp. 'myrophorea' can grow at a high pH of 10.5 and survive relatively high levels of radioactivity.",
+  "source_title": "Streptomyces sp. 'myrophorea'",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0023",
+  "type": "fact",
+  "text": "A small number of pneumatic transportation systems were built to move larger cargo in direct competition with train and subway systems.",
+  "source_title": "Pneumatic tube",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0024",
+  "type": "fact",
+  "text": "Mark Twain popularized the phrase \"Lies, damned lies, and statistics\" in the United States, attributing it to Benjamin Disraeli despite it appearing in none of Disraeli's works.",
+  "source_title": "Lies, damned lies, and statistics",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0025",
+  "type": "fact",
+  "text": "Discovered in 2000, Jupiter's moon Megaclite orbits in a retrograde direction 23.5 million km away, featuring a surface that is dark and lightred.",
+  "source_title": "Megaclite",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0026",
+  "type": "fact",
+  "text": "In 2018, the Kentucky Farm Bureau bought naming rights to a university baseball park and donated them to the Kentucky Department of Agriculture, which named it Kentucky Proud Park.",
+  "source_title": "Naming rights",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0028",
+  "type": "fact",
+  "text": "Cantharellula umbonata, also known as the humpback, is an edible fungus with a gray cap, white spore print, and whitish flesh that may stain reddish.",
+  "source_title": "Cantharellula umbonata",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0029",
+  "type": "fact",
+  "text": "Saturn's moon Gerd is named after Gerðr, a jötunn from Norse mythology who is married to Freyr and personifies fertile soil.",
+  "source_title": "Gerd (moon)",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0030",
+  "type": "fact",
+  "text": "In rope-burning mathematical puzzles, where fuses or ropes are lit to measure non-unit amounts of time, the time amounts that can be measured are defined as fusible numbers.",
+  "source_title": "Rope-burning puzzle",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0031",
+  "type": "fact",
+  "text": "Although it has no current commercial uses, neptunium serves as a precursor to form plutonium-238, which generates electricity for spacecraft in radioisotope thermal generators.",
+  "source_title": "Neptunium",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0032",
+  "type": "fact",
+  "text": "Epicuticular wax covers outer plant surfaces to decrease moisture loss, reflect ultraviolet light, and create a self-cleaning, anti-climb barrier.",
+  "source_title": "Epicuticular wax",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0034",
+  "type": "fact",
+  "text": "Bug compatibility occurs when a new system deliberately replicates the bugs and unintended behaviors of an older system to ensure existing client programs continue to function.",
+  "source_title": "Bug compatibility",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0035",
+  "type": "fact",
+  "text": "Operational in 1942, the 100-ton electro-mechanical Rockefeller Differential Analyzer computer used 2,000 vacuum tubes, 150 motors, several thousand relays, and 200 miles of wire.",
+  "source_title": "Rockefeller Differential Analyzer",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0036",
+  "type": "fact",
+  "text": "A numerical semigroup is a set of all nonnegative integers except a finite number of them, using integer addition as its binary operation, and it must always contain the integer 0.",
+  "source_title": "Numerical semigroup",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0037",
+  "type": "fact",
+  "text": "The 1413 portolan chart by Mecia de Viladestes depicted Great Britain without the distortion of Scotland found in later maps after Ptolemy's Geography became available in Latin.",
+  "source_title": "Mecia de Viladestes",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0039",
+  "type": "fact",
+  "text": "Kaprekar's routine demonstrates that any base-10 four-digit number with at least two distinct digits will reach the constant 6174 within seven iterations.",
+  "source_title": "Kaprekar's routine",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0040",
+  "type": "fact",
+  "text": "The IPv6 protocol does not use header checksums because its designers determined that link layer and upper-layer checksums were sufficient, freeing routers from recomputing them at every hop.",
+  "source_title": "Internet checksum",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0041",
+  "type": "fact",
+  "text": "The reference to Latin in Pig Latin is a deliberate misnomer. Pig Latin is simply a form of argot or jargon that is entirely unrelated to the Latin language.",
+  "source_title": "Pig Latin",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0042",
+  "type": "fact",
+  "text": "The digital root of a natural number is obtained by iteratively summing its digits until a single digit remains. In base 10, the number 12345 yields a digital root of 6.",
+  "source_title": "Digital root",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0043",
+  "type": "fact",
+  "text": "Discovered from Voyager 1 images in 1980, Saturn's moon Prometheus is an extremely elongated, highly porous icy body measuring roughly 137 by 81 by 56 kilometers.",
+  "source_title": "Prometheus (moon)",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0044",
+  "type": "fact",
+  "text": "Launched in 1997, NASA's Advanced Composition Explorer operates in a non-Keplerian Lissajous orbit near the L1 Lagrange point, about 1,500,000 kilometers from Earth.",
+  "source_title": "Advanced Composition Explorer",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0045",
+  "type": "fact",
+  "text": "The solar core contains 34% of the Sun's mass while occupying just 3% of its volume, generating 99% of the Sun's fusion power.",
+  "source_title": "Solar core",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0047",
+  "type": "fact",
+  "text": "In probability theory, the M/G/k queue model features Markovian arrivals and k servers, but most of its performance metrics remain unsolved open problems.",
+  "source_title": "M/G/k queue",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0048",
+  "type": "fact",
+  "text": "Cattle raised for Fin Gras du Mézenc are fed hay from specific mountain flora including Meum, known locally as cistre, which gives the meat its distinct aroma.",
+  "source_title": "Fin gras du Mézenc",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0049",
+  "type": "fact",
+  "text": "All isotopes of promethium are radioactive, and only about 500–600 grams occur naturally in the Earth's crust at any given time.",
+  "source_title": "Promethium",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0050",
+  "type": "fact",
+  "text": "The term 'sans-serif' comes from the French word 'sans' meaning 'without' and 'serif', possibly from the Dutch word 'schreef' meaning 'line' or pen-stroke.",
+  "source_title": "Sans-serif",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0052",
+  "type": "fact",
+  "text": "The Lorsch Bee Blessing is a 10th-century Christian beekeeping prayer in Old High German, likely added to a manuscript margin to be removed and used as an apiary amulet.",
+  "source_title": "Lorsch Bee Blessing",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0053",
+  "type": "fact",
+  "text": "When navigating with a radio beacon, an azimuth line of position drawn on a Littrow map projection corresponds exactly to the isoazimuth, which is then crossed with a Sumner line to estimate position.",
+  "source_title": "Isoazimuth",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0054",
+  "type": "fact",
+  "text": "Many proteins important in human biology, including cell cycle proteins, signaling proteins, and protein-processing enzymes, were first discovered by studying their homologs in baker's yeast.",
+  "source_title": "Saccharomyces cerevisiae",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0055",
+  "type": "fact",
+  "text": "In October 2017, astronomers announced a ring system around Haumea, making it the first trans-Neptunian object and the first dwarf planet known to have rings.",
+  "source_title": "Haumea",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0056",
+  "type": "fact",
+  "text": "The West Siberian Glacial Lake formed 80,000 years ago and covered more than 750,000 km2, which is more than twice the size of the present-day Caspian Sea.",
+  "source_title": "West Siberian Glacial Lake",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0058",
+  "type": "fact",
+  "text": "The 1952 IBM 701 had six front-panel sense switches and four lights that could be tested or toggled by software to change a running program's behavior.",
+  "source_title": "Sense switch",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0059",
+  "type": "fact",
+  "text": "Hellenistic astronomers used equatorial rings to time equinoxes by their shadow, though Ptolemy noted a shifted ring in Alexandria showed the equinox twice in one day.",
+  "source_title": "Equatorial ring",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0060",
+  "type": "fact",
+  "text": "The barīd, the state-run courier service of the Umayyad and Abbasid Caliphates, delivered official mail and also functioned as a domestic intelligence agency.",
+  "source_title": "Barid",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0062",
+  "type": "fact",
+  "text": "Astatine is the rarest naturally occurring element in Earth's crust, and any macroscopic specimen would be immediately vaporized by the heat of its own radioactivity.",
+  "source_title": "Astatine",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0064",
+  "type": "fact",
+  "text": "Reflection works on many electromagnetic waves besides visible light. Even hard X-rays and gamma rays can be reflected at shallow angles with special 'grazing' mirrors.",
+  "source_title": "Reflection (physics)",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0065",
+  "type": "fact",
+  "text": "Bappir was a Sumerian twice-baked barley bread primarily used in ancient Mesopotamian beer brewing. Its long storage qualities also made it a good emergency ration.",
+  "source_title": "Bappir",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0066",
+  "type": "fact",
+  "text": "Wild grains were collected and eaten from at least 104,000 years ago, though the development of agriculture did not happen until about 12,000 years ago.",
+  "source_title": "History of agriculture",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0067",
+  "type": "fact",
+  "text": "In 1840, Franz Unger hypothesized that Klagenfurt's dragon sculpture, the Lindwurmbrunnen, was inspired by the skull of an extinct woolly rhinoceros unearthed in a gravel pit in 1335.",
+  "source_title": "Lindwurmbrunnen",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0069",
+  "type": "fact",
+  "text": "Because lattice energy cannot be measured directly, it is usually deduced from experimental data via the Born–Haber cycle.",
+  "source_title": "Lattice energy",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0070",
+  "type": "fact",
+  "text": "In a sea ice pressure ridge, the part that rises above the water surface is known as the sail, while the portion below water is called the keel.",
+  "source_title": "Pressure ridge (ice)",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "2026-12-31-0071",
+  "type": "fact",
+  "text": "During the 19th century, crossing sweepers worked as an informal urban occupation, clearing dirt from the paths of pedestrians crossing city streets in exchange for a gratuity.",
+  "source_title": "Crossing sweeper",
+  "date": "2027-01-02"
  }
 ]

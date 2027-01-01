@@ -1,90 +1,5 @@
 [
  {
-  "id": "2026-12-30-0019",
-  "type": "fact_or_false",
-  "category": "Science",
-  "quip": "Deception is a valid tactical survival strategy.",
-  "source_title": "Hornet moth",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1394019234",
-  "claim": "The hornet moth delivers a sting just like a hornet does.",
-  "answer": false,
-  "explanation": "The hornet moth mimics a hornet to make itself unappealing to predators, but it does not sting.",
-  "verified": {
-   "at": "2026-12-30T15:42:25.147Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-30-0022",
-  "type": "fact_or_false",
-  "category": "Word Origins",
-  "quip": "Clear communication prevents disastrous tactical misunderstandings.",
-  "source_title": "OK",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390138973",
-  "claim": "The word OK has been described as the most spoken or written word on the planet.",
-  "answer": true,
-  "explanation": "OK has been described as the most frequently spoken or written word on the planet, originating from an abbreviation fad in the 1830s.",
-  "verified": {
-   "at": "2026-12-30T15:43:06.649Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-30-0033",
-  "type": "fact_or_false",
-  "category": "Math",
-  "quip": "I prefer my numbers factored and my rows straight.",
-  "source_title": "Multiplicative partition",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384656080",
-  "claim": "The term 'multiplicative partition' was introduced in 1983.",
-  "answer": true,
-  "explanation": "Although studied since at least 1923, the name 'multiplicative partition' appears to have been introduced by Hughes & Shallit in 1983.",
-  "verified": {
-   "at": "2026-12-30T21:49:51.874Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-30-0040",
-  "type": "fact_or_false",
-  "category": "Farming",
-  "quip": "Microbes hoarding nitrogen is just poor farm management. I would evict them.",
-  "source_title": "Immobilization (soil science)",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1368843470",
-  "claim": "Soil microbes can lock up inorganic nitrogen, making it unavailable to plants.",
-  "answer": true,
-  "explanation": "In immobilization, bacteria consume inorganic nitrogen to form amino acids and biological macromolecules, making it unavailable for plant uptake.",
-  "verified": {
-   "at": "2026-12-30T21:57:13.463Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-30-0043",
-  "type": "fact_or_false",
-  "category": "Space",
-  "quip": "Following behind is a solid tactical position. You let Tethys take the hits.",
-  "source_title": "Calypso (moon)",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383300297",
-  "claim": "Saturn's moon Calypso orbits 60 degrees ahead of Tethys.",
-  "answer": false,
-  "explanation": "Calypso resides in Tethys's trailing Lagrangian point (L5), 60 degrees behind Tethys, while Telesto is in the leading point.",
-  "verified": {
-   "at": "2026-12-30T21:57:54.377Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
   "id": "2026-12-30-0050",
   "type": "fact_or_false",
   "category": "Science",
@@ -153,42 +68,6 @@
   "seed": false
  },
  {
-  "id": "2026-12-31-0011",
-  "type": "fact",
-  "category": "Science",
-  "quip": "Even a wave cannot afford to lose its alignment.",
-  "source_title": "Shrira–Pesenson equation",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392375710",
-  "short": "A slightly bent solitary wave can develop a shock wave along its front.",
-  "full": "The Shrira–Pesenson equation describes how a ridge-like solitary wave, called a soliton, can develop a shock wave propagating along its front even if it is only slightly bent.",
-  "question": "What can a slightly bent solitary wave develop along its front?",
-  "recall_answer": "A shock wave",
-  "verified": {
-   "at": "2026-12-31T15:38:42.625Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0012",
-  "type": "fact",
-  "category": "Tech",
-  "quip": "A rare design, like a well-organized root cellar.",
-  "source_title": "Transporter bridge",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384949640",
-  "short": "Fewer than two dozen transporter bridges were built, and only twelve remain.",
-  "full": "A transporter bridge carries a roadway segment across a river in a slung gondola so ships can pass. Fewer than two dozen were built, and just twelve continue to be used today.",
-  "question": "How many transporter bridges continue to be used today?",
-  "recall_answer": "Twelve",
-  "verified": {
-   "at": "2026-12-31T15:38:42.625Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
   "id": "2026-12-31-0013",
   "type": "fact_or_false",
   "category": "Math",
@@ -200,60 +79,6 @@
   "explanation": "The passage states that the fractal dimension of Apollonian sphere packing is approximately 2.473946 (±1 in the last digit).",
   "verified": {
    "at": "2026-12-31T15:38:42.625Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0014",
-  "type": "fact",
-  "category": "Farming",
-  "quip": "Wasting most of your soil nutrients is unacceptable.",
-  "source_title": "Phosphate rich organic manure",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1337743113",
-  "short": "Plants use only about 30% of the phosphorus from common chemical fertilizers.",
-  "full": "When diammonium or single super phosphate is applied to soil, plants use only about 30% of the phosphorus. The rest converts into forms crops cannot use, known as the phosphate problem.",
-  "question": "About how much phosphorus from common fertilizers do plants actually use?",
-  "recall_answer": "About 30%",
-  "verified": {
-   "at": "2026-12-31T15:39:23.904Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0015",
-  "type": "fact",
-  "category": "Space",
-  "quip": "A thousand tiny flares a second. My furnace does better.",
-  "source_title": "Nanoflare",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1370155104",
-  "short": "Up to 1000 nanoflares per second may occur in a large active region of the Sun.",
-  "full": "In a large active region of the Sun, 1000 nanoflares per second should occur to heat it, and the full life-cycle of a nanoflare was first observed in 2020.",
-  "question": "When was the full life-cycle of a nanoflare first observed?",
-  "recall_answer": "2020.",
-  "verified": {
-   "at": "2026-12-31T15:41:10.910Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0016",
-  "type": "fact",
-  "category": "Space",
-  "quip": "One kilometer wide. My root cellar is nearly as impressive.",
-  "source_title": "Jupiter LII",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382214637",
-  "short": "Jupiter LII is a moon with an estimated diameter of about 1 kilometer.",
-  "full": "Discovered in 2010, Jupiter LII is about 1 kilometer wide and was labeled the smallest known moon in the Solar System discovered from Earth.",
-  "question": "What is the estimated diameter of the moon Jupiter LII?",
-  "recall_answer": "About 1 kilometer.",
-  "verified": {
-   "at": "2026-12-31T15:41:10.910Z",
    "generator": "gemini/gemini-4-hydrogen",
    "verifier": "groq/openai/gpt-oss-120b"
   },
@@ -277,168 +102,6 @@
   "seed": false
  },
  {
-  "id": "2026-12-31-0018",
-  "type": "fact",
-  "category": "Tech",
-  "quip": "A trained eye and a sharp nose spot trouble long before machines detect it.",
-  "source_title": "Visual inspection",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1355004219",
-  "short": "Visual inspection of facility equipment uses raw human senses or basic tools.",
-  "full": "Visual inspection in facility maintenance relies on basic human senses like vision, hearing, touch, and smell, alongside non-specialized inspection equipment.",
-  "question": "Which basic inspection method relies directly on raw human senses?",
-  "recall_answer": "Visual inspection",
-  "verified": {
-   "at": "2026-12-31T15:51:12.226Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0019",
-  "type": "fact",
-  "category": "Word Origins",
-  "quip": "Precision in language prevents total collapse in the field.",
-  "source_title": "V2 word order",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390141795",
-  "short": "In standard German, verbs move to the final position after a complementizer.",
-  "full": "While English places finite verbs elsewhere, languages like German, Dutch, and Afrikaans revert to verb-final word order in embedded clauses following a complementizer.",
-  "question": "What word order do German and Dutch revert to after a complementizer?",
-  "recall_answer": "Verb final (VF) word order",
-  "verified": {
-   "at": "2026-12-31T15:51:12.226Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0020",
-  "type": "fact",
-  "category": "Math",
-  "quip": "Efficiency requires evaluating the past and the future systematically.",
-  "source_title": "Forward–backward algorithm",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1375250642",
-  "short": "The forward–backward algorithm performs smoothing on hidden Markov models.",
-  "full": "The forward–backward algorithm computes posterior marginals of hidden state variables in two passes—one moving forward in time and one moving backward—a task known as smoothing.",
-  "question": "What is the two-pass inference task in hidden Markov models called?",
-  "recall_answer": "Smoothing",
-  "verified": {
-   "at": "2026-12-31T15:51:12.226Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0021",
-  "type": "fact",
-  "category": "Word Origins",
-  "quip": "Resourcefulness with basic tools will see you through any crop harvest.",
-  "source_title": "By hook or by crook",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1374633249",
-  "short": "The phrase by hook or by crook was first written in 1380 by John Wycliffe.",
-  "full": "The phrase by hook or by crook appeared in print as early as 1380 in the Middle English Controversial Tracts of John Wycliffe, over 260 years before Oliver Cromwell's campaigns.",
-  "question": "In whose 1380 tracts was the phrase by hook or by crook first recorded?",
-  "recall_answer": "John Wycliffe",
-  "verified": {
-   "at": "2026-12-31T15:51:53.340Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0022",
-  "type": "fact",
-  "category": "Science",
-  "quip": "Adapting to extreme environments is essential for survival.",
-  "source_title": "Streptomyces sp. 'myrophorea'",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1375797201",
-  "short": "Streptomyces sp. 'myrophorea' tolerates high radioactivity and a pH of 10.5.",
-  "full": "Originating from a folk cure, Streptomyces sp. 'myrophorea' can grow at a high pH of 10.5 and survive relatively high levels of radioactivity.",
-  "question": "Which bacteria species can grow at a pH of 10.5 and withstand radioactivity?",
-  "recall_answer": "Streptomyces sp. 'myrophorea'",
-  "verified": {
-   "at": "2026-12-31T15:53:47.934Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0023",
-  "type": "fact",
-  "category": "Tech",
-  "quip": "Pneumatic force is an underutilized method of efficient delivery.",
-  "source_title": "Pneumatic tube",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393198651",
-  "short": "Some pneumatic tube systems were built for large cargo to rival subways.",
-  "full": "A small number of pneumatic transportation systems were built to move larger cargo in direct competition with train and subway systems.",
-  "question": "What transportation systems were built for large cargo to rival subways?",
-  "recall_answer": "Pneumatic tube systems",
-  "verified": {
-   "at": "2026-12-31T15:53:47.934Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0024",
-  "type": "fact",
-  "category": "Word Origins",
-  "quip": "Verify every source before relying on it in the field.",
-  "source_title": "Lies, damned lies, and statistics",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392636632",
-  "short": "Mark Twain attributed \"Lies, damned lies, and statistics\" to Disraeli.",
-  "full": "Mark Twain popularized the phrase \"Lies, damned lies, and statistics\" in the United States, attributing it to Benjamin Disraeli despite it appearing in none of Disraeli's works.",
-  "question": "Who did Mark Twain credit for the phrase \"Lies, damned lies, and statistics\"?",
-  "recall_answer": "Benjamin Disraeli",
-  "verified": {
-   "at": "2026-12-31T15:54:29.864Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0025",
-  "type": "fact",
-  "category": "Space",
-  "quip": "Retrograde orbits are unpredictable. Always remain vigilant.",
-  "source_title": "Megaclite",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1374464607",
-  "short": "Jupiter's moon Megaclite has a dark and lightred surface.",
-  "full": "Discovered in 2000, Jupiter's moon Megaclite orbits in a retrograde direction 23.5 million km away, featuring a surface that is dark and lightred.",
-  "question": "What color is the surface of Jupiter's moon Megaclite described as?",
-  "recall_answer": "Dark and lightred",
-  "verified": {
-   "at": "2026-12-31T15:54:29.864Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0026",
-  "type": "fact",
-  "category": "Farming",
-  "quip": "Generosity among agricultural operations strengthens the community.",
-  "source_title": "Naming rights",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393468873",
-  "short": "Kentucky Proud Park got its name when a farm bureau donated naming rights.",
-  "full": "In 2018, the Kentucky Farm Bureau bought naming rights to a university baseball park and donated them to the Kentucky Department of Agriculture, which named it Kentucky Proud Park.",
-  "question": "What venue was named after the Kentucky Department of Agriculture's brand?",
-  "recall_answer": "Kentucky Proud Park",
-  "verified": {
-   "at": "2026-12-31T15:54:29.864Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
   "id": "2026-12-31-0027",
   "type": "fact_or_false",
   "category": "History",
@@ -450,96 +113,6 @@
   "explanation": "The passage confirms that The Beatles appeared on the balcony of Adelaide Town Hall during their Australian tour in June 1964.",
   "verified": {
    "at": "2026-12-31T15:55:17.161Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0028",
-  "type": "fact",
-  "category": "Science",
-  "quip": "Foraging requires precise identification. Mistakes in the wild are costly.",
-  "source_title": "Cantharellula umbonata",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1362798946",
-  "short": "The mushroom Cantharellula umbonata has whitish flesh that may stain reddish.",
-  "full": "Cantharellula umbonata, also known as the humpback, is an edible fungus with a gray cap, white spore print, and whitish flesh that may stain reddish.",
-  "question": "What common name is given to the fungus Cantharellula umbonata?",
-  "recall_answer": "The humpback",
-  "verified": {
-   "at": "2026-12-31T15:55:17.162Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0029",
-  "type": "fact",
-  "category": "Space",
-  "quip": "Fertile soil is respected even in the cold reaches of space.",
-  "source_title": "Gerd (moon)",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1337368109",
-  "short": "Saturn's moon Gerd is named after a Norse mythological jötunn of fertile soil.",
-  "full": "Saturn's moon Gerd is named after Gerðr, a jötunn from Norse mythology who is married to Freyr and personifies fertile soil.",
-  "question": "Which Saturn moon is named after the Norse personification of fertile soil?",
-  "recall_answer": "Gerd",
-  "verified": {
-   "at": "2026-12-31T15:55:59.089Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0030",
-  "type": "fact",
-  "category": "Math",
-  "quip": "Calculating precise time without a clock is a critical survival skill.",
-  "source_title": "Rope-burning puzzle",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1387920407",
-  "short": "Time amounts measured in rope-burning puzzles are called fusible numbers.",
-  "full": "In rope-burning mathematical puzzles, where fuses or ropes are lit to measure non-unit amounts of time, the time amounts that can be measured are defined as fusible numbers.",
-  "question": "What term defines amounts of time measured in rope-burning puzzles?",
-  "recall_answer": "Fusible numbers",
-  "verified": {
-   "at": "2026-12-31T15:55:59.089Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0031",
-  "type": "fact",
-  "category": "Space",
-  "quip": "Powering deep space gear requires precise radioisotopes.",
-  "source_title": "Neptunium",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383623002",
-  "short": "Neptunium is used as a precursor for plutonium-238 to power spacecraft.",
-  "full": "Although it has no current commercial uses, neptunium serves as a precursor to form plutonium-238, which generates electricity for spacecraft in radioisotope thermal generators.",
-  "question": "What element is used as a precursor to form plutonium-238 for spacecraft?",
-  "recall_answer": "Neptunium",
-  "verified": {
-   "at": "2026-12-31T15:58:43.623Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0032",
-  "type": "fact",
-  "category": "Farming",
-  "quip": "A proper defensive perimeter keeps unwanted pests off my crops.",
-  "source_title": "Epicuticular wax",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1371363953",
-  "short": "Epicuticular wax creates an anti-climb surface on plant leaves and fruits.",
-  "full": "Epicuticular wax covers outer plant surfaces to decrease moisture loss, reflect ultraviolet light, and create a self-cleaning, anti-climb barrier.",
-  "question": "What plant coating forms an anti-climb surface on leaves and fruits?",
-  "recall_answer": "Epicuticular wax",
-  "verified": {
-   "at": "2026-12-31T15:59:25.487Z",
    "generator": "gemini/gemini-3.6-flash",
    "verifier": "groq/openai/gpt-oss-120b"
   },
@@ -563,78 +136,6 @@
   "seed": false
  },
  {
-  "id": "2026-12-31-0034",
-  "type": "fact",
-  "category": "Tech",
-  "quip": "Preserving flaws on purpose is bad strategy. Root out every bug.",
-  "source_title": "Bug compatibility",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379095635",
-  "short": "Bug compatibility means software intentionally replicates older system bugs.",
-  "full": "Bug compatibility occurs when a new system deliberately replicates the bugs and unintended behaviors of an older system to ensure existing client programs continue to function.",
-  "question": "What term describes software deliberately recreating bugs from older versions?",
-  "recall_answer": "Bug compatibility",
-  "verified": {
-   "at": "2026-12-31T16:00:35.414Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0035",
-  "type": "fact",
-  "category": "Tech",
-  "quip": "Coiling two hundred miles of wire requires discipline and patience.",
-  "source_title": "Rockefeller Differential Analyzer",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1381359858",
-  "short": "The 100-ton Rockefeller Differential Analyzer computer used 200 miles of wire.",
-  "full": "Operational in 1942, the 100-ton electro-mechanical Rockefeller Differential Analyzer computer used 2,000 vacuum tubes, 150 motors, several thousand relays, and 200 miles of wire.",
-  "question": "How many miles of wire were used in the Rockefeller Differential Analyzer?",
-  "recall_answer": "200 miles",
-  "verified": {
-   "at": "2026-12-31T16:01:17.022Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0036",
-  "type": "fact",
-  "category": "Math",
-  "quip": "Zero is the baseline of inventory. Always account for every unit.",
-  "source_title": "Numerical semigroup",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1385603869",
-  "short": "A numerical semigroup contains all nonnegative integers except a finite number.",
-  "full": "A numerical semigroup is a set of all nonnegative integers except a finite number of them, using integer addition as its binary operation, and it must always contain the integer 0.",
-  "question": "Which integer must always be an element of a numerical semigroup?",
-  "recall_answer": "0",
-  "verified": {
-   "at": "2026-12-31T16:01:17.022Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0037",
-  "type": "fact",
-  "category": "History",
-  "quip": "Accurate maps are essential for perimeter reconnaissance.",
-  "source_title": "Mecia de Viladestes",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392050319",
-  "short": "A 1413 map depicted Great Britain without the typical distortion of Scotland.",
-  "full": "The 1413 portolan chart by Mecia de Viladestes depicted Great Britain without the distortion of Scotland found in later maps after Ptolemy's Geography became available in Latin.",
-  "question": "Who created a 1413 map showing Great Britain without a distorted Scotland?",
-  "recall_answer": "Mecia de Viladestes",
-  "verified": {
-   "at": "2026-12-31T16:02:33.003Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
   "id": "2026-12-31-0038",
   "type": "fact_or_false",
   "category": "Science",
@@ -646,132 +147,6 @@
   "explanation": "Michael Faraday is generally credited with the discovery of electromagnetic induction in 1831.",
   "verified": {
    "at": "2026-12-31T16:02:33.003Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0039",
-  "type": "fact",
-  "category": "Math",
-  "quip": "Mathematical certainty is as comforting as a well-stored beet harvest.",
-  "source_title": "Kaprekar's routine",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393895852",
-  "short": "Any base-10 four-digit number with two distinct digits hits 6174 in 7 steps.",
-  "full": "Kaprekar's routine demonstrates that any base-10 four-digit number with at least two distinct digits will reach the constant 6174 within seven iterations.",
-  "question": "What constant does Kaprekar's routine reach within seven iterations?",
-  "recall_answer": "6174",
-  "verified": {
-   "at": "2026-12-31T16:02:33.003Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0040",
-  "type": "fact",
-  "category": "Tech",
-  "quip": "Eliminating redundant operations saves vital computing energy.",
-  "source_title": "Internet checksum",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1358260185",
-  "short": "The IPv6 protocol completely omits header checksums to reduce router workload.",
-  "full": "The IPv6 protocol does not use header checksums because its designers determined that link layer and upper-layer checksums were sufficient, freeing routers from recomputing them at every hop.",
-  "question": "Which internet protocol version does not use header checksums?",
-  "recall_answer": "IPv6",
-  "verified": {
-   "at": "2026-12-31T16:03:14.670Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0041",
-  "type": "fact",
-  "category": "Word Origins",
-  "quip": "A secret language is useless if you talk too loud.",
-  "source_title": "Pig Latin",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1394232380",
-  "short": "Pig Latin is unrelated to Latin; its name relies on English connotations.",
-  "full": "The reference to Latin in Pig Latin is a deliberate misnomer. Pig Latin is simply a form of argot or jargon that is entirely unrelated to the Latin language.",
-  "question": "Which language is Pig Latin entirely unrelated to despite its name?",
-  "recall_answer": "Latin",
-  "verified": {
-   "at": "2026-12-31T16:03:57.327Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0042",
-  "type": "fact",
-  "category": "Math",
-  "quip": "Calculations must be precise down to the final digit.",
-  "source_title": "Digital root",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384679138",
-  "short": "The digital root of 12345 in base 10 is 6.",
-  "full": "The digital root of a natural number is obtained by iteratively summing its digits until a single digit remains. In base 10, the number 12345 yields a digital root of 6.",
-  "question": "What is the digital root of the number 12345 in base 10?",
-  "recall_answer": "6",
-  "verified": {
-   "at": "2026-12-31T16:03:57.327Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0043",
-  "type": "fact",
-  "category": "Space",
-  "quip": "Irregular celestial bodies present unusual tactical challenges.",
-  "source_title": "Prometheus (moon)",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1381961719",
-  "short": "Prometheus is an elongated, porous icy moon of Saturn discovered in 1980.",
-  "full": "Discovered from Voyager 1 images in 1980, Saturn's moon Prometheus is an extremely elongated, highly porous icy body measuring roughly 137 by 81 by 56 kilometers.",
-  "question": "Which probe's images led to the discovery of Saturn's moon Prometheus in 1980?",
-  "recall_answer": "Voyager 1",
-  "verified": {
-   "at": "2026-12-31T16:04:42.993Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0044",
-  "type": "fact",
-  "category": "Space",
-  "quip": "Early warning systems are essential, whether for solar storms or crop frost.",
-  "source_title": "Advanced Composition Explorer",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390407854",
-  "short": "The ACE spacecraft orbits the Sun-Earth L1 Lagrange point 1,500,000 km away.",
-  "full": "Launched in 1997, NASA's Advanced Composition Explorer operates in a non-Keplerian Lissajous orbit near the L1 Lagrange point, about 1,500,000 kilometers from Earth.",
-  "question": "At what distance from Earth is the L1 Lagrange point where ACE orbits?",
-  "recall_answer": "1,500,000 km",
-  "verified": {
-   "at": "2026-12-31T16:04:42.993Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0045",
-  "type": "fact",
-  "category": "Space",
-  "quip": "Maximum density efficiency. I respect that.",
-  "source_title": "Solar core",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390252432",
-  "short": "The solar core makes up 34% of the Sun's mass but only 3% of its volume.",
-  "full": "The solar core contains 34% of the Sun's mass while occupying just 3% of its volume, generating 99% of the Sun's fusion power.",
-  "question": "What percentage of the Sun's volume is taken up by its solar core?",
-  "recall_answer": "3%",
-  "verified": {
-   "at": "2026-12-31T16:07:06.162Z",
    "generator": "gemini/gemini-3.6-flash",
    "verifier": "groq/openai/gpt-oss-120b"
   },
@@ -795,78 +170,6 @@
   "seed": false
  },
  {
-  "id": "2026-12-31-0047",
-  "type": "fact",
-  "category": "Math",
-  "quip": "Unsolved problems are simply tasks awaiting proper discipline.",
-  "source_title": "M/G/k queue",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1387866294",
-  "short": "Most performance metrics for an M/G/k queue remain an open mathematical problem.",
-  "full": "In probability theory, the M/G/k queue model features Markovian arrivals and k servers, but most of its performance metrics remain unsolved open problems.",
-  "question": "Which queueing model has performance metrics that remain mostly unsolved?",
-  "recall_answer": "M/G/k queue",
-  "verified": {
-   "at": "2026-12-31T16:07:06.162Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0048",
-  "type": "fact",
-  "category": "Farming",
-  "quip": "Feed selection determines final quality. My root crops follow identical logic.",
-  "source_title": "Fin gras du Mézenc",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1315897334",
-  "short": "Fin Gras du Mézenc beef gets its unique aroma from high-meadow Meum plants.",
-  "full": "Cattle raised for Fin Gras du Mézenc are fed hay from specific mountain flora including Meum, known locally as cistre, which gives the meat its distinct aroma.",
-  "question": "Which specific mountain plant gives Fin Gras du Mézenc meat its unique aroma?",
-  "recall_answer": "Meum",
-  "verified": {
-   "at": "2026-12-31T16:07:47.652Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0049",
-  "type": "fact",
-  "category": "Science",
-  "quip": "Rare, unstable, and dangerous. Much like an unguarded root cellar.",
-  "source_title": "Promethium",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393746615",
-  "short": "Only 500–600 grams of promethium exist naturally in Earth's crust at once.",
-  "full": "All isotopes of promethium are radioactive, and only about 500–600 grams occur naturally in the Earth's crust at any given time.",
-  "question": "How much promethium naturally exists in Earth's crust at any time?",
-  "recall_answer": "500–600 grams",
-  "verified": {
-   "at": "2026-12-31T21:33:48.954Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0050",
-  "type": "fact",
-  "category": "Word Origins",
-  "quip": "Stripping away unnecessary decoration. A sound philosophy for any bunker.",
-  "source_title": "Sans-serif",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390520576",
-  "short": "The word 'sans-serif' mixes French for 'without' and possibly Dutch for 'line'.",
-  "full": "The term 'sans-serif' comes from the French word 'sans' meaning 'without' and 'serif', possibly from the Dutch word 'schreef' meaning 'line' or pen-stroke.",
-  "question": "What does the French word 'sans' in 'sans-serif' mean?",
-  "recall_answer": "Without",
-  "verified": {
-   "at": "2026-12-31T21:33:48.955Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
   "id": "2026-12-31-0051",
   "type": "fact_or_false",
   "category": "Tech",
@@ -878,96 +181,6 @@
   "explanation": "Engineering design drawings are typically labelled entirely in uppercase, which is easier to distinguish individually when space requires very small lettering.",
   "verified": {
    "at": "2026-12-31T21:34:30.733Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0052",
-  "type": "fact",
-  "category": "Farming",
-  "quip": "Good bees need good security. An amulet is a reasonable start.",
-  "source_title": "Lorsch Bee Blessing",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388800178",
-  "short": "A 10th-century German beekeeping prayer was meant to be used as a hive amulet.",
-  "full": "The Lorsch Bee Blessing is a 10th-century Christian beekeeping prayer in Old High German, likely added to a manuscript margin to be removed and used as an apiary amulet.",
-  "question": "What was the 10th-century Lorsch Bee Blessing likely used as?",
-  "recall_answer": "An amulet in an apiary",
-  "verified": {
-   "at": "2026-12-31T21:34:30.734Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0053",
-  "type": "fact",
-  "category": "Math",
-  "quip": "A compass and a good map beat guessing every time.",
-  "source_title": "Isoazimuth",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389458708",
-  "short": "On the Littrow map projection, an azimuth line matches the isoazimuth exactly.",
-  "full": "When navigating with a radio beacon, an azimuth line of position drawn on a Littrow map projection corresponds exactly to the isoazimuth, which is then crossed with a Sumner line to estimate position.",
-  "question": "Which map projection has an exact match between azimuth lines and isoazimuths?",
-  "recall_answer": "The Littrow projection",
-  "verified": {
-   "at": "2026-12-31T21:35:23.861Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0054",
-  "type": "fact",
-  "category": "Science",
-  "quip": "Yeast does the heavy lifting in bread, brew, and biology.",
-  "source_title": "Saccharomyces cerevisiae",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384753745",
-  "short": "Many human cell cycle and signaling proteins were first discovered in yeast.",
-  "full": "Many proteins important in human biology, including cell cycle proteins, signaling proteins, and protein-processing enzymes, were first discovered by studying their homologs in baker's yeast.",
-  "question": "Where were many human cell cycle and signaling proteins first discovered?",
-  "recall_answer": "In baker's yeast (Saccharomyces cerevisiae)",
-  "verified": {
-   "at": "2026-12-31T21:36:05.310Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0055",
-  "type": "fact",
-  "category": "Space",
-  "quip": "Even a dwarf planet knows the value of a good perimeter.",
-  "source_title": "Haumea",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392709198",
-  "short": "Haumea was the first dwarf planet discovered to have a ring system.",
-  "full": "In October 2017, astronomers announced a ring system around Haumea, making it the first trans-Neptunian object and the first dwarf planet known to have rings.",
-  "question": "Which dwarf planet was the first discovered to have a ring system?",
-  "recall_answer": "Haumea",
-  "verified": {
-   "at": "2026-12-31T21:36:05.311Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0056",
-  "type": "fact",
-  "category": "Science",
-  "quip": "That is a lot of water. You would need a very large dike.",
-  "source_title": "West Siberian Glacial Lake",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390055811",
-  "short": "The West Siberian Glacial Lake covered more than 750,000 km2.",
-  "full": "The West Siberian Glacial Lake formed 80,000 years ago and covered more than 750,000 km2, which is more than twice the size of the present-day Caspian Sea.",
-  "question": "How large was the West Siberian Glacial Lake at its maximum extent?",
-  "recall_answer": "More than 750,000 km2",
-  "verified": {
-   "at": "2026-12-31T21:40:40.014Z",
    "generator": "gemini/gemini-4-hydrogen",
    "verifier": "groq/openai/gpt-oss-120b"
   },
@@ -991,60 +204,6 @@
   "seed": false
  },
  {
-  "id": "2026-12-31-0058",
-  "type": "fact",
-  "category": "Tech",
-  "quip": "Physical switches. You always know where you stand with a switch.",
-  "source_title": "Sense switch",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1338006621",
-  "short": "Early IBM computers had front-panel sense switches to alter running programs.",
-  "full": "The 1952 IBM 701 had six front-panel sense switches and four lights that could be tested or toggled by software to change a running program's behavior.",
-  "question": "What did operators use front-panel sense switches for on early computers?",
-  "recall_answer": "To set program options",
-  "verified": {
-   "at": "2026-12-31T21:40:40.014Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0059",
-  "type": "fact",
-  "category": "History",
-  "quip": "Precision matters. A shifted ring ruins the whole planting schedule.",
-  "source_title": "Equatorial ring",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1372871184",
-  "short": "An equatorial ring in Alexandria once showed the equinox twice in one day.",
-  "full": "Hellenistic astronomers used equatorial rings to time equinoxes by their shadow, though Ptolemy noted a shifted ring in Alexandria showed the equinox twice in one day.",
-  "question": "What did a shifted equatorial ring in Alexandria show?",
-  "recall_answer": "The equinox occurring twice on the same day",
-  "verified": {
-   "at": "2026-12-31T21:41:21.444Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0060",
-  "type": "fact",
-  "category": "History",
-  "quip": "Delivering mail and watching officials. Efficient.",
-  "source_title": "Barid",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1385876219",
-  "short": "The Umayyad and Abbasid postal service also acted as an intelligence agency.",
-  "full": "The barīd, the state-run courier service of the Umayyad and Abbasid Caliphates, delivered official mail and also functioned as a domestic intelligence agency.",
-  "question": "What dual role did the barīd serve in early Islamic states?",
-  "recall_answer": "Courier service and domestic intelligence agency",
-  "verified": {
-   "at": "2026-12-31T21:41:21.445Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
   "id": "2026-12-31-0061",
   "type": "fact_or_false",
   "category": "Farming",
@@ -1056,24 +215,6 @@
   "explanation": "The passage states that the Malines, along with the Jersey Giant, is among the heaviest of all chicken breeds.",
   "verified": {
    "at": "2026-12-31T21:42:04.214Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0062",
-  "type": "fact",
-  "category": "Science",
-  "quip": "Unstable and self-destructing. A terrible trait in a crop.",
-  "source_title": "Astatine",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1385522729",
-  "short": "A solid sample of astatine has never been seen because it vaporizes itself.",
-  "full": "Astatine is the rarest naturally occurring element in Earth's crust, and any macroscopic specimen would be immediately vaporized by the heat of its own radioactivity.",
-  "question": "Why has a solid sample of astatine never been seen?",
-  "recall_answer": "It would be vaporized by its own radioactivity",
-  "verified": {
-   "at": "2026-12-31T21:42:45.499Z",
    "generator": "gemini/gemini-4-hydrogen",
    "verifier": "groq/openai/gpt-oss-120b"
   },
@@ -1097,78 +238,6 @@
   "seed": false
  },
  {
-  "id": "2026-12-31-0064",
-  "type": "fact",
-  "category": "Science",
-  "quip": "I use grazing mirrors to keep an eye on the perimeter.",
-  "source_title": "Reflection (physics)",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1375853760",
-  "short": "Even hard X-rays and gamma rays can be reflected at shallow angles.",
-  "full": "Reflection works on many electromagnetic waves besides visible light. Even hard X-rays and gamma rays can be reflected at shallow angles with special 'grazing' mirrors.",
-  "question": "What kind of mirror can reflect hard X-rays and gamma rays?",
-  "recall_answer": "Special 'grazing' mirrors at shallow angles.",
-  "verified": {
-   "at": "2026-12-31T21:43:27.615Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0065",
-  "type": "fact",
-  "category": "History",
-  "quip": "Dual-purpose rations are the backbone of any solid cellar.",
-  "source_title": "Bappir",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1375921674",
-  "short": "Sumerian twice-baked barley bread called bappir was mainly used to brew beer.",
-  "full": "Bappir was a Sumerian twice-baked barley bread primarily used in ancient Mesopotamian beer brewing. Its long storage qualities also made it a good emergency ration.",
-  "question": "What was the ancient Sumerian bread bappir primarily used for?",
-  "recall_answer": "Brewing beer.",
-  "verified": {
-   "at": "2026-12-31T21:43:27.615Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0066",
-  "type": "fact",
-  "category": "Farming",
-  "quip": "Humans have been foraging for carbs longer than they care to admit.",
-  "source_title": "History of agriculture",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393776115",
-  "short": "Wild grains were collected and eaten from at least 104,000 years ago.",
-  "full": "Wild grains were collected and eaten from at least 104,000 years ago, though the development of agriculture did not happen until about 12,000 years ago.",
-  "question": "How long ago were wild grains first collected and eaten?",
-  "recall_answer": "At least 104,000 years ago.",
-  "verified": {
-   "at": "2026-12-31T21:44:08.866Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0067",
-  "type": "fact",
-  "category": "Science",
-  "quip": "Always inspect gravel pits for ancient megafauna. Basic farm preparedness.",
-  "source_title": "Lindwurmbrunnen",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384441377",
-  "short": "The Lindwurmbrunnen dragon sculpture was tied to a woolly rhinoceros skull.",
-  "full": "In 1840, Franz Unger hypothesized that Klagenfurt's dragon sculpture, the Lindwurmbrunnen, was inspired by the skull of an extinct woolly rhinoceros unearthed in a gravel pit in 1335.",
-  "question": "Which extinct animal's skull allegedly inspired the Lindwurmbrunnen dragon?",
-  "recall_answer": "Woolly rhinoceros",
-  "verified": {
-   "at": "2026-12-31T21:44:51.447Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
   "id": "2026-12-31-0068",
   "type": "fact_or_false",
   "category": "Tech",
@@ -1180,60 +249,6 @@
   "explanation": "In a key-agreement protocol, honest parties generate a key as a function of information provided by each honest party so that no party predetermines it.",
   "verified": {
    "at": "2026-12-31T21:44:51.447Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0069",
-  "type": "fact",
-  "category": "Science",
-  "quip": "Direct measurement is ideal, but proper deduction gets the job done.",
-  "source_title": "Lattice energy",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388429004",
-  "short": "Lattice energy is deduced via the Born–Haber cycle.",
-  "full": "Because lattice energy cannot be measured directly, it is usually deduced from experimental data via the Born–Haber cycle.",
-  "question": "What cycle is usually used to deduce lattice energy from experimental data?",
-  "recall_answer": "Born–Haber cycle",
-  "verified": {
-   "at": "2026-12-31T21:45:33.526Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0070",
-  "type": "fact",
-  "category": "Science",
-  "quip": "Most of the obstacle remains submerged. Keep your eyes open.",
-  "source_title": "Pressure ridge (ice)",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391403228",
-  "short": "Sea ice pressure ridges have a sail above water and a keel below.",
-  "full": "In a sea ice pressure ridge, the part that rises above the water surface is known as the sail, while the portion below water is called the keel.",
-  "question": "What is the part of a sea ice pressure ridge above the water called?",
-  "recall_answer": "The sail",
-  "verified": {
-   "at": "2026-12-31T21:45:33.526Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0071",
-  "type": "fact",
-  "category": "History",
-  "quip": "A clean walking route is a practical tactical advantage.",
-  "source_title": "Crossing sweeper",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393277692",
-  "short": "In the 19th century, crossing sweepers cleared street paths for gratuities.",
-  "full": "During the 19th century, crossing sweepers worked as an informal urban occupation, clearing dirt from the paths of pedestrians crossing city streets in exchange for a gratuity.",
-  "question": "What 19th-century street workers swept paths for pedestrians for tips?",
-  "recall_answer": "Crossing sweepers",
-  "verified": {
-   "at": "2026-12-31T21:46:16.216Z",
    "generator": "gemini/gemini-3.8-flash",
    "verifier": "groq/openai/gpt-oss-120b"
   },
@@ -1447,6 +462,255 @@
   "verified": {
    "at": "2026-12-31T21:54:42.175Z",
    "generator": "gemini/gemini-3.8-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-01-0001",
+  "type": "fact_or_false",
+  "category": "Science",
+  "quip": "Six claws per foot. Three would be a tactical disadvantage.",
+  "source_title": "Mesotardigrada",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1381827136",
+  "claim": "Thermozodium esakii reportedly has three claws of equal length at each foot.",
+  "answer": false,
+  "explanation": "The animal reportedly has six claws of equal length at each foot.",
+  "verified": {
+   "at": "2027-01-01T15:59:00.676Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-01-0002",
+  "type": "fact",
+  "category": "Farming",
+  "quip": "If you cannot tell your cows apart, your ledger is already compromised.",
+  "source_title": "Holstein Friesian",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393631909",
+  "short": "In the UK, Friesian and Holstein cattle are too similar to tell apart.",
+  "full": "In the United Kingdom, Friesian and Holstein breeds are considered separate, yet so similar that it is not possible to distinguish between them for statistical purposes.",
+  "question": "Why can't UK statistics distinguish Friesian and Holstein cattle?",
+  "recall_answer": "They are considered too similar",
+  "verified": {
+   "at": "2027-01-01T15:59:00.676Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-01-0003",
+  "type": "fact",
+  "category": "History",
+  "quip": "Water storage with stairs and a bull. Proper farm engineering.",
+  "source_title": "Stepwell",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393896149",
+  "short": "Some multi-storeyed stepwells used a bull-pulled wheel to lift water.",
+  "full": "In western India, some multi-storeyed stepwells can be accessed by a Persian wheel pulled by a bull to bring water up to the first or second floor.",
+  "question": "What animal pulled the Persian wheel in some multi-storeyed stepwells?",
+  "recall_answer": "A bull",
+  "verified": {
+   "at": "2027-01-01T15:59:41.402Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-01-0004",
+  "type": "fact",
+  "category": "History",
+  "quip": "Standardizing your script is the first step toward proper record-keeping.",
+  "source_title": "History of the Latin script",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393226886",
+  "short": "The Latin script combined two writing styles into lower- and uppercase letters.",
+  "full": "The Latin script, which originated in the 7th century BC in Italy, combined two styles—the minuscule and majuscule hands—into one script with alternate forms for lower- and uppercase letters.",
+  "question": "Which two writing styles were combined to form the Latin script?",
+  "recall_answer": "The minuscule and majuscule hands",
+  "verified": {
+   "at": "2027-01-01T16:05:49.450Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-01-0005",
+  "type": "fact",
+  "category": "Math",
+  "quip": "A mirror-image knot will not hold a tarp in a gale. I check both.",
+  "source_title": "Ambient isotopy",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1376192028",
+  "short": "In knot theory, two knots that are mirror images are generally not equivalent.",
+  "full": "In knot theory, one considers two knots the same if one can distort one into the other without breaking it, so two knots that are mirror images of each other are, in general, not equivalent.",
+  "question": "In knot theory, are two knots that are mirror images generally equivalent?",
+  "recall_answer": "No, they are in general not equivalent",
+  "verified": {
+   "at": "2027-01-01T16:05:49.450Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-01-0006",
+  "type": "fact",
+  "category": "Farming",
+  "quip": "Free heat from decomposition. Nature's root cellar.",
+  "source_title": "Hotbed",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1367001369",
+  "short": "Brush turkeys use hotbeds of decaying organic matter to incubate their eggs.",
+  "full": "A hotbed is an area of decaying organic matter warmer than its surroundings, and some egg-laying animals, such as the brush turkey, make or use hotbeds to incubate their eggs.",
+  "question": "How do brush turkeys use hotbeds of decaying organic matter?",
+  "recall_answer": "To incubate their eggs",
+  "verified": {
+   "at": "2027-01-01T16:05:49.450Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-01-0007",
+  "type": "fact",
+  "category": "Farming",
+  "quip": "Good draft cattle deserve royal patronage. And extra rations.",
+  "source_title": "Red Kandhari",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1286574247",
+  "short": "Red Kandhari cattle of India received royal patronage in 4 A.D.",
+  "full": "Red Kandhari, a breed of cattle native to India named for its deep red skin, received royal patronage from King Somadevaraya, who ruled over Kandhar in 4 A.D.",
+  "question": "In what year did King Somadevaraya give royal patronage to Red Kandhari cattle?",
+  "recall_answer": "4 A.D.",
+  "verified": {
+   "at": "2027-01-01T16:06:31.609Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-01-0008",
+  "type": "fact",
+  "category": "Word Origins",
+  "quip": "Order in the coop prevents chaos in the field.",
+  "source_title": "Pecking",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1380699712",
+  "short": "The phrase 'pecking order' was coined in 1921 from dominance in chickens.",
+  "full": "The phrase 'pecking order' was coined by Thorleif Schjelderup-Ebbe in 1921, in reference to the expression of dominance in chickens by behaviors including pecking.",
+  "question": "In what year was the phrase 'pecking order' coined?",
+  "recall_answer": "1921",
+  "verified": {
+   "at": "2027-01-01T16:06:31.609Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-01-0009",
+  "type": "fact",
+  "category": "Tech",
+  "quip": "The best projects happen after the regular chores are done.",
+  "source_title": "Moonlight Special Micromouse",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1394243416",
+  "short": "The 1978 Moonlight Special robot was named for being built after work hours.",
+  "full": "Moonlight Special Micromouse was an autonomous mobile robot developed in 1978 outside of regular work hours by Battelle engineers for the IEEE Spectrum Amazing Micro-Mouse Maze Contest.",
+  "question": "Why was the 1978 robot named Moonlight Special?",
+  "recall_answer": "It was developed outside of regular work hours",
+  "verified": {
+   "at": "2027-01-01T16:07:13.089Z",
+   "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-01-0010",
+  "type": "fact",
+  "category": "Word Origins",
+  "quip": "Reconstruction requires discipline and precise field observations.",
+  "source_title": "Comparative method",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392854201",
+  "short": "August Schleicher was the first to offer reconstructed proto-language forms.",
+  "full": "In 1861, August Schleicher became the first linguist to offer reconstructed forms from a proto-language in his Compendium der vergleichenden Grammatik der indogermanischen Sprachen.",
+  "question": "Who was the first linguist to offer reconstructed proto-language forms?",
+  "recall_answer": "August Schleicher",
+  "verified": {
+   "at": "2027-01-01T16:16:25.999Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-01-0011",
+  "type": "fact_or_false",
+  "category": "Tech",
+  "quip": "Hierarchy maintains order in high-heat operational environments.",
+  "source_title": "Glassblowing",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392935628",
+  "claim": "The head of a glassblowing workshop is called a gaffer.",
+  "answer": true,
+  "explanation": "The head of a glassblowing workshop is known as a gaffer.",
+  "verified": {
+   "at": "2027-01-01T16:16:25.999Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-01-0012",
+  "type": "fact",
+  "category": "Tech",
+  "quip": "Clear communication prevents errors during critical assignments.",
+  "source_title": "Text figures",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1375825568",
+  "short": "The Georgia typeface uses text figures with varying numeral heights by default.",
+  "full": "Unlike lining figures that match uppercase letter height, the typeface Georgia defaults to text figures, which feature numerals designed with varying heights to match running text.",
+  "question": "Which popular typeface uses varying-height text figures by default?",
+  "recall_answer": "Georgia",
+  "verified": {
+   "at": "2027-01-01T16:17:07.342Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-01-0013",
+  "type": "fact_or_false",
+  "category": "Tech",
+  "quip": "Knowing your exact coordinates indoors prevents wasted movement.",
+  "source_title": "Indoor positioning system",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391269021",
+  "claim": "An indoor positioning system cannot achieve position accuracy of 2 cm.",
+  "answer": false,
+  "explanation": "An indoor positioning system can achieve a position accuracy of 2 cm, matching RTK enabled GNSS receivers outdoors.",
+  "verified": {
+   "at": "2027-01-01T16:17:50.244Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-01-0014",
+  "type": "fact",
+  "category": "Science",
+  "quip": "Volcanoes generate far more debris than clean lava streams.",
+  "source_title": "Volcaniclastics",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1381099251",
+  "short": "Volcaniclastics may make up to one-third of all geologic record sedimentation.",
+  "full": "Geologic deposits formed from fragmented volcanic rock, known as volcaniclastics, account for more volume on many volcanoes than lava flows and may comprise up to a third of all sedimentation in the geologic record.",
+  "question": "What fraction of the geologic record's sedimentation may be volcaniclastics?",
+  "recall_answer": "As much as a third",
+  "verified": {
+   "at": "2027-01-01T16:18:31.154Z",
+   "generator": "gemini/gemini-3.6-flash",
    "verifier": "groq/openai/gpt-oss-120b"
   },
   "seed": false

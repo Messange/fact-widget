@@ -1,0 +1,1240 @@
+{
+ "date": "2027-01-02",
+ "version": 1,
+ "slots": [
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0047",
+    "type": "fact",
+    "category": "Math",
+    "quip": "Unsolved problems are simply tasks awaiting proper discipline.",
+    "source_title": "M/G/k queue",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1387866294",
+    "short": "Most performance metrics for an M/G/k queue remain an open mathematical problem.",
+    "full": "In probability theory, the M/G/k queue model features Markovian arrivals and k servers, but most of its performance metrics remain unsolved open problems.",
+    "verified": {
+     "at": "2026-12-31T16:07:06.162Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "claim",
+   "item": {
+    "id": "2026-12-30-0022",
+    "type": "fact_or_false",
+    "category": "Word Origins",
+    "quip": "Clear communication prevents disastrous tactical misunderstandings.",
+    "source_title": "OK",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390138973",
+    "claim": "The word OK has been described as the most spoken or written word on the planet.",
+    "answer": true,
+    "explanation": "OK has been described as the most frequently spoken or written word on the planet, originating from an abbreviation fad in the 1830s.",
+    "verified": {
+     "at": "2026-12-30T15:43:06.649Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "verdict",
+   "item": {
+    "id": "2026-12-30-0022",
+    "type": "fact_or_false",
+    "category": "Word Origins",
+    "quip": "Clear communication prevents disastrous tactical misunderstandings.",
+    "source_title": "OK",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390138973",
+    "claim": "The word OK has been described as the most spoken or written word on the planet.",
+    "answer": true,
+    "explanation": "OK has been described as the most frequently spoken or written word on the planet, originating from an abbreviation fad in the 1830s.",
+    "verified": {
+     "at": "2026-12-30T15:43:06.649Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0053",
+    "type": "fact",
+    "category": "Math",
+    "quip": "A compass and a good map beat guessing every time.",
+    "source_title": "Isoazimuth",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389458708",
+    "short": "On the Littrow map projection, an azimuth line matches the isoazimuth exactly.",
+    "full": "When navigating with a radio beacon, an azimuth line of position drawn on a Littrow map projection corresponds exactly to the isoazimuth, which is then crossed with a Sumner line to estimate position.",
+    "verified": {
+     "at": "2026-12-31T21:35:23.861Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0050",
+    "type": "fact",
+    "category": "Word Origins",
+    "quip": "Stripping away unnecessary decoration. A sound philosophy for any bunker.",
+    "source_title": "Sans-serif",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390520576",
+    "short": "The word 'sans-serif' mixes French for 'without' and possibly Dutch for 'line'.",
+    "full": "The term 'sans-serif' comes from the French word 'sans' meaning 'without' and 'serif', possibly from the Dutch word 'schreef' meaning 'line' or pen-stroke.",
+    "verified": {
+     "at": "2026-12-31T21:33:48.955Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0026",
+    "type": "fact",
+    "category": "Farming",
+    "quip": "Generosity among agricultural operations strengthens the community.",
+    "source_title": "Naming rights",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393468873",
+    "short": "Kentucky Proud Park got its name when a farm bureau donated naming rights.",
+    "full": "In 2018, the Kentucky Farm Bureau bought naming rights to a university baseball park and donated them to the Kentucky Department of Agriculture, which named it Kentucky Proud Park.",
+    "verified": {
+     "at": "2026-12-31T15:54:29.864Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0058",
+    "type": "fact",
+    "category": "Tech",
+    "quip": "Physical switches. You always know where you stand with a switch.",
+    "source_title": "Sense switch",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1338006621",
+    "short": "Early IBM computers had front-panel sense switches to alter running programs.",
+    "full": "The 1952 IBM 701 had six front-panel sense switches and four lights that could be tested or toggled by software to change a running program's behavior.",
+    "verified": {
+     "at": "2026-12-31T21:40:40.014Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0022",
+    "type": "fact",
+    "category": "Science",
+    "quip": "Adapting to extreme environments is essential for survival.",
+    "source_title": "Streptomyces sp. 'myrophorea'",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1375797201",
+    "short": "Streptomyces sp. 'myrophorea' tolerates high radioactivity and a pH of 10.5.",
+    "full": "Originating from a folk cure, Streptomyces sp. 'myrophorea' can grow at a high pH of 10.5 and survive relatively high levels of radioactivity.",
+    "verified": {
+     "at": "2026-12-31T15:53:47.934Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0036",
+    "type": "fact",
+    "category": "Math",
+    "quip": "Zero is the baseline of inventory. Always account for every unit.",
+    "source_title": "Numerical semigroup",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1385603869",
+    "short": "A numerical semigroup contains all nonnegative integers except a finite number.",
+    "full": "A numerical semigroup is a set of all nonnegative integers except a finite number of them, using integer addition as its binary operation, and it must always contain the integer 0.",
+    "verified": {
+     "at": "2026-12-31T16:01:17.022Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0018",
+    "type": "fact",
+    "category": "Tech",
+    "quip": "A trained eye and a sharp nose spot trouble long before machines detect it.",
+    "source_title": "Visual inspection",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1355004219",
+    "short": "Visual inspection of facility equipment uses raw human senses or basic tools.",
+    "full": "Visual inspection in facility maintenance relies on basic human senses like vision, hearing, touch, and smell, alongside non-specialized inspection equipment.",
+    "verified": {
+     "at": "2026-12-31T15:51:12.226Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0032",
+    "type": "fact",
+    "category": "Farming",
+    "quip": "A proper defensive perimeter keeps unwanted pests off my crops.",
+    "source_title": "Epicuticular wax",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1371363953",
+    "short": "Epicuticular wax creates an anti-climb surface on plant leaves and fruits.",
+    "full": "Epicuticular wax covers outer plant surfaces to decrease moisture loss, reflect ultraviolet light, and create a self-cleaning, anti-climb barrier.",
+    "verified": {
+     "at": "2026-12-31T15:59:25.487Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0015",
+    "type": "fact",
+    "category": "Space",
+    "quip": "A thousand tiny flares a second. My furnace does better.",
+    "source_title": "Nanoflare",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1370155104",
+    "short": "Up to 1000 nanoflares per second may occur in a large active region of the Sun.",
+    "full": "In a large active region of the Sun, 1000 nanoflares per second should occur to heat it, and the full life-cycle of a nanoflare was first observed in 2020.",
+    "verified": {
+     "at": "2026-12-31T15:41:10.910Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0052",
+    "type": "fact",
+    "category": "Farming",
+    "quip": "Good bees need good security. An amulet is a reasonable start.",
+    "source_title": "Lorsch Bee Blessing",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388800178",
+    "short": "A 10th-century German beekeeping prayer was meant to be used as a hive amulet.",
+    "full": "The Lorsch Bee Blessing is a 10th-century Christian beekeeping prayer in Old High German, likely added to a manuscript margin to be removed and used as an apiary amulet.",
+    "verified": {
+     "at": "2026-12-31T21:34:30.734Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0040",
+    "type": "fact",
+    "category": "Tech",
+    "quip": "Eliminating redundant operations saves vital computing energy.",
+    "source_title": "Internet checksum",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1358260185",
+    "short": "The IPv6 protocol completely omits header checksums to reduce router workload.",
+    "full": "The IPv6 protocol does not use header checksums because its designers determined that link layer and upper-layer checksums were sufficient, freeing routers from recomputing them at every hop.",
+    "verified": {
+     "at": "2026-12-31T16:03:14.670Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0062",
+    "type": "fact",
+    "category": "Science",
+    "quip": "Unstable and self-destructing. A terrible trait in a crop.",
+    "source_title": "Astatine",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1385522729",
+    "short": "A solid sample of astatine has never been seen because it vaporizes itself.",
+    "full": "Astatine is the rarest naturally occurring element in Earth's crust, and any macroscopic specimen would be immediately vaporized by the heat of its own radioactivity.",
+    "verified": {
+     "at": "2026-12-31T21:42:45.499Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0014",
+    "type": "fact",
+    "category": "Farming",
+    "quip": "Wasting most of your soil nutrients is unacceptable.",
+    "source_title": "Phosphate rich organic manure",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1337743113",
+    "short": "Plants use only about 30% of the phosphorus from common chemical fertilizers.",
+    "full": "When diammonium or single super phosphate is applied to soil, plants use only about 30% of the phosphorus. The rest converts into forms crops cannot use, known as the phosphate problem.",
+    "verified": {
+     "at": "2026-12-31T15:39:23.904Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0024",
+    "type": "fact",
+    "category": "Word Origins",
+    "quip": "Verify every source before relying on it in the field.",
+    "source_title": "Lies, damned lies, and statistics",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392636632",
+    "short": "Mark Twain attributed \"Lies, damned lies, and statistics\" to Disraeli.",
+    "full": "Mark Twain popularized the phrase \"Lies, damned lies, and statistics\" in the United States, attributing it to Benjamin Disraeli despite it appearing in none of Disraeli's works.",
+    "verified": {
+     "at": "2026-12-31T15:54:29.864Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0070",
+    "type": "fact",
+    "category": "Science",
+    "quip": "Most of the obstacle remains submerged. Keep your eyes open.",
+    "source_title": "Pressure ridge (ice)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391403228",
+    "short": "Sea ice pressure ridges have a sail above water and a keel below.",
+    "full": "In a sea ice pressure ridge, the part that rises above the water surface is known as the sail, while the portion below water is called the keel.",
+    "verified": {
+     "at": "2026-12-31T21:45:33.526Z",
+     "generator": "gemini/gemini-3.8-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0045",
+    "type": "fact",
+    "category": "Space",
+    "quip": "Maximum density efficiency. I respect that.",
+    "source_title": "Solar core",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390252432",
+    "short": "The solar core makes up 34% of the Sun's mass but only 3% of its volume.",
+    "full": "The solar core contains 34% of the Sun's mass while occupying just 3% of its volume, generating 99% of the Sun's fusion power.",
+    "verified": {
+     "at": "2026-12-31T16:07:06.162Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0041",
+    "type": "fact",
+    "category": "Word Origins",
+    "quip": "A secret language is useless if you talk too loud.",
+    "source_title": "Pig Latin",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1394232380",
+    "short": "Pig Latin is unrelated to Latin; its name relies on English connotations.",
+    "full": "The reference to Latin in Pig Latin is a deliberate misnomer. Pig Latin is simply a form of argot or jargon that is entirely unrelated to the Latin language.",
+    "verified": {
+     "at": "2026-12-31T16:03:57.327Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0055",
+    "type": "fact",
+    "category": "Space",
+    "quip": "Even a dwarf planet knows the value of a good perimeter.",
+    "source_title": "Haumea",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392709198",
+    "short": "Haumea was the first dwarf planet discovered to have a ring system.",
+    "full": "In October 2017, astronomers announced a ring system around Haumea, making it the first trans-Neptunian object and the first dwarf planet known to have rings.",
+    "verified": {
+     "at": "2026-12-31T21:36:05.311Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0020",
+    "type": "fact",
+    "category": "Math",
+    "quip": "Efficiency requires evaluating the past and the future systematically.",
+    "source_title": "Forward–backward algorithm",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1375250642",
+    "short": "The forward–backward algorithm performs smoothing on hidden Markov models.",
+    "full": "The forward–backward algorithm computes posterior marginals of hidden state variables in two passes—one moving forward in time and one moving backward—a task known as smoothing.",
+    "verified": {
+     "at": "2026-12-31T15:51:12.226Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0029",
+    "type": "fact",
+    "category": "Space",
+    "quip": "Fertile soil is respected even in the cold reaches of space.",
+    "source_title": "Gerd (moon)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1337368109",
+    "short": "Saturn's moon Gerd is named after a Norse mythological jötunn of fertile soil.",
+    "full": "Saturn's moon Gerd is named after Gerðr, a jötunn from Norse mythology who is married to Freyr and personifies fertile soil.",
+    "verified": {
+     "at": "2026-12-31T15:55:59.089Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0049",
+    "type": "fact",
+    "category": "Science",
+    "quip": "Rare, unstable, and dangerous. Much like an unguarded root cellar.",
+    "source_title": "Promethium",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393746615",
+    "short": "Only 500–600 grams of promethium exist naturally in Earth's crust at once.",
+    "full": "All isotopes of promethium are radioactive, and only about 500–600 grams occur naturally in the Earth's crust at any given time.",
+    "verified": {
+     "at": "2026-12-31T21:33:48.954Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0039",
+    "type": "fact",
+    "category": "Math",
+    "quip": "Mathematical certainty is as comforting as a well-stored beet harvest.",
+    "source_title": "Kaprekar's routine",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393895852",
+    "short": "Any base-10 four-digit number with two distinct digits hits 6174 in 7 steps.",
+    "full": "Kaprekar's routine demonstrates that any base-10 four-digit number with at least two distinct digits will reach the constant 6174 within seven iterations.",
+    "verified": {
+     "at": "2026-12-31T16:02:33.003Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0056",
+    "type": "fact",
+    "category": "Science",
+    "quip": "That is a lot of water. You would need a very large dike.",
+    "source_title": "West Siberian Glacial Lake",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390055811",
+    "short": "The West Siberian Glacial Lake covered more than 750,000 km2.",
+    "full": "The West Siberian Glacial Lake formed 80,000 years ago and covered more than 750,000 km2, which is more than twice the size of the present-day Caspian Sea.",
+    "verified": {
+     "at": "2026-12-31T21:40:40.014Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "claim",
+   "item": {
+    "id": "2026-12-30-0033",
+    "type": "fact_or_false",
+    "category": "Math",
+    "quip": "I prefer my numbers factored and my rows straight.",
+    "source_title": "Multiplicative partition",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384656080",
+    "claim": "The term 'multiplicative partition' was introduced in 1983.",
+    "answer": true,
+    "explanation": "Although studied since at least 1923, the name 'multiplicative partition' appears to have been introduced by Hughes & Shallit in 1983.",
+    "verified": {
+     "at": "2026-12-30T21:49:51.874Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "verdict",
+   "item": {
+    "id": "2026-12-30-0033",
+    "type": "fact_or_false",
+    "category": "Math",
+    "quip": "I prefer my numbers factored and my rows straight.",
+    "source_title": "Multiplicative partition",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384656080",
+    "claim": "The term 'multiplicative partition' was introduced in 1983.",
+    "answer": true,
+    "explanation": "Although studied since at least 1923, the name 'multiplicative partition' appears to have been introduced by Hughes & Shallit in 1983.",
+    "verified": {
+     "at": "2026-12-30T21:49:51.874Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0028",
+    "type": "fact",
+    "category": "Science",
+    "quip": "Foraging requires precise identification. Mistakes in the wild are costly.",
+    "source_title": "Cantharellula umbonata",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1362798946",
+    "short": "The mushroom Cantharellula umbonata has whitish flesh that may stain reddish.",
+    "full": "Cantharellula umbonata, also known as the humpback, is an edible fungus with a gray cap, white spore print, and whitish flesh that may stain reddish.",
+    "verified": {
+     "at": "2026-12-31T15:55:17.162Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "question",
+   "item": {
+    "id": "2026-12-29-0024-r1",
+    "type": "recall",
+    "category": "Math",
+    "question": "What algorithmic property applies to determining a system's mass gap?",
+    "recall_answer": "It is undecidable",
+    "full": "The general task of determining the presence of a mass gap in a system is undecidable, meaning no computer algorithm exists that can compute the answer programmatically.",
+    "quip": "A computer cannot solve it. A shovel and hard manual labor remain superior.",
+    "refers_to": "2026-12-29-0024",
+    "source_title": "Yang–Mills existence and mass gap",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392784807",
+    "verified": {
+     "at": "2026-12-29T22:11:10.169Z",
+     "generator": "gemini/gemini-3.8-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "answer",
+   "item": {
+    "id": "2026-12-29-0024-r1",
+    "type": "recall",
+    "category": "Math",
+    "question": "What algorithmic property applies to determining a system's mass gap?",
+    "recall_answer": "It is undecidable",
+    "full": "The general task of determining the presence of a mass gap in a system is undecidable, meaning no computer algorithm exists that can compute the answer programmatically.",
+    "quip": "A computer cannot solve it. A shovel and hard manual labor remain superior.",
+    "refers_to": "2026-12-29-0024",
+    "source_title": "Yang–Mills existence and mass gap",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392784807",
+    "verified": {
+     "at": "2026-12-29T22:11:10.169Z",
+     "generator": "gemini/gemini-3.8-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0025",
+    "type": "fact",
+    "category": "Space",
+    "quip": "Retrograde orbits are unpredictable. Always remain vigilant.",
+    "source_title": "Megaclite",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1374464607",
+    "short": "Jupiter's moon Megaclite has a dark and lightred surface.",
+    "full": "Discovered in 2000, Jupiter's moon Megaclite orbits in a retrograde direction 23.5 million km away, featuring a surface that is dark and lightred.",
+    "verified": {
+     "at": "2026-12-31T15:54:29.864Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0037",
+    "type": "fact",
+    "category": "History",
+    "quip": "Accurate maps are essential for perimeter reconnaissance.",
+    "source_title": "Mecia de Viladestes",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392050319",
+    "short": "A 1413 map depicted Great Britain without the typical distortion of Scotland.",
+    "full": "The 1413 portolan chart by Mecia de Viladestes depicted Great Britain without the distortion of Scotland found in later maps after Ptolemy's Geography became available in Latin.",
+    "verified": {
+     "at": "2026-12-31T16:02:33.003Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0016",
+    "type": "fact",
+    "category": "Space",
+    "quip": "One kilometer wide. My root cellar is nearly as impressive.",
+    "source_title": "Jupiter LII",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382214637",
+    "short": "Jupiter LII is a moon with an estimated diameter of about 1 kilometer.",
+    "full": "Discovered in 2010, Jupiter LII is about 1 kilometer wide and was labeled the smallest known moon in the Solar System discovered from Earth.",
+    "verified": {
+     "at": "2026-12-31T15:41:10.910Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0023",
+    "type": "fact",
+    "category": "Tech",
+    "quip": "Pneumatic force is an underutilized method of efficient delivery.",
+    "source_title": "Pneumatic tube",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393198651",
+    "short": "Some pneumatic tube systems were built for large cargo to rival subways.",
+    "full": "A small number of pneumatic transportation systems were built to move larger cargo in direct competition with train and subway systems.",
+    "verified": {
+     "at": "2026-12-31T15:53:47.934Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0071",
+    "type": "fact",
+    "category": "History",
+    "quip": "A clean walking route is a practical tactical advantage.",
+    "source_title": "Crossing sweeper",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393277692",
+    "short": "In the 19th century, crossing sweepers cleared street paths for gratuities.",
+    "full": "During the 19th century, crossing sweepers worked as an informal urban occupation, clearing dirt from the paths of pedestrians crossing city streets in exchange for a gratuity.",
+    "verified": {
+     "at": "2026-12-31T21:46:16.216Z",
+     "generator": "gemini/gemini-3.8-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0042",
+    "type": "fact",
+    "category": "Math",
+    "quip": "Calculations must be precise down to the final digit.",
+    "source_title": "Digital root",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384679138",
+    "short": "The digital root of 12345 in base 10 is 6.",
+    "full": "The digital root of a natural number is obtained by iteratively summing its digits until a single digit remains. In base 10, the number 12345 yields a digital root of 6.",
+    "verified": {
+     "at": "2026-12-31T16:03:57.327Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0019",
+    "type": "fact",
+    "category": "Word Origins",
+    "quip": "Precision in language prevents total collapse in the field.",
+    "source_title": "V2 word order",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390141795",
+    "short": "In standard German, verbs move to the final position after a complementizer.",
+    "full": "While English places finite verbs elsewhere, languages like German, Dutch, and Afrikaans revert to verb-final word order in embedded clauses following a complementizer.",
+    "verified": {
+     "at": "2026-12-31T15:51:12.226Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0060",
+    "type": "fact",
+    "category": "History",
+    "quip": "Delivering mail and watching officials. Efficient.",
+    "source_title": "Barid",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1385876219",
+    "short": "The Umayyad and Abbasid postal service also acted as an intelligence agency.",
+    "full": "The barīd, the state-run courier service of the Umayyad and Abbasid Caliphates, delivered official mail and also functioned as a domestic intelligence agency.",
+    "verified": {
+     "at": "2026-12-31T21:41:21.445Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0021",
+    "type": "fact",
+    "category": "Word Origins",
+    "quip": "Resourcefulness with basic tools will see you through any crop harvest.",
+    "source_title": "By hook or by crook",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1374633249",
+    "short": "The phrase by hook or by crook was first written in 1380 by John Wycliffe.",
+    "full": "The phrase by hook or by crook appeared in print as early as 1380 in the Middle English Controversial Tracts of John Wycliffe, over 260 years before Oliver Cromwell's campaigns.",
+    "verified": {
+     "at": "2026-12-31T15:51:53.340Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0043",
+    "type": "fact",
+    "category": "Space",
+    "quip": "Irregular celestial bodies present unusual tactical challenges.",
+    "source_title": "Prometheus (moon)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1381961719",
+    "short": "Prometheus is an elongated, porous icy moon of Saturn discovered in 1980.",
+    "full": "Discovered from Voyager 1 images in 1980, Saturn's moon Prometheus is an extremely elongated, highly porous icy body measuring roughly 137 by 81 by 56 kilometers.",
+    "verified": {
+     "at": "2026-12-31T16:04:42.993Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "question",
+   "item": {
+    "id": "2026-12-30-0015-r1",
+    "type": "recall",
+    "category": "Science",
+    "question": "In what year did the French Revolution yield the decimal metric system?",
+    "recall_answer": "1795",
+    "full": "Modern metrology grew out of the French Revolution's effort to standardise units, leading to the creation of the decimal-based metric system in 1795 from a length standard taken from a natural source.",
+    "quip": "Standardized measurements prevent chaos in trade and inventory.",
+    "refers_to": "2026-12-30-0015",
+    "source_title": "Metrology",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390520949",
+    "verified": {
+     "at": "2026-12-30T15:38:34.908Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "answer",
+   "item": {
+    "id": "2026-12-30-0015-r1",
+    "type": "recall",
+    "category": "Science",
+    "question": "In what year did the French Revolution yield the decimal metric system?",
+    "recall_answer": "1795",
+    "full": "Modern metrology grew out of the French Revolution's effort to standardise units, leading to the creation of the decimal-based metric system in 1795 from a length standard taken from a natural source.",
+    "quip": "Standardized measurements prevent chaos in trade and inventory.",
+    "refers_to": "2026-12-30-0015",
+    "source_title": "Metrology",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390520949",
+    "verified": {
+     "at": "2026-12-30T15:38:34.908Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0030",
+    "type": "fact",
+    "category": "Math",
+    "quip": "Calculating precise time without a clock is a critical survival skill.",
+    "source_title": "Rope-burning puzzle",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1387920407",
+    "short": "Time amounts measured in rope-burning puzzles are called fusible numbers.",
+    "full": "In rope-burning mathematical puzzles, where fuses or ropes are lit to measure non-unit amounts of time, the time amounts that can be measured are defined as fusible numbers.",
+    "verified": {
+     "at": "2026-12-31T15:55:59.089Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0059",
+    "type": "fact",
+    "category": "History",
+    "quip": "Precision matters. A shifted ring ruins the whole planting schedule.",
+    "source_title": "Equatorial ring",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1372871184",
+    "short": "An equatorial ring in Alexandria once showed the equinox twice in one day.",
+    "full": "Hellenistic astronomers used equatorial rings to time equinoxes by their shadow, though Ptolemy noted a shifted ring in Alexandria showed the equinox twice in one day.",
+    "verified": {
+     "at": "2026-12-31T21:41:21.444Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0054",
+    "type": "fact",
+    "category": "Science",
+    "quip": "Yeast does the heavy lifting in bread, brew, and biology.",
+    "source_title": "Saccharomyces cerevisiae",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384753745",
+    "short": "Many human cell cycle and signaling proteins were first discovered in yeast.",
+    "full": "Many proteins important in human biology, including cell cycle proteins, signaling proteins, and protein-processing enzymes, were first discovered by studying their homologs in baker's yeast.",
+    "verified": {
+     "at": "2026-12-31T21:36:05.310Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0065",
+    "type": "fact",
+    "category": "History",
+    "quip": "Dual-purpose rations are the backbone of any solid cellar.",
+    "source_title": "Bappir",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1375921674",
+    "short": "Sumerian twice-baked barley bread called bappir was mainly used to brew beer.",
+    "full": "Bappir was a Sumerian twice-baked barley bread primarily used in ancient Mesopotamian beer brewing. Its long storage qualities also made it a good emergency ration.",
+    "verified": {
+     "at": "2026-12-31T21:43:27.615Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0067",
+    "type": "fact",
+    "category": "Science",
+    "quip": "Always inspect gravel pits for ancient megafauna. Basic farm preparedness.",
+    "source_title": "Lindwurmbrunnen",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384441377",
+    "short": "The Lindwurmbrunnen dragon sculpture was tied to a woolly rhinoceros skull.",
+    "full": "In 1840, Franz Unger hypothesized that Klagenfurt's dragon sculpture, the Lindwurmbrunnen, was inspired by the skull of an extinct woolly rhinoceros unearthed in a gravel pit in 1335.",
+    "verified": {
+     "at": "2026-12-31T21:44:51.447Z",
+     "generator": "gemini/gemini-3.8-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0034",
+    "type": "fact",
+    "category": "Tech",
+    "quip": "Preserving flaws on purpose is bad strategy. Root out every bug.",
+    "source_title": "Bug compatibility",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379095635",
+    "short": "Bug compatibility means software intentionally replicates older system bugs.",
+    "full": "Bug compatibility occurs when a new system deliberately replicates the bugs and unintended behaviors of an older system to ensure existing client programs continue to function.",
+    "verified": {
+     "at": "2026-12-31T16:00:35.414Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "claim",
+   "item": {
+    "id": "2026-12-30-0019",
+    "type": "fact_or_false",
+    "category": "Science",
+    "quip": "Deception is a valid tactical survival strategy.",
+    "source_title": "Hornet moth",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1394019234",
+    "claim": "The hornet moth delivers a sting just like a hornet does.",
+    "answer": false,
+    "explanation": "The hornet moth mimics a hornet to make itself unappealing to predators, but it does not sting.",
+    "verified": {
+     "at": "2026-12-30T15:42:25.147Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "verdict",
+   "item": {
+    "id": "2026-12-30-0019",
+    "type": "fact_or_false",
+    "category": "Science",
+    "quip": "Deception is a valid tactical survival strategy.",
+    "source_title": "Hornet moth",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1394019234",
+    "claim": "The hornet moth delivers a sting just like a hornet does.",
+    "answer": false,
+    "explanation": "The hornet moth mimics a hornet to make itself unappealing to predators, but it does not sting.",
+    "verified": {
+     "at": "2026-12-30T15:42:25.147Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0066",
+    "type": "fact",
+    "category": "Farming",
+    "quip": "Humans have been foraging for carbs longer than they care to admit.",
+    "source_title": "History of agriculture",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393776115",
+    "short": "Wild grains were collected and eaten from at least 104,000 years ago.",
+    "full": "Wild grains were collected and eaten from at least 104,000 years ago, though the development of agriculture did not happen until about 12,000 years ago.",
+    "verified": {
+     "at": "2026-12-31T21:44:08.866Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0064",
+    "type": "fact",
+    "category": "Science",
+    "quip": "I use grazing mirrors to keep an eye on the perimeter.",
+    "source_title": "Reflection (physics)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1375853760",
+    "short": "Even hard X-rays and gamma rays can be reflected at shallow angles.",
+    "full": "Reflection works on many electromagnetic waves besides visible light. Even hard X-rays and gamma rays can be reflected at shallow angles with special 'grazing' mirrors.",
+    "verified": {
+     "at": "2026-12-31T21:43:27.615Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0035",
+    "type": "fact",
+    "category": "Tech",
+    "quip": "Coiling two hundred miles of wire requires discipline and patience.",
+    "source_title": "Rockefeller Differential Analyzer",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1381359858",
+    "short": "The 100-ton Rockefeller Differential Analyzer computer used 200 miles of wire.",
+    "full": "Operational in 1942, the 100-ton electro-mechanical Rockefeller Differential Analyzer computer used 2,000 vacuum tubes, 150 motors, several thousand relays, and 200 miles of wire.",
+    "verified": {
+     "at": "2026-12-31T16:01:17.022Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0011",
+    "type": "fact",
+    "category": "Science",
+    "quip": "Even a wave cannot afford to lose its alignment.",
+    "source_title": "Shrira–Pesenson equation",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392375710",
+    "short": "A slightly bent solitary wave can develop a shock wave along its front.",
+    "full": "The Shrira–Pesenson equation describes how a ridge-like solitary wave, called a soliton, can develop a shock wave propagating along its front even if it is only slightly bent.",
+    "verified": {
+     "at": "2026-12-31T15:38:42.625Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "claim",
+   "item": {
+    "id": "2026-12-30-0043",
+    "type": "fact_or_false",
+    "category": "Space",
+    "quip": "Following behind is a solid tactical position. You let Tethys take the hits.",
+    "source_title": "Calypso (moon)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383300297",
+    "claim": "Saturn's moon Calypso orbits 60 degrees ahead of Tethys.",
+    "answer": false,
+    "explanation": "Calypso resides in Tethys's trailing Lagrangian point (L5), 60 degrees behind Tethys, while Telesto is in the leading point.",
+    "verified": {
+     "at": "2026-12-30T21:57:54.377Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "verdict",
+   "item": {
+    "id": "2026-12-30-0043",
+    "type": "fact_or_false",
+    "category": "Space",
+    "quip": "Following behind is a solid tactical position. You let Tethys take the hits.",
+    "source_title": "Calypso (moon)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383300297",
+    "claim": "Saturn's moon Calypso orbits 60 degrees ahead of Tethys.",
+    "answer": false,
+    "explanation": "Calypso resides in Tethys's trailing Lagrangian point (L5), 60 degrees behind Tethys, while Telesto is in the leading point.",
+    "verified": {
+     "at": "2026-12-30T21:57:54.377Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0048",
+    "type": "fact",
+    "category": "Farming",
+    "quip": "Feed selection determines final quality. My root crops follow identical logic.",
+    "source_title": "Fin gras du Mézenc",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1315897334",
+    "short": "Fin Gras du Mézenc beef gets its unique aroma from high-meadow Meum plants.",
+    "full": "Cattle raised for Fin Gras du Mézenc are fed hay from specific mountain flora including Meum, known locally as cistre, which gives the meat its distinct aroma.",
+    "verified": {
+     "at": "2026-12-31T16:07:47.652Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0012",
+    "type": "fact",
+    "category": "Tech",
+    "quip": "A rare design, like a well-organized root cellar.",
+    "source_title": "Transporter bridge",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384949640",
+    "short": "Fewer than two dozen transporter bridges were built, and only twelve remain.",
+    "full": "A transporter bridge carries a roadway segment across a river in a slung gondola so ships can pass. Fewer than two dozen were built, and just twelve continue to be used today.",
+    "verified": {
+     "at": "2026-12-31T15:38:42.625Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "claim",
+   "item": {
+    "id": "2026-12-30-0040",
+    "type": "fact_or_false",
+    "category": "Farming",
+    "quip": "Microbes hoarding nitrogen is just poor farm management. I would evict them.",
+    "source_title": "Immobilization (soil science)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1368843470",
+    "claim": "Soil microbes can lock up inorganic nitrogen, making it unavailable to plants.",
+    "answer": true,
+    "explanation": "In immobilization, bacteria consume inorganic nitrogen to form amino acids and biological macromolecules, making it unavailable for plant uptake.",
+    "verified": {
+     "at": "2026-12-30T21:57:13.463Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "verdict",
+   "item": {
+    "id": "2026-12-30-0040",
+    "type": "fact_or_false",
+    "category": "Farming",
+    "quip": "Microbes hoarding nitrogen is just poor farm management. I would evict them.",
+    "source_title": "Immobilization (soil science)",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1368843470",
+    "claim": "Soil microbes can lock up inorganic nitrogen, making it unavailable to plants.",
+    "answer": true,
+    "explanation": "In immobilization, bacteria consume inorganic nitrogen to form amino acids and biological macromolecules, making it unavailable for plant uptake.",
+    "verified": {
+     "at": "2026-12-30T21:57:13.463Z",
+     "generator": "gemini/gemini-4-hydrogen",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0031",
+    "type": "fact",
+    "category": "Space",
+    "quip": "Powering deep space gear requires precise radioisotopes.",
+    "source_title": "Neptunium",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383623002",
+    "short": "Neptunium is used as a precursor for plutonium-238 to power spacecraft.",
+    "full": "Although it has no current commercial uses, neptunium serves as a precursor to form plutonium-238, which generates electricity for spacecraft in radioisotope thermal generators.",
+    "verified": {
+     "at": "2026-12-31T15:58:43.623Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0069",
+    "type": "fact",
+    "category": "Science",
+    "quip": "Direct measurement is ideal, but proper deduction gets the job done.",
+    "source_title": "Lattice energy",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388429004",
+    "short": "Lattice energy is deduced via the Born–Haber cycle.",
+    "full": "Because lattice energy cannot be measured directly, it is usually deduced from experimental data via the Born–Haber cycle.",
+    "verified": {
+     "at": "2026-12-31T21:45:33.526Z",
+     "generator": "gemini/gemini-3.8-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  },
+  {
+   "phase": "fact",
+   "item": {
+    "id": "2026-12-31-0044",
+    "type": "fact",
+    "category": "Space",
+    "quip": "Early warning systems are essential, whether for solar storms or crop frost.",
+    "source_title": "Advanced Composition Explorer",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390407854",
+    "short": "The ACE spacecraft orbits the Sun-Earth L1 Lagrange point 1,500,000 km away.",
+    "full": "Launched in 1997, NASA's Advanced Composition Explorer operates in a non-Keplerian Lissajous orbit near the L1 Lagrange point, about 1,500,000 kilometers from Earth.",
+    "verified": {
+     "at": "2026-12-31T16:04:42.993Z",
+     "generator": "gemini/gemini-3.6-flash",
+     "verifier": "groq/openai/gpt-oss-120b"
+    },
+    "seed": false
+   }
+  }
+ ]
+}
