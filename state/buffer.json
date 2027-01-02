@@ -1,90 +1,5 @@
 [
  {
-  "id": "2026-12-30-0050",
-  "type": "fact_or_false",
-  "category": "Science",
-  "quip": "A sealant that adapts to the weather. I respect that.",
-  "source_title": "Propolis",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1385557189",
-  "claim": "Bee glue, or propolis, is sticky above 19 °C and brittle below it.",
-  "answer": true,
-  "explanation": "Propolis is sticky above 19 °C (66 °F), while at lower temperatures it becomes hard and brittle.",
-  "verified": {
-   "at": "2026-12-30T22:03:59.290Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0001",
-  "type": "fact_or_false",
-  "category": "Science",
-  "quip": "Rarity makes a resource valuable. Like a reliable root cellar.",
-  "source_title": "Osmium",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393594904",
-  "claim": "Osmium has one of the highest abundances in the Earth's crust.",
-  "answer": false,
-  "explanation": "Osmium actually has one of the lowest abundances in the Earth's crust, and is mainly found alongside other platinum-group metals.",
-  "verified": {
-   "at": "2026-12-31T15:34:06.357Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0005",
-  "type": "fact_or_false",
-  "category": "Science",
-  "quip": "Terrain that resists the plow will always keep its secrets.",
-  "source_title": "Flora of the Cook Islands",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383929043",
-  "claim": "Uplifted coral reef limestone in the Cook Islands preserves native vegetation.",
-  "answer": true,
-  "explanation": "The rugged, uneven terrain of uplifted coral reef limestone is unsuitable for agriculture or human settlement, leaving its vegetation well preserved.",
-  "verified": {
-   "at": "2026-12-31T15:34:47.750Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0010",
-  "type": "fact_or_false",
-  "category": "History",
-  "quip": "Mixing up your rows and columns will compromise the entire perimeter.",
-  "source_title": "Beaufort cipher",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1326964483",
-  "claim": "In a Beaufort square, the first row and first column serve the same purpose.",
-  "answer": false,
-  "explanation": "The first row and the last column serve the same purpose in a Beaufort square.",
-  "verified": {
-   "at": "2026-12-31T15:37:25.447Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0013",
-  "type": "fact_or_false",
-  "category": "Math",
-  "quip": "Precision matters, whether packing spheres or canning beets.",
-  "source_title": "Apollonian sphere packing",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379971463",
-  "claim": "Apollonian sphere packing has a fractal dimension of approximately 2.473946.",
-  "answer": true,
-  "explanation": "The passage states that the fractal dimension of Apollonian sphere packing is approximately 2.473946 (±1 in the last digit).",
-  "verified": {
-   "at": "2026-12-31T15:38:42.625Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
   "id": "2026-12-31-0017",
   "type": "fact_or_false",
   "category": "History",
@@ -255,78 +170,6 @@
   "seed": false
  },
  {
-  "id": "2026-12-31-0072",
-  "type": "fact",
-  "category": "Science",
-  "quip": "Optical illusions will compromise your navigational instincts.",
-  "source_title": "False sunset",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1289014832",
-  "short": "A false sunset can occur when ice crystals reflect and refract sunlight.",
-  "full": "A false sunset occurs when the Sun appears to set or remain visible despite its true position, frequently produced by halo effects from small atmospheric ice crystals reflecting and refracting light.",
-  "question": "What atmospheric phenomenon causes the Sun to appear setting when it is not?",
-  "recall_answer": "A false sunset",
-  "verified": {
-   "at": "2026-12-31T21:46:16.217Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0073",
-  "type": "fact",
-  "category": "Farming",
-  "quip": "A plant that drops its yield before harvest has failed its duties.",
-  "source_title": "Shattering (agriculture)",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383655114",
-  "short": "An ancient wheat mutation eliminated the brittle rachis to stop seed shattering.",
-  "full": "Early farmers benefited from a mutation that removed the brittle rachis problem in wheat; wild-type wheat heads shattered easily upon touch or wind because abscission layers divided the rachis into segments.",
-  "question": "What defect did an early wheat mutation eliminate to prevent seed dispersal?",
-  "recall_answer": "The brittle rachis problem",
-  "verified": {
-   "at": "2026-12-31T21:46:16.217Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0074",
-  "type": "fact",
-  "category": "Math",
-  "quip": "Clear boundaries prevent computational chaos.",
-  "source_title": "Riordan number",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1387231417",
-  "short": "Riordan numbers are also known to mathematicians as Motzkin summands.",
-  "full": "First documented by Frank R. Bernhart in 1999, Riordan numbers count certain circle set partitions where blocks contain at least two points and convex hulls remain disjoint. They are also called Motzkin summands.",
-  "question": "What alternate name is given to Riordan numbers in mathematics?",
-  "recall_answer": "Motzkin summands (or ring numbers)",
-  "verified": {
-   "at": "2026-12-31T21:46:57.210Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0075",
-  "type": "fact",
-  "category": "Science",
-  "quip": "Leek-green is acceptable. Beet-red remains the superior hue.",
-  "source_title": "Praseodymium",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1380062200",
-  "short": "Praseodymium is named after the Ancient Greek word for leek-green.",
-  "full": "Named from the Ancient Greek word prasinos meaning leek-green and didymos meaning twin, praseodymium develops a green oxide coating in air and was isolated from didymium in 1885.",
-  "question": "Which rare-earth element gets its name from the Greek word for leek-green?",
-  "recall_answer": "Praseodymium",
-  "verified": {
-   "at": "2026-12-31T21:47:40.123Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
   "id": "2026-12-31-0076",
   "type": "fact_or_false",
   "category": "Math",
@@ -338,42 +181,6 @@
   "explanation": "In geometry, the golden angle is explicitly defined as the smaller of the two angles created by sectioning a circle's circumference by the golden ratio.",
   "verified": {
    "at": "2026-12-31T21:47:40.123Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0077",
-  "type": "fact",
-  "category": "Science",
-  "quip": "Scan the sky at all times. Unusual optical phenomena warn of shifting air.",
-  "source_title": "Supralateral arc",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379995482",
-  "short": "A supralateral arc appears at twice the distance of a standard 22° halo.",
-  "full": "The supralateral arc is a rare halo appearing in a wide arc above the sun at about twice the distance of a 22° halo, touching the circumzenithal arc from below and never reaching underneath the sun.",
-  "question": "Which rare atmospheric halo appears at twice the distance of the 22° halo?",
-  "recall_answer": "Supralateral arc",
-  "verified": {
-   "at": "2026-12-31T21:48:21.286Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0078",
-  "type": "fact",
-  "category": "Tech",
-  "quip": "Accurate boundary calculations prevent trespassing on farmland.",
-  "source_title": "SK-42 reference system",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1325587244",
-  "short": "The Soviet SK-42 system was based on the Krasovsky 1940 ellipsoid.",
-  "full": "Established in the Soviet Union in 1942, the SK-42 reference system was based on the Krasovsky 1940 ellipsoid, which has an equatorial radius of 6,378,245 m and was used to determine state borders.",
-  "question": "What ellipsoid served as the basis for the Soviet SK-42 reference system?",
-  "recall_answer": "The Krasovsky 1940 ellipsoid",
-  "verified": {
-   "at": "2026-12-31T21:49:20.967Z",
    "generator": "gemini/gemini-3.8-flash",
    "verifier": "groq/openai/gpt-oss-120b"
   },
@@ -414,42 +221,6 @@
   "seed": false
  },
  {
-  "id": "2026-12-31-0081",
-  "type": "fact",
-  "category": "Farming",
-  "quip": "Proper soil depression ensures survival. Haphazard tilling yields only dust and sorrow.",
-  "source_title": "Land imprinter",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389517131",
-  "short": "Land imprinters create soil depressions that remain stable for two years.",
-  "full": "A land imprinter uses angled steel teeth on a metal roller to cut weeds and press seeds into arid soil, leaving imprints that remain stable for approximately two years to funnel water and nutrients toward seedlings.",
-  "question": "How long do impressions from a land imprinter remain stable in arid soil?",
-  "recall_answer": "Approximately two years",
-  "verified": {
-   "at": "2026-12-31T21:54:01.061Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2026-12-31-0082",
-  "type": "fact",
-  "category": "Science",
-  "quip": "Know the prevailing wind before building a perimeter fence. Basic meteorology.",
-  "source_title": "Wind rose",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390307056",
-  "short": "A wind rose's longest spoke reveals the prevailing wind direction.",
-  "full": "Meteorologists use a wind rose diagram to plot wind speed and direction on a polar coordinate system, where the direction of the longest spoke indicates the prevailing wind.",
-  "question": "On a meteorological wind rose, what does the longest spoke indicate?",
-  "recall_answer": "The prevailing wind",
-  "verified": {
-   "at": "2026-12-31T21:54:01.062Z",
-   "generator": "gemini/gemini-3.8-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
   "id": "2026-12-31-0083",
   "type": "fact_or_false",
   "category": "Word Origins",
@@ -484,168 +255,6 @@
   "seed": false
  },
  {
-  "id": "2027-01-01-0002",
-  "type": "fact",
-  "category": "Farming",
-  "quip": "If you cannot tell your cows apart, your ledger is already compromised.",
-  "source_title": "Holstein Friesian",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393631909",
-  "short": "In the UK, Friesian and Holstein cattle are too similar to tell apart.",
-  "full": "In the United Kingdom, Friesian and Holstein breeds are considered separate, yet so similar that it is not possible to distinguish between them for statistical purposes.",
-  "question": "Why can't UK statistics distinguish Friesian and Holstein cattle?",
-  "recall_answer": "They are considered too similar",
-  "verified": {
-   "at": "2027-01-01T15:59:00.676Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2027-01-01-0003",
-  "type": "fact",
-  "category": "History",
-  "quip": "Water storage with stairs and a bull. Proper farm engineering.",
-  "source_title": "Stepwell",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393896149",
-  "short": "Some multi-storeyed stepwells used a bull-pulled wheel to lift water.",
-  "full": "In western India, some multi-storeyed stepwells can be accessed by a Persian wheel pulled by a bull to bring water up to the first or second floor.",
-  "question": "What animal pulled the Persian wheel in some multi-storeyed stepwells?",
-  "recall_answer": "A bull",
-  "verified": {
-   "at": "2027-01-01T15:59:41.402Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2027-01-01-0004",
-  "type": "fact",
-  "category": "History",
-  "quip": "Standardizing your script is the first step toward proper record-keeping.",
-  "source_title": "History of the Latin script",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393226886",
-  "short": "The Latin script combined two writing styles into lower- and uppercase letters.",
-  "full": "The Latin script, which originated in the 7th century BC in Italy, combined two styles—the minuscule and majuscule hands—into one script with alternate forms for lower- and uppercase letters.",
-  "question": "Which two writing styles were combined to form the Latin script?",
-  "recall_answer": "The minuscule and majuscule hands",
-  "verified": {
-   "at": "2027-01-01T16:05:49.450Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2027-01-01-0005",
-  "type": "fact",
-  "category": "Math",
-  "quip": "A mirror-image knot will not hold a tarp in a gale. I check both.",
-  "source_title": "Ambient isotopy",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1376192028",
-  "short": "In knot theory, two knots that are mirror images are generally not equivalent.",
-  "full": "In knot theory, one considers two knots the same if one can distort one into the other without breaking it, so two knots that are mirror images of each other are, in general, not equivalent.",
-  "question": "In knot theory, are two knots that are mirror images generally equivalent?",
-  "recall_answer": "No, they are in general not equivalent",
-  "verified": {
-   "at": "2027-01-01T16:05:49.450Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2027-01-01-0006",
-  "type": "fact",
-  "category": "Farming",
-  "quip": "Free heat from decomposition. Nature's root cellar.",
-  "source_title": "Hotbed",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1367001369",
-  "short": "Brush turkeys use hotbeds of decaying organic matter to incubate their eggs.",
-  "full": "A hotbed is an area of decaying organic matter warmer than its surroundings, and some egg-laying animals, such as the brush turkey, make or use hotbeds to incubate their eggs.",
-  "question": "How do brush turkeys use hotbeds of decaying organic matter?",
-  "recall_answer": "To incubate their eggs",
-  "verified": {
-   "at": "2027-01-01T16:05:49.450Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2027-01-01-0007",
-  "type": "fact",
-  "category": "Farming",
-  "quip": "Good draft cattle deserve royal patronage. And extra rations.",
-  "source_title": "Red Kandhari",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1286574247",
-  "short": "Red Kandhari cattle of India received royal patronage in 4 A.D.",
-  "full": "Red Kandhari, a breed of cattle native to India named for its deep red skin, received royal patronage from King Somadevaraya, who ruled over Kandhar in 4 A.D.",
-  "question": "In what year did King Somadevaraya give royal patronage to Red Kandhari cattle?",
-  "recall_answer": "4 A.D.",
-  "verified": {
-   "at": "2027-01-01T16:06:31.609Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2027-01-01-0008",
-  "type": "fact",
-  "category": "Word Origins",
-  "quip": "Order in the coop prevents chaos in the field.",
-  "source_title": "Pecking",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1380699712",
-  "short": "The phrase 'pecking order' was coined in 1921 from dominance in chickens.",
-  "full": "The phrase 'pecking order' was coined by Thorleif Schjelderup-Ebbe in 1921, in reference to the expression of dominance in chickens by behaviors including pecking.",
-  "question": "In what year was the phrase 'pecking order' coined?",
-  "recall_answer": "1921",
-  "verified": {
-   "at": "2027-01-01T16:06:31.609Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2027-01-01-0009",
-  "type": "fact",
-  "category": "Tech",
-  "quip": "The best projects happen after the regular chores are done.",
-  "source_title": "Moonlight Special Micromouse",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1394243416",
-  "short": "The 1978 Moonlight Special robot was named for being built after work hours.",
-  "full": "Moonlight Special Micromouse was an autonomous mobile robot developed in 1978 outside of regular work hours by Battelle engineers for the IEEE Spectrum Amazing Micro-Mouse Maze Contest.",
-  "question": "Why was the 1978 robot named Moonlight Special?",
-  "recall_answer": "It was developed outside of regular work hours",
-  "verified": {
-   "at": "2027-01-01T16:07:13.089Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2027-01-01-0010",
-  "type": "fact",
-  "category": "Word Origins",
-  "quip": "Reconstruction requires discipline and precise field observations.",
-  "source_title": "Comparative method",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392854201",
-  "short": "August Schleicher was the first to offer reconstructed proto-language forms.",
-  "full": "In 1861, August Schleicher became the first linguist to offer reconstructed forms from a proto-language in his Compendium der vergleichenden Grammatik der indogermanischen Sprachen.",
-  "question": "Who was the first linguist to offer reconstructed proto-language forms?",
-  "recall_answer": "August Schleicher",
-  "verified": {
-   "at": "2027-01-01T16:16:25.999Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
   "id": "2027-01-01-0011",
   "type": "fact_or_false",
   "category": "Tech",
@@ -657,24 +266,6 @@
   "explanation": "The head of a glassblowing workshop is known as a gaffer.",
   "verified": {
    "at": "2027-01-01T16:16:25.999Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2027-01-01-0012",
-  "type": "fact",
-  "category": "Tech",
-  "quip": "Clear communication prevents errors during critical assignments.",
-  "source_title": "Text figures",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1375825568",
-  "short": "The Georgia typeface uses text figures with varying numeral heights by default.",
-  "full": "Unlike lining figures that match uppercase letter height, the typeface Georgia defaults to text figures, which feature numerals designed with varying heights to match running text.",
-  "question": "Which popular typeface uses varying-height text figures by default?",
-  "recall_answer": "Georgia",
-  "verified": {
-   "at": "2027-01-01T16:17:07.342Z",
    "generator": "gemini/gemini-3.6-flash",
    "verifier": "groq/openai/gpt-oss-120b"
   },
@@ -698,24 +289,6 @@
   "seed": false
  },
  {
-  "id": "2027-01-01-0014",
-  "type": "fact",
-  "category": "Science",
-  "quip": "Volcanoes generate far more debris than clean lava streams.",
-  "source_title": "Volcaniclastics",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1381099251",
-  "short": "Volcaniclastics may make up to one-third of all geologic record sedimentation.",
-  "full": "Geologic deposits formed from fragmented volcanic rock, known as volcaniclastics, account for more volume on many volcanoes than lava flows and may comprise up to a third of all sedimentation in the geologic record.",
-  "question": "What fraction of the geologic record's sedimentation may be volcaniclastics?",
-  "recall_answer": "As much as a third",
-  "verified": {
-   "at": "2027-01-01T16:18:31.154Z",
-   "generator": "gemini/gemini-3.6-flash",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
   "id": "2027-01-01-0015",
   "type": "fact_or_false",
   "category": "History",
@@ -727,114 +300,6 @@
   "explanation": "Handheld roller gins were used in the Indian subcontinent since around 500 A.D.; Whitney created a modern mechanical one in 1793.",
   "verified": {
    "at": "2027-01-01T21:53:26.437Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2027-01-01-0016",
-  "type": "fact",
-  "category": "Beets",
-  "quip": "A beet in disguise is still a beet. I approve.",
-  "source_title": "Chard",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1380658202",
-  "short": "Chard is the exact same species as beetroot.",
-  "full": "Chard is the same species as beetroot and goes by names like silver beet, perpetual spinach, seakale beet, and leaf beet.",
-  "question": "What root vegetable is the same species as chard?",
-  "recall_answer": "Beetroot.",
-  "verified": {
-   "at": "2027-01-01T21:53:26.438Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2027-01-01-0017",
-  "type": "fact",
-  "category": "History",
-  "quip": "Never trust a statue without checking its metallurgy.",
-  "source_title": "Electrotyping",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1368669300",
-  "short": "Several 19th-century 'bronze' sculptures are actually electrotyped copper.",
-  "full": "Several important 'bronze' sculptures from the 19th century are actually electrotyped copper, made using a chemical method that forms metal parts.",
-  "question": "What metal are several 19th-century 'bronze' sculptures actually made of?",
-  "recall_answer": "Electrotyped copper.",
-  "verified": {
-   "at": "2027-01-01T21:54:07.839Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2027-01-01-0018",
-  "type": "fact",
-  "category": "History",
-  "quip": "A good trader knows how to survive any frontier.",
-  "source_title": "Promyshlenniki",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1340378964",
-  "short": "The promyshlenniki formed the backbone of Russian trading in Alaska.",
-  "full": "The promyshlenniki were Russian and Indigenous Siberian workers who formed the backbone of Russian trading-operations in Russian Alaska, starting as fur-hunters and river-merchants.",
-  "question": "Who formed the backbone of Russian trading-operations in Alaska?",
-  "recall_answer": "The promyshlenniki",
-  "verified": {
-   "at": "2027-01-01T21:55:14.381Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2027-01-01-0019",
-  "type": "fact",
-  "category": "Science",
-  "quip": "Recycling is just basic resource management. Every compound counts.",
-  "source_title": "Lead",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393796893",
-  "short": "Lead has the highest atomic number of any stable element.",
-  "full": "Lead has the highest atomic number of any stable element at 82, and about two thirds of the twelve million tonnes produced globally in 2022 came from recycling.",
-  "question": "Which element has the highest atomic number of any stable one?",
-  "recall_answer": "Lead",
-  "verified": {
-   "at": "2027-01-01T21:55:14.381Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2027-01-01-0020",
-  "type": "fact",
-  "category": "Tech",
-  "quip": "A bridge that moves on command. Unlike my stubborn mule.",
-  "source_title": "Swing bridge",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393630955",
-  "short": "Some swing bridges rotate only 45 degrees instead of 90 to clear a channel.",
-  "full": "A typical swing bridge rotates about 90 degrees, but one intersecting a navigation channel at an oblique angle may rotate only 45 degrees, or one-eighth turn, to clear the channel.",
-  "question": "How many degrees does a typical swing bridge rotate?",
-  "recall_answer": "Approximately 90 degrees",
-  "verified": {
-   "at": "2027-01-01T21:56:59.503Z",
-   "generator": "gemini/gemini-4-hydrogen",
-   "verifier": "groq/openai/gpt-oss-120b"
-  },
-  "seed": false
- },
- {
-  "id": "2027-01-01-0021",
-  "type": "fact",
-  "category": "Tech",
-  "quip": "Folding paper is fine, but try folding a tarp in a gale.",
-  "source_title": "Crease pattern",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1355767646",
-  "short": "A CAD program can automatically generate origami crease patterns for polyhedra.",
-  "full": "An algorithm implemented in a CAD program lets users specify a target polyhedron and automatically generate an origami crease pattern that folds into it.",
-  "question": "What kind of program can auto-generate origami crease patterns?",
-  "recall_answer": "A CAD program",
-  "verified": {
-   "at": "2027-01-01T21:56:59.504Z",
    "generator": "gemini/gemini-4-hydrogen",
    "verifier": "groq/openai/gpt-oss-120b"
   },
@@ -858,19 +323,179 @@
   "seed": false
  },
  {
-  "id": "2027-01-01-0023",
-  "type": "fact",
+  "id": "2027-01-02-0009",
+  "type": "fact_or_false",
   "category": "Farming",
-  "quip": "Triple-purpose cattle. That is the kind of efficiency I respect.",
-  "source_title": "Bianca Modenese",
-  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1372289705",
-  "short": "Bianca Modenese cattle were once used for beef, milk, and pulling loads.",
-  "full": "The Bianca Modenese is an Italian cattle breed now raised for beef and milk, but in the past it was a triple-purpose breed also used as a draught animal.",
-  "question": "What third job did Bianca Modenese cattle once have?",
-  "recall_answer": "Draught animal",
+  "quip": "Sixty percent meat, forty percent wool. A balanced tactical asset.",
+  "source_title": "South African Meat Merino",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1075449479",
+  "claim": "Judging South African Meat Merinos puts 60% emphasis on meat and 40% on wool.",
+  "answer": true,
+  "explanation": "In judging SAMMs, the emphasis is 60% on conformation for producing meat and 40% on the animal's wool.",
   "verified": {
-   "at": "2027-01-01T21:57:41.187Z",
+   "at": "2027-01-02T14:57:26.652Z",
    "generator": "gemini/gemini-4-hydrogen",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-02-0013",
+  "type": "fact_or_false",
+  "category": "Science",
+  "quip": "Alignment in the sky is dependable. Alignment in people is rare.",
+  "source_title": "Parhelic circle",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379995561",
+  "claim": "Sun dogs are always aligned to the parhelic circle.",
+  "answer": true,
+  "explanation": "The passage confirms that sun dogs are always aligned to the parhelic circle, though not always to the 22° halo.",
+  "verified": {
+   "at": "2027-01-02T15:13:29.184Z",
+   "generator": "gemini/gemini-3.8-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-02-0021",
+  "type": "fact",
+  "category": "Science",
+  "quip": "Freezing temperatures demand extreme physiological endurance.",
+  "source_title": "Pool frog",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388921469",
+  "short": "The pool frog can tolerate being frozen overnight while hibernating.",
+  "full": "Dispersing from water to hibernate in woodland soil during winter, the adult pool frog can tolerate being frozen overnight.",
+  "question": "Which frog can tolerate being frozen overnight during winter hibernation?",
+  "recall_answer": "The pool frog",
+  "verified": {
+   "at": "2027-01-02T15:21:52.819Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-02-0022",
+  "type": "fact",
+  "category": "Science",
+  "quip": "Even massive volcanoes wear down eventually. My resolve does not.",
+  "source_title": "Volcanic belt",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1320279893",
+  "short": "The Canadian Shield contains over 150 ancient, eroded volcanic belts.",
+  "full": "The Canadian Shield contains over 150 volcanic belts ranging from 600 to 1,200 million years old that have been eroded down to nearly flat plains.",
+  "question": "How many ancient volcanic belts are located in the Canadian Shield?",
+  "recall_answer": "Over 150",
+  "verified": {
+   "at": "2027-01-02T15:21:52.820Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-02-0023",
+  "type": "fact",
+  "category": "Space",
+  "quip": "A fast name is useful, but true survival requires patience.",
+  "source_title": "TSUBAME (satellite)",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1320227594",
+  "short": "The satellite name TSUBAME means swift in Japanese.",
+  "full": "The satellite name TSUBAME means swift in Japanese, chosen both for its experimental attitude control system and to invoke the Swift Gamma-Ray Burst Mission.",
+  "question": "What does the satellite name TSUBAME mean in Japanese?",
+  "recall_answer": "Swift",
+  "verified": {
+   "at": "2027-01-02T15:26:29.334Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-02-0024",
+  "type": "fact",
+  "category": "Science",
+  "quip": "Fluid dynamics are simple. Fluid preparation is everything.",
+  "source_title": "Liquid rope coil effect",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392203200",
+  "short": "Surface tension plays only a minor role in the liquid rope coiling effect.",
+  "full": "The liquid rope coiling effect occurs when a viscous fluid stream bends and twists under compressive stress. Surface tension plays only a minor role in shaping the resulting fluid rope.",
+  "question": "Which force plays only a minor role in the liquid rope coiling effect?",
+  "recall_answer": "Surface tension",
+  "verified": {
+   "at": "2027-01-02T15:26:29.334Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-02-0025",
+  "type": "fact",
+  "category": "History",
+  "quip": "Clear communication prevents chaos. Vowels are optional.",
+  "source_title": "Phoenician alphabet",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393981498",
+  "short": "The original Phoenician script used 22 consonant letters and implied vowels.",
+  "full": "The Phoenician script used 22 consonant letters and left vowel sounds implied. Its letters were incised with a stylus, giving them mostly angular and straight forms.",
+  "question": "How many consonant letters were used in the Phoenician script?",
+  "recall_answer": "22",
+  "verified": {
+   "at": "2027-01-02T15:27:10.531Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-02-0026",
+  "type": "fact",
+  "category": "Tech",
+  "quip": "Relying on grid power is a tactical error.",
+  "source_title": "Mechanically powered flashlight",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1350720623",
+  "short": "Mechanically powered flashlights generate electricity from user muscle power.",
+  "full": "Mechanically powered flashlights rely on human muscle power, using squeeze handles, cranks, or shaking motions to generate electricity without standard batteries.",
+  "question": "What power source eliminates the need for batteries in mechanical flashlights?",
+  "recall_answer": "User muscle power",
+  "verified": {
+   "at": "2027-01-02T15:27:57.503Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-02-0027",
+  "type": "fact",
+  "category": "Word Origins",
+  "quip": "Mastery of internal mechanics separates the prepared from the helpless.",
+  "source_title": "Inside baseball (metaphor)",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1356962608",
+  "short": "The term inside baseball originally began as a political sports metaphor.",
+  "full": "The slang phrase inside baseball, which describes intricate details only understood by experts, originated as a sports metaphor used in political contexts.",
+  "question": "In what specific context was the sports metaphor 'inside baseball' first used?",
+  "recall_answer": "Political contexts",
+  "verified": {
+   "at": "2027-01-02T15:27:57.504Z",
+   "generator": "gemini/gemini-3.6-flash",
+   "verifier": "groq/openai/gpt-oss-120b"
+  },
+  "seed": false
+ },
+ {
+  "id": "2027-01-02-0028",
+  "type": "fact",
+  "category": "Tech",
+  "quip": "Mechanical leverage is essential for efficient physical labor.",
+  "source_title": "Windlass",
+  "source_url": "https://en.wikipedia.org/w/index.php?oldid=1380712543",
+  "short": "The Greek scientist Archimedes invented the windlass horizontal winch.",
+  "full": "The Greek scientist Archimedes invented the windlass, a horizontal winch featuring a cylinder operated by a crank to move heavy weights and handle lines.",
+  "question": "Which ancient Greek scientist invented the windlass?",
+  "recall_answer": "Archimedes",
+  "verified": {
+   "at": "2027-01-02T15:28:39.964Z",
+   "generator": "gemini/gemini-3.6-flash",
    "verifier": "groq/openai/gpt-oss-120b"
   },
   "seed": false

@@ -93,50 +93,6 @@
  },
  {
   "item": {
-   "id": "2026-12-28-0064",
-   "type": "fact",
-   "category": "Tech",
-   "quip": "Screens on speakers provide visual data. Data ensures tactical superiority.",
-   "source_title": "HomeView",
-   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393640202",
-   "short": "The Apple HomeView is Apple's first smart speaker with a graphical interface.",
-   "full": "Announced on October 13, 2026, the Apple HomeView became Apple's first smart speaker to feature a graphical user interface.",
-   "question": "Which device was Apple's first smart speaker to feature a graphical interface?",
-   "recall_answer": "Apple HomeView",
-   "verified": {
-    "at": "2026-12-28T22:03:56.773Z",
-    "generator": "gemini/gemini-3.6-flash",
-    "verifier": "groq/openai/gpt-oss-120b"
-   },
-   "seed": false
-  },
-  "firstShown": "2026-12-29",
-  "done": 0
- },
- {
-  "item": {
-   "id": "2026-12-28-0065",
-   "type": "fact",
-   "category": "Math",
-   "quip": "Patience is required. Beets do not grow in a day, nor do math proofs.",
-   "source_title": "Number theory",
-   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390320179",
-   "short": "Fermat's Last Theorem was proved 358 years after its original formulation.",
-   "full": "Fermat's Last Theorem, a famous statement in number theory, was proved 358 years after its original formulation.",
-   "question": "How many years after its formulation was Fermat's Last Theorem proved?",
-   "recall_answer": "358 years",
-   "verified": {
-    "at": "2026-12-28T22:03:56.773Z",
-    "generator": "gemini/gemini-3.6-flash",
-    "verifier": "groq/openai/gpt-oss-120b"
-   },
-   "seed": false
-  },
-  "firstShown": "2026-12-29",
-  "done": 0
- },
- {
-  "item": {
    "id": "2026-12-28-0066",
    "type": "fact",
    "category": "Farming",
@@ -157,50 +113,6 @@
   "firstShown": "2026-12-29",
   "done": 2,
   "last": "2027-01-01"
- },
- {
-  "item": {
-   "id": "2026-12-28-0067",
-   "type": "fact",
-   "category": "Science",
-   "quip": "Calculations must be precise. There is no room for error in the field.",
-   "source_title": "Group-velocity dispersion",
-   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1321357945",
-   "short": "Group-velocity dispersion units are often expressed in fs2/mm.",
-   "full": "In optics, group-velocity dispersion measures how a medium affects an optical pulse's duration, often measured in fs2/mm.",
-   "question": "What optical value measures a medium's effect on an optical pulse's duration?",
-   "recall_answer": "Group-velocity dispersion",
-   "verified": {
-    "at": "2026-12-28T22:04:38.852Z",
-    "generator": "gemini/gemini-3.6-flash",
-    "verifier": "groq/openai/gpt-oss-120b"
-   },
-   "seed": false
-  },
-  "firstShown": "2026-12-29",
-  "done": 0
- },
- {
-  "item": {
-   "id": "2026-12-28-0068",
-   "type": "fact",
-   "category": "Science",
-   "quip": "An observer always leaves a visible signature if you know where to look.",
-   "source_title": "Aureole effect",
-   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379995532",
-   "short": "Photographs of an aureole effect from a plane show where the photographer sat.",
-   "full": "When the optical phenomenon known as the aureole effect is photographed from an airplane, the picture reveals exactly where the photographer was seated.",
-   "question": "What optical effect photographed from a plane reveals where someone sat?",
-   "recall_answer": "The aureole effect",
-   "verified": {
-    "at": "2026-12-28T22:05:20.069Z",
-    "generator": "gemini/gemini-3.6-flash",
-    "verifier": "groq/openai/gpt-oss-120b"
-   },
-   "seed": false
-  },
-  "firstShown": "2026-12-29",
-  "done": 0
  },
  {
   "item": {
@@ -618,8 +530,8 @@
    "seed": false
   },
   "firstShown": "2026-12-31",
-  "done": 1,
-  "last": "2027-01-02"
+  "done": 2,
+  "last": "2027-01-03"
  },
  {
   "item": {
@@ -949,8 +861,8 @@
    "seed": false
   },
   "firstShown": "2026-12-31",
-  "done": 1,
-  "last": "2027-01-01"
+  "done": 2,
+  "last": "2027-01-03"
  },
  {
   "item": {
@@ -1104,8 +1016,8 @@
    "seed": false
   },
   "firstShown": "2026-12-31",
-  "done": 1,
-  "last": "2027-01-01"
+  "done": 2,
+  "last": "2027-01-03"
  },
  {
   "item": {
@@ -1568,7 +1480,8 @@
    "seed": false
   },
   "firstShown": "2027-01-01",
-  "done": 0
+  "done": 1,
+  "last": "2027-01-03"
  },
  {
   "item": {
@@ -2118,7 +2031,8 @@
    "seed": false
   },
   "firstShown": "2027-01-01",
-  "done": 0
+  "done": 1,
+  "last": "2027-01-03"
  },
  {
   "item": {
@@ -3416,6 +3330,974 @@
    "seed": false
   },
   "firstShown": "2027-01-02",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-31-0072",
+   "type": "fact",
+   "category": "Science",
+   "quip": "Optical illusions will compromise your navigational instincts.",
+   "source_title": "False sunset",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1289014832",
+   "short": "A false sunset can occur when ice crystals reflect and refract sunlight.",
+   "full": "A false sunset occurs when the Sun appears to set or remain visible despite its true position, frequently produced by halo effects from small atmospheric ice crystals reflecting and refracting light.",
+   "question": "What atmospheric phenomenon causes the Sun to appear setting when it is not?",
+   "recall_answer": "A false sunset",
+   "verified": {
+    "at": "2026-12-31T21:46:16.217Z",
+    "generator": "gemini/gemini-3.8-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-31-0073",
+   "type": "fact",
+   "category": "Farming",
+   "quip": "A plant that drops its yield before harvest has failed its duties.",
+   "source_title": "Shattering (agriculture)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383655114",
+   "short": "An ancient wheat mutation eliminated the brittle rachis to stop seed shattering.",
+   "full": "Early farmers benefited from a mutation that removed the brittle rachis problem in wheat; wild-type wheat heads shattered easily upon touch or wind because abscission layers divided the rachis into segments.",
+   "question": "What defect did an early wheat mutation eliminate to prevent seed dispersal?",
+   "recall_answer": "The brittle rachis problem",
+   "verified": {
+    "at": "2026-12-31T21:46:16.217Z",
+    "generator": "gemini/gemini-3.8-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-31-0074",
+   "type": "fact",
+   "category": "Math",
+   "quip": "Clear boundaries prevent computational chaos.",
+   "source_title": "Riordan number",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1387231417",
+   "short": "Riordan numbers are also known to mathematicians as Motzkin summands.",
+   "full": "First documented by Frank R. Bernhart in 1999, Riordan numbers count certain circle set partitions where blocks contain at least two points and convex hulls remain disjoint. They are also called Motzkin summands.",
+   "question": "What alternate name is given to Riordan numbers in mathematics?",
+   "recall_answer": "Motzkin summands (or ring numbers)",
+   "verified": {
+    "at": "2026-12-31T21:46:57.210Z",
+    "generator": "gemini/gemini-3.8-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-31-0075",
+   "type": "fact",
+   "category": "Science",
+   "quip": "Leek-green is acceptable. Beet-red remains the superior hue.",
+   "source_title": "Praseodymium",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1380062200",
+   "short": "Praseodymium is named after the Ancient Greek word for leek-green.",
+   "full": "Named from the Ancient Greek word prasinos meaning leek-green and didymos meaning twin, praseodymium develops a green oxide coating in air and was isolated from didymium in 1885.",
+   "question": "Which rare-earth element gets its name from the Greek word for leek-green?",
+   "recall_answer": "Praseodymium",
+   "verified": {
+    "at": "2026-12-31T21:47:40.123Z",
+    "generator": "gemini/gemini-3.8-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-31-0077",
+   "type": "fact",
+   "category": "Science",
+   "quip": "Scan the sky at all times. Unusual optical phenomena warn of shifting air.",
+   "source_title": "Supralateral arc",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379995482",
+   "short": "A supralateral arc appears at twice the distance of a standard 22° halo.",
+   "full": "The supralateral arc is a rare halo appearing in a wide arc above the sun at about twice the distance of a 22° halo, touching the circumzenithal arc from below and never reaching underneath the sun.",
+   "question": "Which rare atmospheric halo appears at twice the distance of the 22° halo?",
+   "recall_answer": "Supralateral arc",
+   "verified": {
+    "at": "2026-12-31T21:48:21.286Z",
+    "generator": "gemini/gemini-3.8-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-31-0078",
+   "type": "fact",
+   "category": "Tech",
+   "quip": "Accurate boundary calculations prevent trespassing on farmland.",
+   "source_title": "SK-42 reference system",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1325587244",
+   "short": "The Soviet SK-42 system was based on the Krasovsky 1940 ellipsoid.",
+   "full": "Established in the Soviet Union in 1942, the SK-42 reference system was based on the Krasovsky 1940 ellipsoid, which has an equatorial radius of 6,378,245 m and was used to determine state borders.",
+   "question": "What ellipsoid served as the basis for the Soviet SK-42 reference system?",
+   "recall_answer": "The Krasovsky 1940 ellipsoid",
+   "verified": {
+    "at": "2026-12-31T21:49:20.967Z",
+    "generator": "gemini/gemini-3.8-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-31-0081",
+   "type": "fact",
+   "category": "Farming",
+   "quip": "Proper soil depression ensures survival. Haphazard tilling yields only dust and sorrow.",
+   "source_title": "Land imprinter",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389517131",
+   "short": "Land imprinters create soil depressions that remain stable for two years.",
+   "full": "A land imprinter uses angled steel teeth on a metal roller to cut weeds and press seeds into arid soil, leaving imprints that remain stable for approximately two years to funnel water and nutrients toward seedlings.",
+   "question": "How long do impressions from a land imprinter remain stable in arid soil?",
+   "recall_answer": "Approximately two years",
+   "verified": {
+    "at": "2026-12-31T21:54:01.061Z",
+    "generator": "gemini/gemini-3.8-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2026-12-31-0082",
+   "type": "fact",
+   "category": "Science",
+   "quip": "Know the prevailing wind before building a perimeter fence. Basic meteorology.",
+   "source_title": "Wind rose",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390307056",
+   "short": "A wind rose's longest spoke reveals the prevailing wind direction.",
+   "full": "Meteorologists use a wind rose diagram to plot wind speed and direction on a polar coordinate system, where the direction of the longest spoke indicates the prevailing wind.",
+   "question": "On a meteorological wind rose, what does the longest spoke indicate?",
+   "recall_answer": "The prevailing wind",
+   "verified": {
+    "at": "2026-12-31T21:54:01.062Z",
+    "generator": "gemini/gemini-3.8-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-01-0002",
+   "type": "fact",
+   "category": "Farming",
+   "quip": "If you cannot tell your cows apart, your ledger is already compromised.",
+   "source_title": "Holstein Friesian",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393631909",
+   "short": "In the UK, Friesian and Holstein cattle are too similar to tell apart.",
+   "full": "In the United Kingdom, Friesian and Holstein breeds are considered separate, yet so similar that it is not possible to distinguish between them for statistical purposes.",
+   "question": "Why can't UK statistics distinguish Friesian and Holstein cattle?",
+   "recall_answer": "They are considered too similar",
+   "verified": {
+    "at": "2027-01-01T15:59:00.676Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-01-0003",
+   "type": "fact",
+   "category": "History",
+   "quip": "Water storage with stairs and a bull. Proper farm engineering.",
+   "source_title": "Stepwell",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393896149",
+   "short": "Some multi-storeyed stepwells used a bull-pulled wheel to lift water.",
+   "full": "In western India, some multi-storeyed stepwells can be accessed by a Persian wheel pulled by a bull to bring water up to the first or second floor.",
+   "question": "What animal pulled the Persian wheel in some multi-storeyed stepwells?",
+   "recall_answer": "A bull",
+   "verified": {
+    "at": "2027-01-01T15:59:41.402Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-01-0004",
+   "type": "fact",
+   "category": "History",
+   "quip": "Standardizing your script is the first step toward proper record-keeping.",
+   "source_title": "History of the Latin script",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393226886",
+   "short": "The Latin script combined two writing styles into lower- and uppercase letters.",
+   "full": "The Latin script, which originated in the 7th century BC in Italy, combined two styles—the minuscule and majuscule hands—into one script with alternate forms for lower- and uppercase letters.",
+   "question": "Which two writing styles were combined to form the Latin script?",
+   "recall_answer": "The minuscule and majuscule hands",
+   "verified": {
+    "at": "2027-01-01T16:05:49.450Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-01-0005",
+   "type": "fact",
+   "category": "Math",
+   "quip": "A mirror-image knot will not hold a tarp in a gale. I check both.",
+   "source_title": "Ambient isotopy",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1376192028",
+   "short": "In knot theory, two knots that are mirror images are generally not equivalent.",
+   "full": "In knot theory, one considers two knots the same if one can distort one into the other without breaking it, so two knots that are mirror images of each other are, in general, not equivalent.",
+   "question": "In knot theory, are two knots that are mirror images generally equivalent?",
+   "recall_answer": "No, they are in general not equivalent",
+   "verified": {
+    "at": "2027-01-01T16:05:49.450Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-01-0006",
+   "type": "fact",
+   "category": "Farming",
+   "quip": "Free heat from decomposition. Nature's root cellar.",
+   "source_title": "Hotbed",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1367001369",
+   "short": "Brush turkeys use hotbeds of decaying organic matter to incubate their eggs.",
+   "full": "A hotbed is an area of decaying organic matter warmer than its surroundings, and some egg-laying animals, such as the brush turkey, make or use hotbeds to incubate their eggs.",
+   "question": "How do brush turkeys use hotbeds of decaying organic matter?",
+   "recall_answer": "To incubate their eggs",
+   "verified": {
+    "at": "2027-01-01T16:05:49.450Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-01-0007",
+   "type": "fact",
+   "category": "Farming",
+   "quip": "Good draft cattle deserve royal patronage. And extra rations.",
+   "source_title": "Red Kandhari",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1286574247",
+   "short": "Red Kandhari cattle of India received royal patronage in 4 A.D.",
+   "full": "Red Kandhari, a breed of cattle native to India named for its deep red skin, received royal patronage from King Somadevaraya, who ruled over Kandhar in 4 A.D.",
+   "question": "In what year did King Somadevaraya give royal patronage to Red Kandhari cattle?",
+   "recall_answer": "4 A.D.",
+   "verified": {
+    "at": "2027-01-01T16:06:31.609Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-01-0008",
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "Order in the coop prevents chaos in the field.",
+   "source_title": "Pecking",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1380699712",
+   "short": "The phrase 'pecking order' was coined in 1921 from dominance in chickens.",
+   "full": "The phrase 'pecking order' was coined by Thorleif Schjelderup-Ebbe in 1921, in reference to the expression of dominance in chickens by behaviors including pecking.",
+   "question": "In what year was the phrase 'pecking order' coined?",
+   "recall_answer": "1921",
+   "verified": {
+    "at": "2027-01-01T16:06:31.609Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-01-0009",
+   "type": "fact",
+   "category": "Tech",
+   "quip": "The best projects happen after the regular chores are done.",
+   "source_title": "Moonlight Special Micromouse",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1394243416",
+   "short": "The 1978 Moonlight Special robot was named for being built after work hours.",
+   "full": "Moonlight Special Micromouse was an autonomous mobile robot developed in 1978 outside of regular work hours by Battelle engineers for the IEEE Spectrum Amazing Micro-Mouse Maze Contest.",
+   "question": "Why was the 1978 robot named Moonlight Special?",
+   "recall_answer": "It was developed outside of regular work hours",
+   "verified": {
+    "at": "2027-01-01T16:07:13.089Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-01-0010",
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "Reconstruction requires discipline and precise field observations.",
+   "source_title": "Comparative method",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392854201",
+   "short": "August Schleicher was the first to offer reconstructed proto-language forms.",
+   "full": "In 1861, August Schleicher became the first linguist to offer reconstructed forms from a proto-language in his Compendium der vergleichenden Grammatik der indogermanischen Sprachen.",
+   "question": "Who was the first linguist to offer reconstructed proto-language forms?",
+   "recall_answer": "August Schleicher",
+   "verified": {
+    "at": "2027-01-01T16:16:25.999Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-01-0012",
+   "type": "fact",
+   "category": "Tech",
+   "quip": "Clear communication prevents errors during critical assignments.",
+   "source_title": "Text figures",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1375825568",
+   "short": "The Georgia typeface uses text figures with varying numeral heights by default.",
+   "full": "Unlike lining figures that match uppercase letter height, the typeface Georgia defaults to text figures, which feature numerals designed with varying heights to match running text.",
+   "question": "Which popular typeface uses varying-height text figures by default?",
+   "recall_answer": "Georgia",
+   "verified": {
+    "at": "2027-01-01T16:17:07.342Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-01-0014",
+   "type": "fact",
+   "category": "Science",
+   "quip": "Volcanoes generate far more debris than clean lava streams.",
+   "source_title": "Volcaniclastics",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1381099251",
+   "short": "Volcaniclastics may make up to one-third of all geologic record sedimentation.",
+   "full": "Geologic deposits formed from fragmented volcanic rock, known as volcaniclastics, account for more volume on many volcanoes than lava flows and may comprise up to a third of all sedimentation in the geologic record.",
+   "question": "What fraction of the geologic record's sedimentation may be volcaniclastics?",
+   "recall_answer": "As much as a third",
+   "verified": {
+    "at": "2027-01-01T16:18:31.154Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-01-0016",
+   "type": "fact",
+   "category": "Beets",
+   "quip": "A beet in disguise is still a beet. I approve.",
+   "source_title": "Chard",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1380658202",
+   "short": "Chard is the exact same species as beetroot.",
+   "full": "Chard is the same species as beetroot and goes by names like silver beet, perpetual spinach, seakale beet, and leaf beet.",
+   "question": "What root vegetable is the same species as chard?",
+   "recall_answer": "Beetroot.",
+   "verified": {
+    "at": "2027-01-01T21:53:26.438Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-01-0017",
+   "type": "fact",
+   "category": "History",
+   "quip": "Never trust a statue without checking its metallurgy.",
+   "source_title": "Electrotyping",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1368669300",
+   "short": "Several 19th-century 'bronze' sculptures are actually electrotyped copper.",
+   "full": "Several important 'bronze' sculptures from the 19th century are actually electrotyped copper, made using a chemical method that forms metal parts.",
+   "question": "What metal are several 19th-century 'bronze' sculptures actually made of?",
+   "recall_answer": "Electrotyped copper.",
+   "verified": {
+    "at": "2027-01-01T21:54:07.839Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-01-0018",
+   "type": "fact",
+   "category": "History",
+   "quip": "A good trader knows how to survive any frontier.",
+   "source_title": "Promyshlenniki",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1340378964",
+   "short": "The promyshlenniki formed the backbone of Russian trading in Alaska.",
+   "full": "The promyshlenniki were Russian and Indigenous Siberian workers who formed the backbone of Russian trading-operations in Russian Alaska, starting as fur-hunters and river-merchants.",
+   "question": "Who formed the backbone of Russian trading-operations in Alaska?",
+   "recall_answer": "The promyshlenniki",
+   "verified": {
+    "at": "2027-01-01T21:55:14.381Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-01-0019",
+   "type": "fact",
+   "category": "Science",
+   "quip": "Recycling is just basic resource management. Every compound counts.",
+   "source_title": "Lead",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393796893",
+   "short": "Lead has the highest atomic number of any stable element.",
+   "full": "Lead has the highest atomic number of any stable element at 82, and about two thirds of the twelve million tonnes produced globally in 2022 came from recycling.",
+   "question": "Which element has the highest atomic number of any stable one?",
+   "recall_answer": "Lead",
+   "verified": {
+    "at": "2027-01-01T21:55:14.381Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-01-0020",
+   "type": "fact",
+   "category": "Tech",
+   "quip": "A bridge that moves on command. Unlike my stubborn mule.",
+   "source_title": "Swing bridge",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393630955",
+   "short": "Some swing bridges rotate only 45 degrees instead of 90 to clear a channel.",
+   "full": "A typical swing bridge rotates about 90 degrees, but one intersecting a navigation channel at an oblique angle may rotate only 45 degrees, or one-eighth turn, to clear the channel.",
+   "question": "How many degrees does a typical swing bridge rotate?",
+   "recall_answer": "Approximately 90 degrees",
+   "verified": {
+    "at": "2027-01-01T21:56:59.503Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-01-0021",
+   "type": "fact",
+   "category": "Tech",
+   "quip": "Folding paper is fine, but try folding a tarp in a gale.",
+   "source_title": "Crease pattern",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1355767646",
+   "short": "A CAD program can automatically generate origami crease patterns for polyhedra.",
+   "full": "An algorithm implemented in a CAD program lets users specify a target polyhedron and automatically generate an origami crease pattern that folds into it.",
+   "question": "What kind of program can auto-generate origami crease patterns?",
+   "recall_answer": "A CAD program",
+   "verified": {
+    "at": "2027-01-01T21:56:59.504Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-01-0023",
+   "type": "fact",
+   "category": "Farming",
+   "quip": "Triple-purpose cattle. That is the kind of efficiency I respect.",
+   "source_title": "Bianca Modenese",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1372289705",
+   "short": "Bianca Modenese cattle were once used for beef, milk, and pulling loads.",
+   "full": "The Bianca Modenese is an Italian cattle breed now raised for beef and milk, but in the past it was a triple-purpose breed also used as a draught animal.",
+   "question": "What third job did Bianca Modenese cattle once have?",
+   "recall_answer": "Draught animal",
+   "verified": {
+    "at": "2027-01-01T21:57:41.187Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-02-0001",
+   "type": "fact",
+   "category": "Science",
+   "quip": "Thirty-five atoms is barely enough for a single beet. Unacceptable.",
+   "source_title": "Livermorium",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389646880",
+   "short": "About 35 livermorium atoms had been made in laboratories as of 2020.",
+   "full": "Livermorium is a synthetic element not observed in nature; about 35 atoms had been made as of 2020, and its longest-lived isotope has a half-life of about 80 milliseconds.",
+   "question": "How many livermorium atoms had been made as of 2020?",
+   "recall_answer": "About 35",
+   "verified": {
+    "at": "2027-01-02T14:44:50.739Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-02-0002",
+   "type": "fact",
+   "category": "Science",
+   "quip": "Even numbers mean frost. Plan your root cellar accordingly.",
+   "source_title": "Marine isotope stages",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390422734",
+   "short": "Even-numbered marine isotope stages represent cold glacial periods.",
+   "full": "Working backwards from the present (MIS 1), even-numbered marine isotope stages have high oxygen-18 levels and represent cold glacial periods, while odd-numbered stages represent warm intervals.",
+   "question": "In marine isotope stages, do even numbers mark warm or cold periods?",
+   "recall_answer": "Cold glacial periods",
+   "verified": {
+    "at": "2027-01-02T14:45:31.416Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-02-0003",
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "I prefer practical illusions. Like turning soil into beets.",
+   "source_title": "By Jingo",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1353371263",
+   "short": "Illusionists and jugglers once used 'hey Jingo' like 'abracadabra.'",
+   "full": "Before 'by Jingo' inspired the word 'jingoism' in 1878, 'hey Jingo' was used by illusionists and jugglers as a cue for magic appearances, much like 'abracadabra.'",
+   "question": "What phrase did illusionists once use like 'abracadabra'?",
+   "recall_answer": "Hey Jingo",
+   "verified": {
+    "at": "2027-01-02T14:51:20.281Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-02-0004",
+   "type": "fact",
+   "category": "Math",
+   "quip": "Good math solves both geometry and cellar inventory.",
+   "source_title": "Alcuin's sequence",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1308186358",
+   "short": "Alcuin's sequence counts triangles with integer sides and perimeter n.",
+   "full": "In math, the nth term of Alcuin's sequence gives the number of triangles with integer sides and perimeter n, and also relates to dividing wine casks equally.",
+   "question": "What geometric shape does Alcuin's sequence count?",
+   "recall_answer": "Triangles with integer sides",
+   "verified": {
+    "at": "2027-01-02T14:51:20.282Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-02-0005",
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "A strange word, but efficiency in design is no joke.",
+   "source_title": "Hamburgevons",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390544263",
+   "short": "Typeface designers test new fonts using the word 'Hamburgevons.'",
+   "full": "The meaningless filler word 'Hamburgevons' contains all the essential curves and abutments of the Latin alphabet, letting typographers quickly judge a new font's design.",
+   "question": "What meaningless word do typographers use to test a new font?",
+   "recall_answer": "Hamburgevons",
+   "verified": {
+    "at": "2027-01-02T14:52:00.982Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-02-0006",
+   "type": "fact",
+   "category": "Space",
+   "quip": "One billion objects mapped. Still easier than tracking my inventory.",
+   "source_title": "Gaia (spacecraft)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391424106",
+   "short": "The Gaia spacecraft's 3D space catalogue totals about 1 billion objects.",
+   "full": "Gaia's 3D space catalogue totals approximately 1 billion astronomical objects, and its targets represent about 1% of the Milky Way population.",
+   "question": "About how many astronomical objects are in Gaia's 3D space catalogue?",
+   "recall_answer": "Approximately 1 billion.",
+   "verified": {
+    "at": "2027-01-02T14:56:44.552Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-02-0007",
+   "type": "fact",
+   "category": "Tech",
+   "quip": "One chip to do the math. I prefer an abacus, but I respect efficiency.",
+   "source_title": "74181",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392709625",
+   "short": "The 74181, introduced in 1970, was the first complete ALU on a single chip.",
+   "full": "Introduced by Texas Instruments in February 1970, the 74181 was the first complete arithmetic logic unit (ALU) on a single chip.",
+   "question": "What was the first complete ALU on a single chip, introduced in 1970?",
+   "recall_answer": "The 74181.",
+   "verified": {
+    "at": "2027-01-02T14:56:44.552Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-02-0008",
+   "type": "fact",
+   "category": "Science",
+   "quip": "Dropping heavy weights on dirt. Finally, a science I can get behind.",
+   "source_title": "Dynamic compaction",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1325682671",
+   "short": "Dynamic compaction drops heavy weights to send stress waves 10 metres deep.",
+   "full": "Dynamic compaction drops weights between 8 and 36 tonnes from up to 30 metres high, sending stress waves up to 10 metres (33 ft) into the soil.",
+   "question": "How deep can stress waves penetrate during dynamic compaction?",
+   "recall_answer": "Up to 10 metres (33 ft).",
+   "verified": {
+    "at": "2027-01-02T14:57:26.652Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-02-0010",
+   "type": "fact",
+   "category": "Tech",
+   "quip": "All-zeros for the lowest value. Simple, clean, no room for error.",
+   "source_title": "Offset binary",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384251636",
+   "short": "In offset binary, the minimal negative value is represented by all-zeros.",
+   "full": "In offset binary, the minimal negative value is all-zeros, zero is a 1 followed by zeros, and the maximal positive value is all-ones.",
+   "question": "How is the minimal negative value represented in offset binary?",
+   "recall_answer": "All-zeros.",
+   "verified": {
+    "at": "2027-01-02T14:57:26.653Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-02-0011",
+   "type": "fact",
+   "category": "Space",
+   "quip": "Reliable output. That is what I expect from a working star.",
+   "source_title": "G-type main-sequence star",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1394331383",
+   "short": "Each second, the Sun fuses about 600 million tons of hydrogen.",
+   "full": "Each second, the Sun fuses approximately 600 million tons of hydrogen into helium via the proton–proton chain, converting about 4 million tons of matter to energy.",
+   "question": "How much matter does the Sun convert to energy each second?",
+   "recall_answer": "About 4 million tons",
+   "verified": {
+    "at": "2027-01-02T15:02:40.656Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-02-0012",
+   "type": "fact",
+   "category": "Farming",
+   "quip": "A vegetable with that many aliases cannot be trusted.",
+   "source_title": "Solanum aethiopicum",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1365664560",
+   "short": "Solanum aethiopicum is also known as pumpkin-on-a-stick and garden eggs.",
+   "full": "Solanum aethiopicum, also called the bitter tomato or Ethiopian eggplant, has varied fruit morphology and is known by names including garden eggs, pumpkin-on-a-stick, and mock tomato.",
+   "question": "What is another name for the bitter tomato, Solanum aethiopicum?",
+   "recall_answer": "Pumpkin-on-a-stick or garden eggs",
+   "verified": {
+    "at": "2027-01-02T15:03:22.078Z",
+    "generator": "gemini/gemini-4-hydrogen",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-02-0014",
+   "type": "fact",
+   "category": "Science",
+   "quip": "Survey your perimeter constantly. The terrain will save you when winter strikes.",
+   "source_title": "Latent learning",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1387912005",
+   "short": "Latent learning occurs subconsciously without rewards, punishments, or prompts.",
+   "full": "Latent learning is the subconscious retention of information without reinforcement or motivation, allowing animals to exploit environmental geography later when facing a biological need.",
+   "question": "What type of learning occurs subconsciously without reinforcement?",
+   "recall_answer": "Latent learning",
+   "verified": {
+    "at": "2027-01-02T15:14:11.467Z",
+    "generator": "gemini/gemini-3.8-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-02-0015",
+   "type": "fact",
+   "category": "Tech",
+   "quip": "Never disclose your assets. Not even to your banker.",
+   "source_title": "Secure two-party computation",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1385328635",
+   "short": "Yao's Millionaires' Problem compares two fortunes without revealing either.",
+   "full": "In Yao's Millionaires' Problem, two millionaires determine who is wealthier by computing if one fortune is greater than or equal to the other, all without revealing either individual's actual net worth.",
+   "question": "What problem lets two people compare wealth without revealing actual numbers?",
+   "recall_answer": "Yao's Millionaires' Problem",
+   "verified": {
+    "at": "2027-01-02T15:15:14.328Z",
+    "generator": "gemini/gemini-3.8-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-02-0016",
+   "type": "fact",
+   "category": "Math",
+   "quip": "Pure mathematics anticipates physical reality. As it should.",
+   "source_title": "Meyer set",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1296437536",
+   "short": "Yves Meyer introduced Meyer sets over a decade before quasicrystals were found.",
+   "full": "Though Meyer sets are widely known as mathematical models for quasicrystals, Yves Meyer introduced them over a decade before quasicrystals were discovered, driven purely by number-theoretic questions.",
+   "question": "What mathematical sets preceded the discovery of quasicrystals by over a decade?",
+   "recall_answer": "Meyer sets (or almost lattices)",
+   "verified": {
+    "at": "2027-01-02T15:15:14.329Z",
+    "generator": "gemini/gemini-3.8-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-02-0017",
+   "type": "fact",
+   "category": "Science",
+   "quip": "A reliable internal clock is the difference between survival and aimless wandering.",
+   "source_title": "Sun compass in animals",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1334569189",
+   "short": "Using the Sun as a compass requires animals to possess an internal clock.",
+   "full": "Because the Sun moves across the sky, animals navigating by sun compass orientation must combine celestial cues with their internal circadian clock to establish directional headings.",
+   "question": "What must an animal rely on alongside the Sun's position to use a sun compass?",
+   "recall_answer": "An internal clock",
+   "verified": {
+    "at": "2027-01-02T15:15:55.917Z",
+    "generator": "gemini/gemini-3.8-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-02-0018",
+   "type": "fact",
+   "category": "Science",
+   "quip": "Observe the atmosphere. Downdrafts will compromise your perimeter.",
+   "source_title": "Altocumulus lacunosus cloud",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1349797126",
+   "short": "Altocumulus lacunosus clouds develop honeycomb holes from sinking cold air.",
+   "full": "Altocumulus lacunosus clouds take on a honeycomb pattern when sinking downdrafts of cold air strike through a cloud layer upon meeting warmer air.",
+   "question": "What honeycomb-patterned cloud form gets its holes from sinking cold air?",
+   "recall_answer": "Altocumulus lacunosus",
+   "verified": {
+    "at": "2027-01-02T15:15:55.917Z",
+    "generator": "gemini/gemini-3.8-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-02-0019",
+   "type": "fact",
+   "category": "Math",
+   "quip": "Orderly storage maximizes output. A chaotic pile is a waste of space.",
+   "source_title": "Sphere packing",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1384565040",
+   "short": "Densest packing of equal spheres in 3D fills about 74% of the volume.",
+   "full": "In three-dimensional Euclidean space, the densest arrangement of identical spheres fills approximately 74% of the total volume.",
+   "question": "What percentage of space is filled by the densest 3D sphere packing?",
+   "recall_answer": "Approximately 74%",
+   "verified": {
+    "at": "2027-01-02T15:21:11.370Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
+  "done": 0
+ },
+ {
+  "item": {
+   "id": "2027-01-02-0020",
+   "type": "fact",
+   "category": "Science",
+   "quip": "A pink stone named after a myth. Rocks do not need storytelling to be useful.",
+   "source_title": "Thulite",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1266842823",
+   "short": "Thulite was discovered in Sauland, Norway in 1820 and named after Thule.",
+   "full": "First discovered at Sauland in Telemark county, Norway in 1820, the translucent mineral thulite was named after the mythical island of Thule.",
+   "question": "Where was the mineral thulite first discovered in 1820?",
+   "recall_answer": "Sauland, Norway",
+   "verified": {
+    "at": "2027-01-02T15:21:11.370Z",
+    "generator": "gemini/gemini-3.6-flash",
+    "verifier": "groq/openai/gpt-oss-120b"
+   },
+   "seed": false
+  },
+  "firstShown": "2027-01-03",
   "done": 0
  }
 ]

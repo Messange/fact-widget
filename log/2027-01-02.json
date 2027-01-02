@@ -1,0 +1,507 @@
+[
+ {
+  "item": {
+   "type": "fact",
+   "category": "Farming",
+   "quip": "Beets do not try to poison you before dinner. Just saying.",
+   "source_title": "Cashew",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1394389597",
+   "short": "Raw cashew seeds and shells are toxic until shelled and roasted or steamed.",
+   "full": "The cashew nut shell and raw seed are toxic, but the nut becomes edible once shelled and roasted or steamed; shell derivatives are also used in varnishes, lubricant, and paints.",
+   "question": "What must happen to a raw cashew before it is safe to eat?",
+   "recall_answer": "It must be shelled and roasted or steamed."
+  },
+  "reasons": [
+   "short: avoid list (toxic)",
+   "full: avoid list (toxic)",
+   "quip: avoid list (poison)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Simple ciphers are for amateurs. My root cellar uses three locks.",
+   "source_title": "Affine cipher",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1380649856",
+   "short": "An affine cipher encrypts each letter using the function (ax + b) mod 26.",
+   "full": "The affine cipher maps each letter to a number and encrypts it with (ax + b) mod 26, where b is the magnitude of the shift.",
+   "question": "What mathematical function does an affine cipher use to encrypt a letter?",
+   "recall_answer": "(ax + b) mod 26"
+  },
+  "reasons": [
+   "quip: number 3 not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "Paid in grain. Finally, a government compensation plan that makes sense.",
+   "source_title": "Situ (office)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1361672072",
+   "short": "In ancient China, the Situ's nominal salary was 20,000 dàn of grain.",
+   "full": "Situ was one of the Three Excellencies in Han dynasty China, carrying a nominal salary of 20,000 dàn of grain; the title is also the origin of the surname Situ.",
+   "question": "What was the nominal salary for the ancient Chinese office of Situ?",
+   "recall_answer": "20,000 dàn of grain"
+  },
+  "reasons": [
+   "question: name \"Chinese\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Math",
+   "quip": "Standardize your units before the grid goes down.",
+   "source_title": "Entropy (information theory)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393897803",
+   "claim": "In information theory, base 10 entropy is measured in shannons.",
+   "answer": false,
+   "explanation": "The passage states that base 10 gives units of dits, bans, or hartleys, while base 2 gives bits or shannons."
+  },
+  "reasons": [
+   "verifier: unsupported: In information theory, base 10 entropy is measured in shannons."
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Controlled burns keep the cells running and the fields clear.",
+   "source_title": "Cellular respiration",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393701162",
+   "short": "Cellular respiration is technically a slow, controlled combustion reaction.",
+   "full": "Although cellular respiration is technically a combustion reaction, it is an unusual one because energy is released slowly and in a controlled series of reactions.",
+   "question": "What kind of chemical reaction is cellular respiration technically?",
+   "recall_answer": "A combustion reaction"
+  },
+  "reasons": [
+   "verifier: quote not in source: Although cellular respiration is technically a combustion reaction, it is an unusual one because energy is released slowly and in a controlled series of reactions",
+   "verifier: quote not in source: Although cellular respiration is technically a combustion reaction, it is an unusual one because energy is released slowly and in a controlled series of reactions"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Space",
+   "quip": "Heat signatures never lie. Even in the vacuum of space.",
+   "source_title": "NEO Surveyor",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388260495",
+   "short": "NEO Surveyor will hunt asteroids using heat rather than sunlight.",
+   "full": "The planned NEO Surveyor telescope will sit at the Sun-Earth L1 Lagrange point and use mid-infrared detectors to spot asteroids by their thermal emission, independently of reflected sunlight.",
+   "question": "How will the NEO Surveyor telescope detect asteroids?",
+   "recall_answer": "By their thermal emission"
+  },
+  "reasons": [
+   "verifier: quote not in source: use mid-infrared detectors to spot asteroids by their thermal emission, independently of reflected sunlight",
+   "verifier: quote not in source: will survey from the Sun–Earth L1 (inner) Lagrange point | use mid-infrared detectors to spot asteroids by their thermal emission, independently of reflected sunlight",
+   "verifier: quote not in source: detect asteroids by their thermal emission"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "I tile my beet cellar the same way. Zero wasted space.",
+   "source_title": "Squaring the square",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392814620",
+   "short": "Squaring the plane can be done using each natural number size exactly once.",
+   "full": "Squaring the plane is a tiling problem that can be solved using each natural number exactly once as the size of a square.",
+   "question": "How many times does each natural number size appear in squaring the plane?",
+   "recall_answer": "Exactly once."
+  },
+  "reasons": [
+   "quip: number 0 not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Space",
+   "quip": "Even great astronomers can be wrong. I never am about soil pH.",
+   "source_title": "Kepler space telescope",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391909476",
+   "short": "Johannes Kepler believed planetary systems did not exist around other stars.",
+   "full": "The Kepler space telescope was named after Johannes Kepler, who was convinced that planetary systems did not exist around any of the stars.",
+   "question": "What did Johannes Kepler believe about planetary systems around other stars?",
+   "recall_answer": "He was convinced they did not exist."
+  },
+  "reasons": [
+   "verifier: quote not in source: The Kepler space telescope was named after Johannes Kepler (who, ironically, was convinced that planetary systems did not exist around any of the stars)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "That is almost as intense as my root cellar during a harvest.",
+   "source_title": "Sonochemical synthesis",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1329925999",
+   "short": "Sonochemical hot spots reach 5000–25.000 K and over 1000 atmospheres.",
+   "full": "Sonochemical synthesis uses powerful ultrasound radiation (20 kHz–10 MHz) to generate hot spots reaching 5000–25.000 K, pressures over 1000 atmospheres, and heating and cooling rates exceeding 10^11 K/s.",
+   "question": "What pressure can sonochemical hot spots exceed?",
+   "recall_answer": "1000 atmospheres"
+  },
+  "reasons": [
+   "verifier: unsupported: Sonochemical synthesis uses powerful ultrasound radiation (20 kHz–10 MHz) to generate hot spots reaching 5000–25.000 K, pressures over 1000 atmospheres, and heating and cooling rates exceeding 10^11 K/s.",
+   "verifier: unsupported: 1000 atmospheres"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "I keep my own ledger of every beet harvested. It is shorter.",
+   "source_title": "Ancient text corpora",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392977250",
+   "short": "The ancient cuneiform text corpus contains c. 10 million words.",
+   "full": "Much of the ancient text corpora is known via medieval manuscript copies, while archaeological research has published a cuneiform corpus of c. 10 million words and c. 5 million words in ancient Egyptian.",
+   "question": "How many words are in the published cuneiform corpus?",
+   "recall_answer": "c. 10 million words"
+  },
+  "reasons": [
+   "verifier: unsupported: Much of the ancient text corpora is known via medieval manuscript copies, while archaeological research has published a cuneiform corpus of c. 10 million words and c. 5 million words in ancient Egyptian."
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Coexistence is easy when everyone respects the perimeter fence.",
+   "source_title": "Prehistoric human impacts on the environment",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1394471727",
+   "short": "Large animal extinction rates were lower in Africa and Eurasia.",
+   "full": "Large animal extinction rates were lower in Africa and Eurasia than on other continents, possibly because longer human–animal coexistence gave animals time to coevolve survival behaviors.",
+   "question": "Why were large animal extinction rates lower in Africa and Eurasia?",
+   "recall_answer": "Longer periods of human–animal coexistence"
+  },
+  "reasons": [
+   "verifier: unsupported: Large animal extinction rates were lower in Africa and Eurasia than on other continents, possibly because longer human–animal coexistence gave animals time to coevolve survival behaviors."
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Space",
+   "quip": "Good. My crops do not need any extra interference from the sky.",
+   "source_title": "Solar flare",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390660844",
+   "claim": "Extreme ultraviolet radiation from solar flares reaches Earth's surface.",
+   "answer": false,
+   "explanation": "The extreme ultraviolet and X-ray radiation from solar flares is absorbed by the ionosphere and does not reach the surface."
+  },
+  "reasons": [
+   "verifier: quote not in source: The extreme ultraviolet and X-ray radiation from solar flares is absorbed by the ionosphere and does not reach the surface.",
+   "verifier: verdict quote not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Tech",
+   "quip": "Manual labor builds character. Even in electronics.",
+   "source_title": "Tyranny of numbers",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1383160236",
+   "short": "In the 1960s, computer components were typically strung and soldered by hand.",
+   "full": "In the 1960s, computer engineers faced the tyranny of numbers, where components were typically strung and soldered by hand and future designs risked consisting almost entirely of wiring.",
+   "question": "How were computer components typically connected in the 1960s?",
+   "recall_answer": "Strung and soldered by hand"
+  },
+  "reasons": [
+   "verifier: quote not in source: In the 1960s, computer engineers faced the tyranny of numbers, where components were typically strung and soldered by hand and future designs would consist almost entirely of wiring."
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "A calendar system that lasted nearly nine centuries deserves respect.",
+   "source_title": "Nepal Sambat",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393131739",
+   "short": "Nepal Sambat began its run as an official calendar on 20 October 879.",
+   "full": "In Nepal, the Nepal Sambat calendar served as the official calendar from its start on 20 October 879 until the end of the Malla dynasty in 1769, appearing on coins, royal decrees, and stone inscriptions.",
+   "question": "On what date did the Nepal Sambat calendar begin its official run?",
+   "recall_answer": "20 October 879"
+  },
+  "reasons": [
+   "quip: number 9 not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Space",
+   "quip": "Never let a threat use the blinding sunlight as tactical cover.",
+   "source_title": "NEOMIR",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1372450159",
+   "short": "ESA's proposed NEOMIR telescope will monitor asteroids approaching from the Sun.",
+   "full": "The European Space Agency's proposed NEOMIR space telescope is designed to sit at Lagrange point L1, using infrared sensors to spot asteroids heading toward Earth directly out of the Sun's glare.",
+   "question": "Which space telescope is designed to spot asteroids coming out of the Sun's glare?",
+   "recall_answer": "NEOMIR"
+  },
+  "reasons": [
+   "question: 82 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Tech",
+   "quip": "State your operational objectives plainly. Results matter, not tedious hand-holding.",
+   "source_title": "Declarative programming",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382131260",
+   "short": "Declarative code expresses computational logic without detailing control flow.",
+   "full": "Declarative programming expresses the logic of a computation without fully describing its control flow, focusing on what a program must accomplish rather than explicit execution steps.",
+   "question": "Which programming paradigm states computational logic without control flow?",
+   "recall_answer": "Declarative programming"
+  },
+  "reasons": [
+   "full: avoid list (execution)"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Farming",
+   "quip": "Waste nothing. The seed carries the harvest forward.",
+   "source_title": "Telfairia occidentalis",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1364746301",
+   "short": "Fluted pumpkin fruit is inedible, but its seeds are rich in protein and fat.",
+   "full": "Although the fruit of the fluted gourd Telfairia occidentalis is inedible, the drought-tolerant vine produces seeds that are rich in protein and fat, cultivated mainly in southeastern Nigeria.",
+   "question": "Which West African vine has inedible fruit but high-protein seeds?",
+   "recall_answer": "Fluted gourd (or fluted pumpkin, Telfairia occidentalis)"
+  },
+  "reasons": [
+   "question: name \"African\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Word Origins",
+   "quip": "Botanical precision prevents dangerous forage errors.",
+   "source_title": "Dagga",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1360134825",
+   "short": "The Southern African word dagga traces back to the Khoekhoe word daxa.",
+   "full": "Dating to the 1660s, the Southern African term dagga originates from the Khoekhoe word daxa, which designated cannabis, various Leonotis species, and the sensation of intoxication.",
+   "question": "From which Khoekhoe word does the Southern African term dagga derive?",
+   "recall_answer": "Daxa"
+  },
+  "reasons": [
+   "short: name \"African\" not in source",
+   "full: name \"African\" not in source",
+   "question: name \"African\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "Tech",
+   "quip": "Invisible boundaries are essential for proper perimeter defense.",
+   "source_title": "Zero-width space",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1380614394",
+   "claim": "A zero-width space indicates word boundaries without showing a visible space.",
+   "answer": true,
+   "explanation": "The zero-width space is a non-printing character used in computerized typesetting to indicate word boundaries without displaying a visible space."
+  },
+  "reasons": [
+   "verifier: quote not in source: non-printing character used in computerized typesetting to indicate word boundaries without displaying a visible space",
+   "verifier: verdict not_stated, item says true"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Tech",
+   "quip": "Useful technical skills run in families. Preparation starts early.",
+   "source_title": "COSMAC VIP",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1379846667",
+   "short": "The 1977 COSMAC VIP microcomputer shipped with games made by Joyce Weisbecker.",
+   "full": "Released in 1977 for US$275, the COSMAC VIP microcomputer shipped with 20 video games, some of which were created by designer Joseph Weisbecker's daughter Joyce.",
+   "question": "Who created some of the video games shipped with the 1977 COSMAC VIP?",
+   "recall_answer": "Joyce Weisbecker"
+  },
+  "reasons": [
+   "full: name \"Released\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Proper vision requires exact theoretical alignment.",
+   "source_title": "Horopter",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1385824626",
+   "short": "The binocular horopter is the locus of iso-disparity points in space.",
+   "full": "In vision science, the binocular horopter is defined as the locus of iso-disparity points in space where visual input projects onto corresponding points in both retinas.",
+   "question": "What visual locus represents iso-disparity points in space?",
+   "recall_answer": "The binocular horopter"
+  },
+  "reasons": [
+   "verifier: unsupported: In vision science, the binocular horopter is defined as the locus of iso-disparity points in space where visual input projects onto corresponding points in both retinas."
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Minerals are reliable. They do not rot in storage.",
+   "source_title": "Topaz",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1393365880",
+   "short": "Common topaz in its natural state is completely colorless.",
+   "full": "Common topaz in its natural state is completely colorless, though trace element impurities can make it pale blue, golden-brown, or yellow-orange.",
+   "question": "What color is common topaz in its natural state?",
+   "recall_answer": "Colorless"
+  },
+  "reasons": [
+   "verifier: unsupported: Common topaz in its natural state is completely colorless.",
+   "verifier: unsupported: Common topaz in its natural state is completely colorless, though trace element impurities can make it pale blue, golden-brown, or yellow-orange."
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Tech",
+   "quip": "Operational security is not optional in the field.",
+   "source_title": "Anonymous remailer",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1359165698",
+   "short": "Privacy remailers need Tor to protect against powerful adversaries.",
+   "full": "Without integration with an anonymity network like Tor, privacy-focused remailers do not provide anonymity against powerful adversaries.",
+   "question": "What network integration do privacy remailers need against powerful foes?",
+   "recall_answer": "Tor"
+  },
+  "reasons": [
+   "verifier: quote not in source: like Tor"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Math",
+   "quip": "Proper mathematical boundaries leave no room for guesswork.",
+   "source_title": "Plane quartic curve",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1374369311",
+   "short": "Exactly one plane quartic curve passes through any set of 14 distinct points.",
+   "full": "According to Cramer's theorem on algebraic curves, exactly one plane quartic curve passes through a set of 14 distinct points in general position.",
+   "question": "How many points in general position uniquely define a plane quartic curve?",
+   "recall_answer": "14 distinct points"
+  },
+  "reasons": [
+   "full: name \"According\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Survival",
+   "quip": "Knowing your exact heading is non-negotiable in dense cover.",
+   "source_title": "Hand compass",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1356460399",
+   "short": "Forester and cruiser compasses are terms used for specialized hand compasses.",
+   "full": "In forestry and surveying professions, specialized hand compasses optimized for quick single-hand field use are often designated as forester or cruiser compasses.",
+   "question": "What alternative name do forestry professionals give to specialized hand compasses?",
+   "recall_answer": "Forester or cruiser compass"
+  },
+  "reasons": [
+   "question: 83 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact_or_false",
+   "category": "History",
+   "quip": "Audit only when necessary to save valuable operational reserves.",
+   "source_title": "Costly state verification",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1311817375",
+   "claim": "Under costly state verification, optimal debt contracts mask routine performance.",
+   "answer": true,
+   "explanation": "Robert M. Townsend showed that under costly state verification, the optimal contract hides performance unless the borrower defaults."
+  },
+  "reasons": [
+   "claim: 81 chars, limit 80"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Space",
+   "quip": "Small targets require precise calculation.",
+   "source_title": "Thelxinoe (moon)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1381471535",
+   "short": "Jupiter's moon Thelxinoe is roughly 2 kilometres in diameter.",
+   "full": "Discovered from pictures taken in 2003, Jupiter's moon Thelxinoe is roughly 2 kilometres in diameter and takes 597.607 days to complete its orbit.",
+   "question": "What is the approximate diameter of Jupiter's moon Thelxinoe?",
+   "recall_answer": "About 2 kilometres"
+  },
+  "reasons": [
+   "verifier: quote not in source: discovered ... in 2004 from pictures taken in 2003 | Thelxinoe is about 2 kilometres in diameter | orbits Jupiter ... in 597.607 days"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "Proper education requires mastering ancient texts. And proper soil drainage.",
+   "source_title": "Odyssia",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389261047",
+   "short": "The first epic work of Latin literature was a translation of Homer's Odyssey.",
+   "full": "Composed in the 3rd century BCE by Livius Andronicus, the Odyssia translated the Odyssey into Latin using Saturnian meter and served as a Roman school text for centuries.",
+   "question": "Which ancient text served as the first epic work of Latin literature?",
+   "recall_answer": "Odyssia"
+  },
+  "reasons": [
+   "short: name \"Homer's\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "History",
+   "quip": "Accurate record-keeping is the backbone of any organized outpost.",
+   "source_title": "Etruscan alphabet",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1394359013",
+   "short": "The ancient Etruscan alphabet was derived from a Western Greek script.",
+   "full": "Used from about 700 BC to around 100 AD in central and northern Italy, the Etruscan alphabet derived from the Euboean alphabet used in southern Italian Greek colonies.",
+   "question": "Which ancient script derived from the Western Greek Euboean alphabet?",
+   "recall_answer": "Etruscan alphabet"
+  },
+  "reasons": [
+   "full: name \"Italian\" not in source"
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Science",
+   "quip": "Too many owners destroy productivity. Clear chain of command is vital.",
+   "source_title": "Tragedy of the anticommons",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388649842",
+   "short": "Under-utilization of a resource happens when too many owners can exclude others.",
+   "full": "The tragedy of the anticommons describes a coordination failure where multiple owners each hold the power to exclude others, causing the underlying resource to be under-utilized.",
+   "question": "What phenomenon occurs when too many owners cause a resource's under-use?",
+   "recall_answer": "Tragedy of the anticommons"
+  },
+  "reasons": [
+   "verifier: off topic",
+   "verifier: quote not in source: The tragedy of the anticommons describes a coordination failure where multiple owners each hold the power to exclude others, causing the underlying resource to be under-utilized."
+  ]
+ },
+ {
+  "item": {
+   "type": "fact",
+   "category": "Survival",
+   "quip": "Never let soft dairy terminology distract you from mortal danger.",
+   "source_title": "Serac",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1351377980",
+   "short": "Glacial ice columns known as seracs get their name from a Swiss French cheese.",
+   "full": "Seracs are dangerous, house-sized blocks or columns of glacial ice formed by crevasses, yet their name derives from sérac, a type of Swiss French cheese.",
+   "question": "What hazardous glacial ice blocks take their name from a cheese?",
+   "recall_answer": "Seracs"
+  },
+  "reasons": [
+   "verifier: quote not in source: Seracs are dangerous, house-sized blocks or columns of glacial ice formed by intersecting crevasses on a glacier. | A serac (; from Swiss French sérac [seʁak], a type of cheese) is a block or column of glacial ice",
+   "verifier: quote not in source: Seracs are dangerous, house-sized blocks or columns of glacial ice"
+  ]
+ }
+]
